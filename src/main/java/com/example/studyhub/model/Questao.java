@@ -33,6 +33,7 @@ public class Questao {
 
     // ESTES CAMPOS SÃO OPCIONAIS E NÃO EXIGEM VALIDAÇÃO:
     private String ano;
+    private String edicao;
     private String instituicao;
     private List<String> topicos;
     private String resolucaoTexto;
@@ -137,5 +138,13 @@ public class Questao {
 
     public void setResolucaoVideoId(String resolucaoVideoId) {
         this.resolucaoVideoId = resolucaoVideoId;
+    }
+
+    public String getEdicao() {
+        return edicao;
+    }
+
+    public void setEdicao(String edicao) {
+        this.edicao = edicao;
     }
 }
