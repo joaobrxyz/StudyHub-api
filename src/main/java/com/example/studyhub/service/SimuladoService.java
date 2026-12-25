@@ -176,8 +176,8 @@ public class SimuladoService {
         return repository.findByIdAndIdUser(simuladoId, idUser);
     }
 
-    public void atualizar(String id, Simulado dadosNovos, Dificuldade dificuldade) {
-        Simulado simuladoExistente = repository.findById(id)
+    public void atualizar(String id, String idUser, Simulado dadosNovos, Dificuldade dificuldade) {
+        Simulado simuladoExistente = repository.findByIdAndIdUser(id, idUser)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Simulado não encontrado"));
 
         // Atualiza os campos permitidos
@@ -310,8 +310,12 @@ public class SimuladoService {
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Tentativa não encontrada ou acesso negado."));
     }
 
-    public boolean adicionarQuestao(String simuladoId, String questaoId) {
-        // Definimos o critério de busca (ID do simulado)
+    public boolean adicionarQuestao(String simuladoId, String idUser, String questaoId) {
+        // Só o dono pode alterar. Para os outros, responde como se o simulado não existisse.
+        if (repository.findByIdAndIdUser(simuladoId, idUser).isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Simulado não encontrado");
+        }
+
         Query query = new Query(Criteria.where("id").is(simuladoId));
 
         Update update = new Update().addToSet("questoes", questaoId);

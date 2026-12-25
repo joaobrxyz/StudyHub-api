@@ -48,13 +48,14 @@ public class AuthService {
     }
 
 
-    public Usuario criar(Usuario usuario) {
-        boolean emailEmUso = repository.findByEmail(usuario.getEmail()).isPresent();
+    public Usuario criar(Usuario dados) {
+        boolean emailEmUso = repository.findByEmail(dados.getEmail()).isPresent();
         if (emailEmUso) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Este e-mail já está em uso.");
         }
-        usuario.setSenha(passwordEncoder.encode(usuario.getSenha()));
-        usuario.setRole("USER");
+        // Copia só os campos do cadastro: id, premium e role não podem vir da requisição
+        Usuario usuario = new Usuario(dados.getNome(), dados.getEmail(), passwordEncoder.encode(dados.getSenha()));
+        usuario.setCurso(dados.getCurso());
         return repository.save(usuario);
     }
 

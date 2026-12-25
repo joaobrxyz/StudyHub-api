@@ -130,11 +130,11 @@ public class SimuladoController {
 
     @PutMapping("/{id}")
     public ResponseEntity<Void> atualizarSimulado(@PathVariable String id, @RequestBody Simulado simuladoAtualizado) {
-        usuarioService.verificarAutenticacao();
+        Usuario usuario = usuarioService.verificarAutenticacao();
 
         Dificuldade dificuldade = simuladoService.calcularNivelAutomatico(simuladoAtualizado.getQuestoes());
 
-        simuladoService.atualizar(id, simuladoAtualizado, dificuldade);
+        simuladoService.atualizar(id, usuario.getId(), simuladoAtualizado, dificuldade);
 
         return ResponseEntity.noContent().build();
     }
@@ -207,11 +207,10 @@ public class SimuladoController {
             @PathVariable String id,
             @PathVariable String questaoId) {
 
-        // Garante que apenas usuários logados acessem
-        usuarioService.verificarAutenticacao();
+        Usuario usuario = usuarioService.verificarAutenticacao();
 
         // Chama a nova lógica atômica do Service
-        boolean adicionada = simuladoService.adicionarQuestao(id, questaoId);
+        boolean adicionada = simuladoService.adicionarQuestao(id, usuario.getId(), questaoId);
 
         if (adicionada) {
             // Retorno 200 OK se a questão foi inserida com sucesso

@@ -102,6 +102,7 @@ public class QuestaoController {
                 usuarioId,
                 paginacao
         );
+        ocultarResolucoes(resultado.getContent());
         return ResponseEntity.ok(resultado);
     }
 
@@ -110,6 +111,7 @@ public class QuestaoController {
     public Questao buscarPorId(@PathVariable String id) {
         var questao = questaoService.buscarPorId(id);
         if (questao != null) {
+            ocultarResolucoes(List.of(questao));
             return questao;
         } else {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Questão não encontrada.");
@@ -153,7 +155,17 @@ public class QuestaoController {
     @GetMapping("/lista")
     public ResponseEntity<List<Questao>> buscarPorListaIds(@RequestParam List<String> ids) {
         List<Questao> questoes = questaoService.buscarPorListaIds(ids);
+        ocultarResolucoes(questoes);
         return ResponseEntity.ok(questoes);
+    }
+
+    // As rotas de leitura são públicas, então a resolução sai da resposta para quem não é Premium
+    private void ocultarResolucoes(List<Questao> questoes) {
+        if (usuarioService.podeVerResolucao()) return;
+        questoes.forEach(q -> {
+            q.setResolucaoTexto(null);
+            q.setResolucaoVideoId(null);
+        });
     }
 
 }
