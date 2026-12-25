@@ -107,6 +107,25 @@ public class Usuario {
         this.streakAtual = streakAtual;
     }
 
+    /** Conta o dia de estudo na sequência. Devolve false se o dia já estava contado. */
+    public boolean registrarEstudo(LocalDate hoje) {
+        if (dataUltimaAtividade != null && !dataUltimaAtividade.isBefore(hoje)) return false;
+
+        boolean estudouOntem = hoje.minusDays(1).equals(dataUltimaAtividade);
+        streakAtual = estudouOntem ? streakAtual + 1 : 1;
+        dataUltimaAtividade = hoje;
+        return true;
+    }
+
+    /**
+     * Sequência que vale hoje: zero se o aluno não estudou nem hoje nem ontem. Não depende da tarefa
+     * da meia-noite, que não roda quando o servidor está dormindo.
+     */
+    public int calcularStreak(LocalDate hoje) {
+        boolean ativa = dataUltimaAtividade != null && !dataUltimaAtividade.isBefore(hoje.minusDays(1));
+        return ativa ? streakAtual : 0;
+    }
+
     public LocalDate getDataUltimaAtividade() {
         return dataUltimaAtividade;
     }
