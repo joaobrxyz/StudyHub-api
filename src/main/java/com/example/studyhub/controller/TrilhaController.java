@@ -4,23 +4,31 @@ import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
 import com.example.studyhub.dto.ProgressoTrilhaDTO;
+import com.example.studyhub.dto.ProvaDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
 import com.example.studyhub.dto.TrilhaDTO;
 import com.example.studyhub.model.AulaTrilha;
 import com.example.studyhub.model.Questao;
+import com.example.studyhub.model.Simulado;
+import com.example.studyhub.model.Usuario;
+import com.example.studyhub.service.SimuladoService;
 import com.example.studyhub.service.TrilhaService;
 import com.example.studyhub.service.UsuarioService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/trilhas")
@@ -28,6 +36,9 @@ public class TrilhaController {
 
     @Autowired
     private TrilhaService trilhaService;
+
+    @Autowired
+    private SimuladoService simuladoService;
 
     @Autowired
     private UsuarioService usuarioService;
@@ -60,6 +71,21 @@ public class TrilhaController {
     @GetMapping("/{slug}/revisao")
     public ResponseEntity<List<Questao>> revisao(@PathVariable String slug) {
         return ResponseEntity.ok(trilhaService.questoesParaRevisar(slug, usuarioService.verificarAcessoPremium()));
+    }
+
+    @PostMapping("/{slug}/simulado")
+    public ResponseEntity<Map<String, String>> gerarProva(@PathVariable String slug) {
+        Simulado simulado = simuladoService.gerarProva(slug, usuarioService.verificarAutenticacao());
+        return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("id", simulado.getId()));
+    }
+
+    @GetMapping("/{slug}/simulado/{id}")
+    public ResponseEntity<ProvaDTO> buscarProva(@PathVariable String slug, @PathVariable String id) {
+        Usuario usuario = usuarioService.verificarAutenticacao();
+        Simulado simulado = simuladoService.buscarPorIdEUsuario(id, usuario.getId())
+                .filter(s -> slug.equals(s.getTrilha()))
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Simulado não encontrado."));
+        return ResponseEntity.ok(trilhaService.montarProva(slug, simulado, usuario));
     }
 
     @PutMapping("/{slug}/plano")
