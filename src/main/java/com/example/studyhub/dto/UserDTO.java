@@ -9,5 +9,6 @@ public record UserDTO(
         String curso,
         int streakAtual,
         boolean premium,
-        LocalDateTime dataFimPremium
+        LocalDateTime dataFimPremium,
+        boolean admin
 ) {}

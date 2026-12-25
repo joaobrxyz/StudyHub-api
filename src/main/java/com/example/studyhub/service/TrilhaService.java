@@ -74,6 +74,9 @@ public class TrilhaService {
     @Autowired
     private PlanoTrilhaRepository planoRepository;
 
+    @Autowired
+    private FlashcardService flashcardService;
+
     // Guarda só os ids por tema: classificar o acervo a cada acesso seria caro na instância atual.
     // "acervo" tem todas as questões de cada disciplina; "ids", só as que entram nos temas.
     private record Baterias(Map<Chave, List<String>> ids, Map<Disciplina, List<String>> acervo, Instant expiraEm) {}
@@ -102,6 +105,7 @@ public class TrilhaService {
         List<PlanoDoDiaDTO> comProva = new ArrayList<>();
         PlanoDoDiaDTO recente = null;
         LocalDateTime ultimaResposta = null;
+        Map<String, Integer> cartoes = flashcardService.paraHojePorTrilha(usuario);
 
         for (Trilha trilha : TrilhaCatalogo.todas()) {
             Map<Chave, List<String>> baterias = baterias(trilha);
@@ -110,14 +114,14 @@ public class TrilhaService {
             LocalDate prova = dataProva(trilha.slug(), usuario);
 
             if (prova != null && prova.isAfter(hoje)) {
-                comProva.add(planoDoDia(trilha, baterias, historico, hoje, prova));
+                comProva.add(planoDoDia(trilha, baterias, historico, cartoes, hoje, prova));
                 continue;
             }
             LocalDateTime ultima = historico.values().stream().map(HistoricoQuestoes::getUltimaResolucao)
                     .filter(Objects::nonNull).max(Comparator.naturalOrder()).orElse(null);
             if (ultima != null && (ultimaResposta == null || ultima.isAfter(ultimaResposta))) {
                 ultimaResposta = ultima;
-                recente = planoDoDia(trilha, baterias, historico, hoje, null);
+                recente = planoDoDia(trilha, baterias, historico, cartoes, hoje, null);
             }
         }
         if (comProva.isEmpty()) return recente == null ? List.of() : List.of(recente);
@@ -126,7 +130,8 @@ public class TrilhaService {
     }
 
     private PlanoDoDiaDTO planoDoDia(Trilha trilha, Map<Chave, List<String>> baterias,
-                                     Map<String, HistoricoQuestoes> historico, LocalDate hoje, LocalDate prova) {
+                                     Map<String, HistoricoQuestoes> historico, Map<String, Integer> cartoes,
+                                     LocalDate hoje, LocalDate prova) {
         List<Chave> pendentes = pendentes(baterias, historico);
         List<Chave> feitos = baterias.keySet().stream()
                 .filter(c -> !pendentes.contains(c) && concluidoHoje(baterias.get(c), historico, hoje))
@@ -144,7 +149,8 @@ public class TrilhaService {
 
         return new PlanoDoDiaDTO(trilha.slug(), prova,
                 prova == null ? null : (int) ChronoUnit.DAYS.between(hoje, prova),
-                meta, feitos.size(), idsParaRevisar(historico.values(), hoje).size(), temas);
+                meta, feitos.size(), idsParaRevisar(historico.values(), hoje).size(),
+                cartoes.getOrDefault(trilha.slug(), 0), temas);
     }
 
     // Só a primeira resposta conta: rever hoje um tema antigo não o torna concluído hoje.
@@ -237,7 +243,8 @@ public class TrilhaService {
                 disciplina.lei(), disciplina.leiUrl(),
                 aulaRepository.findById(chaveAula(slug, chave)).orElse(null),
                 carregarQuestoes(ids, usuario), resultados,
-                posicao + 1 < ordem.size() ? ordem.get(posicao + 1).tema().slug() : null);
+                posicao + 1 < ordem.size() ? ordem.get(posicao + 1).tema().slug() : null,
+                flashcardService.contar(slug, disciplinaSlug, temaSlug, usuario));
     }
 
     public List<Questao> questoesParaRevisar(String slug, Usuario usuario) {

@@ -17,5 +17,6 @@ public record TemaDetalheDTO(
         AulaTrilha aula,
         List<Questao> questoes,
         Map<String, Boolean> resultados,
-        String proximoTema
+        String proximoTema,
+        int cartoes
 ) {}
