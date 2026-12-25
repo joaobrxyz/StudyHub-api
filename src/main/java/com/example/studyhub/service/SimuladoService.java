@@ -18,7 +18,10 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.time.ZoneId;
+import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
@@ -40,27 +43,14 @@ public class SimuladoService {
     private HistoricoQuestoesService historicoService;
 
     @Autowired
+    private TrilhaService trilhaService;
+
+    @Autowired
     private MongoTemplate mongoTemplate;
 
     public Simulado gerarSimuladoAutomatico(GerarSimuladoDTO dto, Usuario usuario) {
         // --- 1. VALIDAÇÃO DE LIMITE E AUTO-RESET MENSAL ---
-        if (!usuario.isPremium()) {
-            String mesAtual = java.time.YearMonth.now().toString(); // Retorna ex: "2026-01"
-
-            // Se o mês mudou desde a última atividade, resetamos o saldo para 2
-            if (!mesAtual.equals(usuario.getMesReferenciaLimite())) {
-                usuario.setSimuladosAutomaticosRestantes(2);
-                usuario.setMesReferenciaLimite(mesAtual);
-                // Salva o reset imediatamente para evitar problemas de concorrência
-                mongoTemplate.save(usuario);
-            }
-
-            // Verifica se ainda tem saldo para gerar automático
-            if (usuario.getSimuladosAutomaticosRestantes() <= 0) {
-                throw new ResponseStatusException(HttpStatus.TOO_MANY_REQUESTS,
-                        "Limite de 2 simulados automáticos por mês atingido. Torne-se PRO para ter acesso ilimitado!");
-            }
-        }
+        verificarLimiteMensal(usuario);
 
         List<String> idsQuestoes = new ArrayList<>();
 
@@ -154,12 +144,53 @@ public class SimuladoService {
         Simulado salvo = repository.save(simulado);
 
         // --- 6. DEDUÇÃO DO SALDO (SE NÃO FOR PREMIUM) ---
+        descontarLimiteMensal(usuario);
+
+        return salvo;
+    }
+
+    /** Simulado com a proporção real da prova. Usa o mesmo limite mensal dos automáticos. */
+    public Simulado gerarProva(String trilha, Usuario usuario) {
+        verificarLimiteMensal(usuario);
+        List<String> questoes = trilhaService.sortearProva(trilha, usuario);
+
+        LocalDate hoje = LocalDate.now(ZoneId.of("America/Sao_Paulo"));
+        Simulado simulado = new Simulado(
+                "Simulado " + trilha.toUpperCase() + " " + hoje.format(DateTimeFormatter.ofPattern("dd/MM/yyyy")),
+                "Questões na mesma proporção da prova.", usuario.getId(), questoes, false,
+                calcularNivelAutomatico(questoes));
+        simulado.setTrilha(trilha);
+        Simulado salvo = repository.save(simulado);
+
+        descontarLimiteMensal(usuario);
+        return salvo;
+    }
+
+    private void verificarLimiteMensal(Usuario usuario) {
+        if (!usuario.isPremium()) {
+            String mesAtual = java.time.YearMonth.now().toString(); // Retorna ex: "2026-01"
+
+            // Se o mês mudou desde a última atividade, resetamos o saldo para 2
+            if (!mesAtual.equals(usuario.getMesReferenciaLimite())) {
+                usuario.setSimuladosAutomaticosRestantes(2);
+                usuario.setMesReferenciaLimite(mesAtual);
+                // Salva o reset imediatamente para evitar problemas de concorrência
+                mongoTemplate.save(usuario);
+            }
+
+            // Verifica se ainda tem saldo para gerar automático
+            if (usuario.getSimuladosAutomaticosRestantes() <= 0) {
+                throw new ResponseStatusException(HttpStatus.TOO_MANY_REQUESTS,
+                        "Limite de 2 simulados automáticos por mês atingido. Torne-se PRO para ter acesso ilimitado!");
+            }
+        }
+    }
+
+    private void descontarLimiteMensal(Usuario usuario) {
         if (!usuario.isPremium()) {
             usuario.setSimuladosAutomaticosRestantes(usuario.getSimuladosAutomaticosRestantes() - 1);
             mongoTemplate.save(usuario);
         }
-
-        return salvo;
     }
 
     public List<Simulado> listarPorUsuario(String idUser) {

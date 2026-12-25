@@ -12,9 +12,10 @@ public record SimuladoRetornoDTO(
         String descricao,
         LocalDateTime data,
         int quantidadeQuestoes,
-        Dificuldade dificuldade
+        Dificuldade dificuldade,
+        String trilha
 ) {
     public SimuladoRetornoDTO(Simulado simulado){
-        this(simulado.getId(), simulado.getNome(), simulado.getDescricao(), simulado.getData(),  simulado.getQuestoes() != null ? simulado.getQuestoes().size() : 0, simulado.getDificuldade());
+        this(simulado.getId(), simulado.getNome(), simulado.getDescricao(), simulado.getData(),  simulado.getQuestoes() != null ? simulado.getQuestoes().size() : 0, simulado.getDificuldade(), simulado.getTrilha());
     }
 }

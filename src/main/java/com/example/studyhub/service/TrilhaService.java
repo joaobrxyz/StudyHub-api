@@ -4,6 +4,7 @@ import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO.TemaResumo;
 import com.example.studyhub.dto.ProgressoTrilhaDTO;
+import com.example.studyhub.dto.ProvaDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
 import com.example.studyhub.dto.TrilhaDTO;
 import com.example.studyhub.dto.TrilhaDTO.DisciplinaResumo;
@@ -12,6 +13,7 @@ import com.example.studyhub.model.AulaTrilha;
 import com.example.studyhub.model.HistoricoQuestoes;
 import com.example.studyhub.model.PlanoTrilha;
 import com.example.studyhub.model.Questao;
+import com.example.studyhub.model.Simulado;
 import com.example.studyhub.model.Usuario;
 import com.example.studyhub.repository.AulaTrilhaRepository;
 import com.example.studyhub.repository.HistoricoRepository;
@@ -38,6 +40,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Random;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Collectors;
@@ -65,7 +68,8 @@ public class TrilhaService {
     private PlanoTrilhaRepository planoRepository;
 
     // Guarda só os ids por tema: classificar o acervo a cada acesso seria caro na instância atual.
-    private record Baterias(Map<Chave, List<String>> ids, Instant expiraEm) {}
+    // "acervo" tem todas as questões de cada disciplina; "ids", só as que entram nos temas.
+    private record Baterias(Map<Chave, List<String>> ids, Map<Disciplina, List<String>> acervo, Instant expiraEm) {}
 
     private record Chave(Disciplina disciplina, Tema tema) {}
 
@@ -174,6 +178,46 @@ public class TrilhaService {
         return carregarQuestoes(idsParaRevisar(historico.values(), LocalDate.now()), usuario);
     }
 
+    /** Sorteia uma prova com o número real de questões de cada disciplina, na ordem do catálogo. */
+    public List<String> sortearProva(String slug, Usuario usuario) {
+        Trilha trilha = buscarTrilha(slug);
+        List<Disciplina> cobradas = trilha.disciplinas().stream().filter(d -> d.questoesNaProva() > 0).toList();
+        if (cobradas.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Esta trilha não tem simulado da prova.");
+        }
+
+        Map<Disciplina, List<String>> acervo = carregarBaterias(trilha).acervo();
+        Set<String> respondidas = historico(usuario, acervo.values()).keySet();
+        Random random = new Random();
+        List<String> prova = cobradas.stream()
+                .flatMap(d -> TrilhaProva.sortear(
+                        acervo.getOrDefault(d, List.of()), respondidas, d.questoesNaProva(), random).stream())
+                .toList();
+        if (prova.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Esta trilha ainda não tem questões.");
+        }
+        return prova;
+    }
+
+    public ProvaDTO montarProva(String slug, Simulado simulado, Usuario usuario) {
+        Trilha trilha = buscarTrilha(slug);
+        List<Questao> questoes = new ArrayList<>();
+        List<ProvaDTO.Item> itens = new ArrayList<>();
+        for (Questao questao : carregarQuestoes(simulado.getQuestoes(), usuario)) {
+            // Questão de fora da trilha só aparece se o aluno a incluiu na mão; ela não conta para a prova.
+            TrilhaCatalogo.identificarDisciplina(
+                    trilha, questao.getDisciplina(), questao.getTopicos()).ifPresent(disciplina -> {
+                Tema tema = TrilhaCatalogo.classificar(disciplina, questao.getTopicos(), questao.getEnunciado());
+                questoes.add(questao);
+                itens.add(new ProvaDTO.Item(
+                        questao.getId(), disciplina.slug(), disciplina.titulo(), tema.slug(), tema.titulo()));
+            });
+        }
+        return new ProvaDTO(simulado.getId(), simulado.getNome(), simulado.getDificuldade(),
+                TrilhaProva.duracaoMinutos(questoes.size()),
+                TrilhaProva.acertosParaPassar(questoes.size()), questoes, itens);
+    }
+
     public void salvarPlano(String slug, Usuario usuario, LocalDate dataProva) {
         buscarTrilha(slug);
         if (dataProva == null) {
@@ -212,9 +256,9 @@ public class TrilhaService {
      * Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora.
      * É synchronized para dois acessos simultâneos não lerem o acervo inteiro ao mesmo tempo.
      */
-    private synchronized Map<Chave, List<String>> baterias(Trilha trilha) {
+    private synchronized Baterias carregarBaterias(Trilha trilha) {
         Baterias atual = cache.get(trilha.slug());
-        if (atual != null && atual.expiraEm().isAfter(Instant.now())) return atual.ids();
+        if (atual != null && atual.expiraEm().isAfter(Instant.now())) return atual;
 
         Query query = new Query(Criteria.where("instituicao").in(trilha.instituicoes()));
         query.fields().include("disciplina", "topicos", "enunciado", "ano");
@@ -226,12 +270,14 @@ public class TrilhaService {
                 .toList();
 
         Map<Chave, List<String>> encontradas = new HashMap<>();
+        Map<Disciplina, List<String>> acervo = new HashMap<>();
         for (Questao questao : questoes) {
             TrilhaCatalogo.identificarDisciplina(
                     trilha, questao.getDisciplina(), questao.getTopicos()).ifPresent(disciplina -> {
                 Tema tema = TrilhaCatalogo.classificar(disciplina, questao.getTopicos(), questao.getEnunciado());
                 List<String> bateria = encontradas.computeIfAbsent(new Chave(disciplina, tema), c -> new ArrayList<>());
                 if (bateria.size() < QUESTOES_POR_TEMA) bateria.add(questao.getId());
+                acervo.computeIfAbsent(disciplina, d -> new ArrayList<>()).add(questao.getId());
             });
         }
 
@@ -242,8 +288,13 @@ public class TrilhaService {
                     .filter(encontradas::containsKey)
                     .forEach(c -> ordenadas.put(c, encontradas.get(c)));
         }
-        cache.put(trilha.slug(), new Baterias(ordenadas, Instant.now().plus(VALIDADE_CACHE)));
-        return ordenadas;
+        Baterias novas = new Baterias(ordenadas, acervo, Instant.now().plus(VALIDADE_CACHE));
+        cache.put(trilha.slug(), novas);
+        return novas;
+    }
+
+    private Map<Chave, List<String>> baterias(Trilha trilha) {
+        return carregarBaterias(trilha).ids();
     }
 
     /**
