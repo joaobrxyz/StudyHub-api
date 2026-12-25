@@ -2,6 +2,7 @@ package com.example.studyhub.controller;
 
 import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
+import com.example.studyhub.dto.PlanoDoDiaDTO;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
 import com.example.studyhub.dto.ProgressoTrilhaDTO;
 import com.example.studyhub.dto.ProvaDTO;
@@ -47,6 +48,11 @@ public class TrilhaController {
     @GetMapping
     public ResponseEntity<List<ProgressoTrilhaDTO>> listarProgresso() {
         return ResponseEntity.ok(trilhaService.listarProgresso(usuarioService.verificarAutenticacao()));
+    }
+
+    @GetMapping("/plano-do-dia")
+    public ResponseEntity<List<PlanoDoDiaDTO>> planoDoDia() {
+        return ResponseEntity.ok(trilhaService.planoDoDia(usuarioService.verificarAutenticacao()));
     }
 
     @GetMapping("/{slug}")

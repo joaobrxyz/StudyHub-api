@@ -3,6 +3,8 @@ package com.example.studyhub.service;
 import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO.TemaResumo;
+import com.example.studyhub.dto.PlanoDoDiaDTO;
+import com.example.studyhub.dto.PlanoDoDiaDTO.TemaDoDia;
 import com.example.studyhub.dto.ProgressoTrilhaDTO;
 import com.example.studyhub.dto.ProvaDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
@@ -34,6 +36,8 @@ import org.springframework.web.server.ResponseStatusException;
 import java.time.Duration;
 import java.time.Instant;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
@@ -41,6 +45,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Random;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
@@ -51,6 +56,7 @@ import java.util.stream.Stream;
 public class TrilhaService {
 
     static final int QUESTOES_POR_TEMA = 10;
+    private static final int TEMAS_NO_PLANO_DO_DIA = 6;
     private static final Duration VALIDADE_CACHE = Duration.ofHours(1);
 
     @Autowired
@@ -87,12 +93,72 @@ public class TrilhaService {
         }).toList();
     }
 
+    /**
+     * Plano de hoje nas trilhas com prova marcada, da mais próxima para a mais distante. Sem nenhuma,
+     * usa a trilha em que o aluno respondeu por último; quem nunca respondeu recebe a lista vazia.
+     */
+    public List<PlanoDoDiaDTO> planoDoDia(Usuario usuario) {
+        LocalDate hoje = TrilhaCalendario.hoje();
+        List<PlanoDoDiaDTO> comProva = new ArrayList<>();
+        PlanoDoDiaDTO recente = null;
+        LocalDateTime ultimaResposta = null;
+
+        for (Trilha trilha : TrilhaCatalogo.todas()) {
+            Map<Chave, List<String>> baterias = baterias(trilha);
+            if (baterias.isEmpty()) continue;
+            Map<String, HistoricoQuestoes> historico = historico(usuario, baterias.values());
+            LocalDate prova = dataProva(trilha.slug(), usuario);
+
+            if (prova != null && prova.isAfter(hoje)) {
+                comProva.add(planoDoDia(trilha, baterias, historico, hoje, prova));
+                continue;
+            }
+            LocalDateTime ultima = historico.values().stream().map(HistoricoQuestoes::getUltimaResolucao)
+                    .filter(Objects::nonNull).max(Comparator.naturalOrder()).orElse(null);
+            if (ultima != null && (ultimaResposta == null || ultima.isAfter(ultimaResposta))) {
+                ultimaResposta = ultima;
+                recente = planoDoDia(trilha, baterias, historico, hoje, null);
+            }
+        }
+        if (comProva.isEmpty()) return recente == null ? List.of() : List.of(recente);
+        comProva.sort(Comparator.comparing(PlanoDoDiaDTO::dataProva));
+        return comProva;
+    }
+
+    private PlanoDoDiaDTO planoDoDia(Trilha trilha, Map<Chave, List<String>> baterias,
+                                     Map<String, HistoricoQuestoes> historico, LocalDate hoje, LocalDate prova) {
+        List<Chave> pendentes = pendentes(baterias, historico);
+        List<Chave> feitos = baterias.keySet().stream()
+                .filter(c -> !pendentes.contains(c) && concluidoHoje(baterias.get(c), historico, hoje))
+                .toList();
+        int meta = Math.max(feitos.size(),
+                TrilhaCalendario.metaDoDia(pendentes.size(), feitos.size(), hoje, prova));
+
+        List<TemaDoDia> temas = Stream.concat(
+                        feitos.stream(), pendentes.stream().limit(meta - feitos.size()))
+                .limit(Math.max(TEMAS_NO_PLANO_DO_DIA, feitos.size() + 1))
+                .map(c -> new TemaDoDia(c.disciplina().slug(), c.disciplina().titulo(), c.tema().slug(),
+                        c.tema().titulo(), baterias.get(c).size(), respondidas(baterias.get(c), historico),
+                        feitos.contains(c)))
+                .toList();
+
+        return new PlanoDoDiaDTO(trilha.slug(), prova,
+                prova == null ? null : (int) ChronoUnit.DAYS.between(hoje, prova),
+                meta, feitos.size(), idsParaRevisar(historico.values(), hoje).size(), temas);
+    }
+
+    // Só a primeira resposta conta: rever hoje um tema antigo não o torna concluído hoje.
+    private boolean concluidoHoje(List<String> ids, Map<String, HistoricoQuestoes> historico, LocalDate hoje) {
+        return ids.stream().map(historico::get).anyMatch(h -> h.getTentativas() == 1
+                && h.getUltimaResolucao() != null && hoje.equals(TrilhaCalendario.dia(h.getUltimaResolucao())));
+    }
+
     public TrilhaDTO resumo(String slug, Usuario usuario) {
         Trilha trilha = buscarTrilha(slug);
         Map<Chave, List<String>> baterias = baterias(trilha);
         Map<String, HistoricoQuestoes> historico = historico(usuario, baterias.values());
         List<Chave> pendentes = pendentes(baterias, historico);
-        LocalDate hoje = LocalDate.now();
+        LocalDate hoje = TrilhaCalendario.hoje();
         LocalDate dataProva = dataProva(slug, usuario);
 
         List<DisciplinaResumo> disciplinas = new ArrayList<>();
@@ -129,7 +195,7 @@ public class TrilhaService {
         List<Chave> pendentes = pendentes(baterias, historico);
         LocalDate dataProva = dataProva(slug, usuario);
         List<LocalDate> datas = dataProva == null ? List.of()
-                : TrilhaCalendario.distribuir(pendentes.size(), LocalDate.now(), dataProva);
+                : TrilhaCalendario.distribuir(pendentes.size(), TrilhaCalendario.hoje(), dataProva);
 
         List<Chave> temas = baterias.keySet().stream().filter(c -> c.disciplina() == disciplina).toList();
         Set<String> aulas = aulaRepository.findAllById(temas.stream().map(c -> chaveAula(slug, c)).toList())
@@ -176,7 +242,7 @@ public class TrilhaService {
 
     public List<Questao> questoesParaRevisar(String slug, Usuario usuario) {
         Map<String, HistoricoQuestoes> historico = historico(usuario, baterias(buscarTrilha(slug)).values());
-        return carregarQuestoes(idsParaRevisar(historico.values(), LocalDate.now()), usuario);
+        return carregarQuestoes(idsParaRevisar(historico.values(), TrilhaCalendario.hoje()), usuario);
     }
 
     /**
@@ -232,7 +298,7 @@ public class TrilhaService {
             planoRepository.deleteById(PlanoTrilha.chave(usuario.getId(), slug));
             return;
         }
-        if (!dataProva.isAfter(LocalDate.now())) {
+        if (!dataProva.isAfter(TrilhaCalendario.hoje())) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "A data da prova precisa ser futura.");
         }
         planoRepository.save(new PlanoTrilha(usuario.getId(), slug, dataProva));
@@ -350,7 +416,7 @@ public class TrilhaService {
         return historico.stream()
                 .filter(h -> h.getUltimaResolucao() != null)
                 .filter(h -> TrilhaCalendario.deveRevisar(h.getStatusAtual(), h.getErros(), h.getAcertos(),
-                        h.getUltimaResolucao().toLocalDate(), hoje))
+                        TrilhaCalendario.dia(h.getUltimaResolucao()), hoje))
                 .sorted(Comparator.comparing(HistoricoQuestoes::getUltimaResolucao))
                 .map(HistoricoQuestoes::getQuestaoId)
                 .toList();

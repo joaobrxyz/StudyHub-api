@@ -56,4 +56,14 @@ class TrilhaCalendarioTest {
         assertEquals(0, TrilhaCalendario.temasPorDia(0, hoje, hoje.plusDays(67)));
         assertEquals(null, TrilhaCalendario.temasPorDia(10, hoje, hoje));
     }
+
+    @Test
+    void metaDoDiaNaoMudaEnquantoOAlunoConclui() {
+        LocalDate prova = hoje.plusDays(67);
+        assertEquals(3, TrilhaCalendario.metaDoDia(121, 0, hoje, prova));
+        assertEquals(3, TrilhaCalendario.metaDoDia(119, 2, hoje, prova));
+        assertEquals(2, TrilhaCalendario.metaDoDia(50, 0, hoje, null));
+        assertEquals(1, TrilhaCalendario.metaDoDia(1, 0, hoje, null));
+        assertEquals(0, TrilhaCalendario.metaDoDia(0, 0, hoje, prova));
+    }
 }
