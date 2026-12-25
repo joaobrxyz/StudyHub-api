@@ -17,7 +17,7 @@ class TrilhaCatalogoTest {
     private final Trilha trilha = TrilhaCatalogo.buscar("oab").orElseThrow();
 
     private String disciplina(String nome) {
-        return TrilhaCatalogo.identificarDisciplina(trilha, nome).map(Disciplina::slug).orElse("nenhuma");
+        return TrilhaCatalogo.identificarDisciplina(trilha, nome, null).map(Disciplina::slug).orElse("nenhuma");
     }
 
     private String tema(String disciplina, List<String> topicos, String enunciado) {
@@ -68,11 +68,31 @@ class TrilhaCatalogoTest {
 
     @Test
     void cadaTemaEReconhecidoPeloProprioTitulo() {
-        List<String> trocados = trilha.disciplinas().stream().flatMap(d -> d.temas().stream()
-                .filter(t -> !tema(d.slug(), List.of(d.titulo(), t.titulo()), "").equals(t.slug()))
-                .map(t -> d.titulo() + ": " + t.titulo() + " -> "
-                        + tema(d.slug(), List.of(d.titulo(), t.titulo()), ""))).toList();
+        List<String> trocados = TrilhaCatalogo.todas().stream().flatMap(t -> t.disciplinas().stream())
+                .flatMap(d -> d.temas().stream()
+                        .filter(t -> !classificar(d, t.titulo()).equals(t.slug()))
+                        .map(t -> d.titulo() + ": " + t.titulo() + " -> " + classificar(d, t.titulo()))).toList();
         assertEquals(List.of(), trocados);
+    }
+
+    private String classificar(Disciplina disciplina, String topico) {
+        return TrilhaCatalogo.classificar(disciplina, List.of(disciplina.titulo(), topico), "").slug();
+    }
+
+    @Test
+    void noEnemADisciplinaVemDaTaxonomia() {
+        Trilha enem = TrilhaCatalogo.buscar("enem").orElseThrow();
+        String natureza = "Ciências da Natureza e suas Tecnologias";
+        assertEquals("fisica", TrilhaCatalogo.identificarDisciplina(enem, natureza,
+                List.of(natureza, "Física (Ondulatória)")).orElseThrow().slug());
+        assertEquals("quimica", TrilhaCatalogo.identificarDisciplina(enem, natureza,
+                List.of(natureza, "Estequiometria")).orElseThrow().slug());
+        // "História da Arte" em Linguagens não pode virar História
+        assertEquals("artes-e-educacao-fisica", TrilhaCatalogo.identificarDisciplina(enem,
+                "Linguagens, Códigos e suas Tecnologias",
+                List.of("Linguagens", "História da Arte")).orElseThrow().slug());
+        assertEquals("matematica", TrilhaCatalogo.identificarDisciplina(enem,
+                "Matemática e suas Tecnologias", null).orElseThrow().slug());
     }
 
     @Test
@@ -94,7 +114,7 @@ class TrilhaCatalogoTest {
 
     @Test
     void slugsNaoSeRepetemETermosEstaoNormalizados() {
-        for (Disciplina disciplina : trilha.disciplinas()) {
+        for (Disciplina disciplina : TrilhaCatalogo.todas().stream().flatMap(t -> t.disciplinas().stream()).toList()) {
             List<String> slugs = disciplina.temas().stream().map(Tema::slug).toList();
             assertEquals(slugs.size(), new HashSet<>(slugs).size());
             disciplina.temas().forEach(t -> t.termos().forEach(
