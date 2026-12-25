@@ -1,6 +1,8 @@
 package com.example.studyhub.service;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.ZoneId;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
@@ -11,7 +13,32 @@ public final class TrilhaCalendario {
     /** Dias finais antes da prova que ficam livres para revisão. */
     static final int DIAS_DE_REVISAO = 7;
 
+    /** Ritmo de quem ainda não informou a data da prova. */
+    static final int TEMAS_POR_DIA_PADRAO = 2;
+
+    // O servidor roda em UTC: sem isto, o dia do aluno viraria às 21h.
+    private static final ZoneId FUSO = ZoneId.of("America/Sao_Paulo");
+
     private TrilhaCalendario() {}
+
+    public static LocalDate hoje() {
+        return LocalDate.now(FUSO);
+    }
+
+    /** Dia, para o aluno, de um horário gravado no fuso do servidor. */
+    public static LocalDate dia(LocalDateTime horario) {
+        return horario.atZone(ZoneId.systemDefault()).withZoneSameInstant(FUSO).toLocalDate();
+    }
+
+    /**
+     * Quantos temas fazem parte do plano de hoje. Conta os já concluídos hoje como se ainda
+     * faltassem, para a meta não mudar ao longo do dia.
+     */
+    public static int metaDoDia(int pendentes, int feitosHoje, LocalDate hoje, LocalDate prova) {
+        int noInicioDoDia = pendentes + feitosHoje;
+        Integer ritmo = prova == null ? null : temasPorDia(noInicioDoDia, hoje, prova);
+        return Math.min(noInicioDoDia, ritmo == null ? TEMAS_POR_DIA_PADRAO : ritmo);
+    }
 
     /**
      * Revisão espaçada: o erro volta no dia seguinte; depois de acertar, a questão ainda
