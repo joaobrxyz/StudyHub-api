@@ -1,0 +1,292 @@
+package com.example.studyhub.service;
+
+import com.example.studyhub.dto.AulaTrilhaDTO;
+import com.example.studyhub.dto.DisciplinaTrilhaDTO;
+import com.example.studyhub.dto.DisciplinaTrilhaDTO.TemaResumo;
+import com.example.studyhub.dto.TemaDetalheDTO;
+import com.example.studyhub.dto.TrilhaDTO;
+import com.example.studyhub.dto.TrilhaDTO.DisciplinaResumo;
+import com.example.studyhub.dto.TrilhaDTO.ProximoTema;
+import com.example.studyhub.model.AulaTrilha;
+import com.example.studyhub.model.HistoricoQuestoes;
+import com.example.studyhub.model.PlanoTrilha;
+import com.example.studyhub.model.Questao;
+import com.example.studyhub.model.Usuario;
+import com.example.studyhub.repository.AulaTrilhaRepository;
+import com.example.studyhub.repository.HistoricoRepository;
+import com.example.studyhub.repository.PlanoTrilhaRepository;
+import com.example.studyhub.repository.QuestaoRepository;
+import com.example.studyhub.service.TrilhaCatalogo.Disciplina;
+import com.example.studyhub.service.TrilhaCatalogo.Tema;
+import com.example.studyhub.service.TrilhaCatalogo.Trilha;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.mongodb.core.MongoTemplate;
+import org.springframework.data.mongodb.core.query.Criteria;
+import org.springframework.data.mongodb.core.query.Query;
+import org.springframework.http.HttpStatus;
+import org.springframework.stereotype.Service;
+import org.springframework.web.server.ResponseStatusException;
+
+import java.time.Duration;
+import java.time.Instant;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Comparator;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
+
+@Service
+public class TrilhaService {
+
+    static final int QUESTOES_POR_TEMA = 10;
+    private static final Duration VALIDADE_CACHE = Duration.ofMinutes(10);
+
+    @Autowired
+    private MongoTemplate mongoTemplate;
+
+    @Autowired
+    private QuestaoRepository questaoRepository;
+
+    @Autowired
+    private HistoricoRepository historicoRepository;
+
+    @Autowired
+    private AulaTrilhaRepository aulaRepository;
+
+    @Autowired
+    private PlanoTrilhaRepository planoRepository;
+
+    // Guarda só os ids por tema: classificar o acervo a cada acesso seria caro na instância atual.
+    private record Baterias(Map<Chave, List<String>> ids, Instant expiraEm) {}
+
+    private record Chave(Disciplina disciplina, Tema tema) {}
+
+    private final Map<String, Baterias> cache = new ConcurrentHashMap<>();
+
+    public TrilhaDTO resumo(String slug, Usuario usuario) {
+        Trilha trilha = buscarTrilha(slug);
+        Map<Chave, List<String>> baterias = baterias(trilha);
+        Map<String, HistoricoQuestoes> historico = historico(usuario, baterias.values());
+        List<Chave> pendentes = pendentes(baterias, historico);
+        LocalDate hoje = LocalDate.now();
+        LocalDate dataProva = dataProva(slug, usuario);
+
+        List<DisciplinaResumo> disciplinas = new ArrayList<>();
+        for (Disciplina disciplina : trilha.disciplinas()) {
+            List<Chave> temas = baterias.keySet().stream().filter(c -> c.disciplina() == disciplina).toList();
+            if (temas.isEmpty()) continue;
+            List<String> ids = temas.stream().flatMap(c -> baterias.get(c).stream()).toList();
+            disciplinas.add(new DisciplinaResumo(
+                    disciplina.slug(), disciplina.titulo(), disciplina.questoesNaProva(), ids.size(),
+                    respondidas(ids, historico), acertos(ids, historico), temas.size(),
+                    (int) temas.stream().filter(c -> !pendentes.contains(c)).count()));
+        }
+
+        return new TrilhaDTO(
+                slug, trilha.titulo(), dataProva,
+                disciplinas.stream().mapToInt(DisciplinaResumo::totalQuestoes).sum(),
+                disciplinas.stream().mapToInt(DisciplinaResumo::respondidas).sum(),
+                disciplinas.stream().mapToInt(DisciplinaResumo::acertos).sum(),
+                idsParaRevisar(historico.values(), hoje).size(),
+                baterias.size(), baterias.size() - pendentes.size(),
+                dataProva == null ? null : TrilhaCalendario.temasPorDia(pendentes.size(), hoje, dataProva),
+                pendentes.stream().limit(3).map(c -> new ProximoTema(
+                        c.disciplina().slug(), c.disciplina().titulo(), c.tema().slug(), c.tema().titulo())).toList(),
+                disciplinas);
+    }
+
+    public DisciplinaTrilhaDTO detalharDisciplina(String slug, String disciplinaSlug, Usuario usuario) {
+        Trilha trilha = buscarTrilha(slug);
+        Disciplina disciplina = buscarDisciplina(trilha, disciplinaSlug);
+        Map<Chave, List<String>> baterias = baterias(trilha);
+        Map<String, HistoricoQuestoes> historico = historico(usuario, baterias.values());
+
+        // O calendário considera a trilha inteira, não só esta disciplina.
+        List<Chave> pendentes = pendentes(baterias, historico);
+        LocalDate dataProva = dataProva(slug, usuario);
+        List<LocalDate> datas = dataProva == null ? List.of()
+                : TrilhaCalendario.distribuir(pendentes.size(), LocalDate.now(), dataProva);
+
+        List<Chave> temas = baterias.keySet().stream().filter(c -> c.disciplina() == disciplina).toList();
+        Set<String> aulas = aulaRepository.findAllById(temas.stream().map(c -> chaveAula(slug, c)).toList())
+                .stream().map(AulaTrilha::getId).collect(Collectors.toSet());
+
+        return new DisciplinaTrilhaDTO(
+                disciplina.slug(), disciplina.titulo(), disciplina.questoesNaProva(),
+                disciplina.lei(), disciplina.leiUrl(),
+                temas.stream().filter(pendentes::contains).findFirst().map(c -> c.tema().slug()).orElse(null),
+                temas.stream().map(c -> {
+                    List<String> ids = baterias.get(c);
+                    int posicao = pendentes.indexOf(c);
+                    return new TemaResumo(
+                            c.tema().slug(), c.tema().titulo(), c.tema().baseLegal(), ids.size(),
+                            respondidas(ids, historico), acertos(ids, historico),
+                            aulas.contains(chaveAula(slug, c)),
+                            posicao >= 0 && posicao < datas.size() ? datas.get(posicao) : null);
+                }).toList());
+    }
+
+    public TemaDetalheDTO detalharTema(String slug, String disciplinaSlug, String temaSlug, Usuario usuario) {
+        Trilha trilha = buscarTrilha(slug);
+        Chave chave = buscarTema(trilha, disciplinaSlug, temaSlug);
+        Disciplina disciplina = chave.disciplina();
+        Map<Chave, List<String>> baterias = baterias(trilha);
+        List<String> ids = baterias.get(chave);
+        if (ids == null) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Este tema ainda não tem questões.");
+        }
+
+        Map<String, Boolean> resultados = new HashMap<>();
+        historico(usuario, List.of(ids)).forEach((id, h) -> resultados.put(id, acertou(h)));
+
+        List<Chave> ordem = baterias.keySet().stream().filter(c -> c.disciplina() == disciplina).toList();
+        int posicao = ordem.indexOf(chave);
+
+        return new TemaDetalheDTO(
+                chave.tema().slug(), chave.tema().titulo(), disciplina.titulo(), chave.tema().baseLegal(),
+                disciplina.lei(), disciplina.leiUrl(),
+                aulaRepository.findById(chaveAula(slug, chave)).orElse(null),
+                carregarQuestoes(ids, usuario), resultados,
+                posicao + 1 < ordem.size() ? ordem.get(posicao + 1).tema().slug() : null);
+    }
+
+    public List<Questao> questoesParaRevisar(String slug, Usuario usuario) {
+        Map<String, HistoricoQuestoes> historico = historico(usuario, baterias(buscarTrilha(slug)).values());
+        return carregarQuestoes(idsParaRevisar(historico.values(), LocalDate.now()), usuario);
+    }
+
+    public void salvarPlano(String slug, Usuario usuario, LocalDate dataProva) {
+        buscarTrilha(slug);
+        if (dataProva == null) {
+            planoRepository.deleteById(PlanoTrilha.chave(usuario.getId(), slug));
+            return;
+        }
+        if (!dataProva.isAfter(LocalDate.now())) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "A data da prova precisa ser futura.");
+        }
+        planoRepository.save(new PlanoTrilha(usuario.getId(), slug, dataProva));
+    }
+
+    public AulaTrilha salvarAula(String slug, String disciplinaSlug, String temaSlug, AulaTrilhaDTO dto) {
+        buscarTema(buscarTrilha(slug), disciplinaSlug, temaSlug);
+        return aulaRepository.save(new AulaTrilha(
+                slug, disciplinaSlug, temaSlug, dto.videoId(), dto.titulo(), dto.canal()));
+    }
+
+    private Trilha buscarTrilha(String slug) {
+        return TrilhaCatalogo.buscar(slug)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Trilha não encontrada."));
+    }
+
+    private Disciplina buscarDisciplina(Trilha trilha, String disciplinaSlug) {
+        return trilha.disciplina(disciplinaSlug)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Disciplina não encontrada."));
+    }
+
+    private Chave buscarTema(Trilha trilha, String disciplinaSlug, String temaSlug) {
+        Disciplina disciplina = buscarDisciplina(trilha, disciplinaSlug);
+        return disciplina.tema(temaSlug).map(t -> new Chave(disciplina, t))
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Tema não encontrado."));
+    }
+
+    /** Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora. */
+    private Map<Chave, List<String>> baterias(Trilha trilha) {
+        Baterias atual = cache.get(trilha.slug());
+        if (atual != null && atual.expiraEm().isAfter(Instant.now())) return atual.ids();
+
+        Query query = new Query(Criteria.where("instituicao").is(trilha.instituicao()));
+        query.fields().include("disciplina", "topicos", "enunciado", "ano");
+
+        // Provas mais recentes primeiro; o id desempata para a bateria não mudar entre acessos.
+        List<Questao> questoes = mongoTemplate.find(query, Questao.class).stream()
+                .sorted(Comparator.comparing((Questao q) -> q.getAno() == null ? "" : q.getAno()).reversed()
+                        .thenComparing(Questao::getId))
+                .toList();
+
+        Map<Chave, List<String>> encontradas = new HashMap<>();
+        for (Questao questao : questoes) {
+            TrilhaCatalogo.identificarDisciplina(trilha, questao.getDisciplina()).ifPresent(disciplina -> {
+                Tema tema = TrilhaCatalogo.classificar(disciplina, questao.getTopicos(), questao.getEnunciado());
+                List<String> bateria = encontradas.computeIfAbsent(new Chave(disciplina, tema), c -> new ArrayList<>());
+                if (bateria.size() < QUESTOES_POR_TEMA) bateria.add(questao.getId());
+            });
+        }
+
+        Map<Chave, List<String>> ordenadas = new LinkedHashMap<>();
+        for (Disciplina disciplina : trilha.disciplinas()) {
+            Stream.concat(disciplina.temas().stream(), Stream.of(TrilhaCatalogo.OUTROS))
+                    .map(t -> new Chave(disciplina, t))
+                    .filter(encontradas::containsKey)
+                    .forEach(c -> ordenadas.put(c, encontradas.get(c)));
+        }
+        cache.put(trilha.slug(), new Baterias(ordenadas, Instant.now().plus(VALIDADE_CACHE)));
+        return ordenadas;
+    }
+
+    /** Temas com questão sem resposta, começando pelas disciplinas que mais caem na prova. */
+    private List<Chave> pendentes(Map<Chave, List<String>> baterias, Map<String, HistoricoQuestoes> historico) {
+        return baterias.entrySet().stream()
+                .filter(e -> !historico.keySet().containsAll(e.getValue()))
+                .map(Map.Entry::getKey)
+                .sorted(Comparator.comparingInt((Chave c) -> c.disciplina().questoesNaProva()).reversed())
+                .toList();
+    }
+
+    private LocalDate dataProva(String slug, Usuario usuario) {
+        return planoRepository.findById(PlanoTrilha.chave(usuario.getId(), slug))
+                .map(PlanoTrilha::getDataProva).orElse(null);
+    }
+
+    private String chaveAula(String slug, Chave chave) {
+        return AulaTrilha.chave(slug, chave.disciplina().slug(), chave.tema().slug());
+    }
+
+    private int respondidas(List<String> ids, Map<String, HistoricoQuestoes> historico) {
+        return (int) ids.stream().filter(historico::containsKey).count();
+    }
+
+    private int acertos(List<String> ids, Map<String, HistoricoQuestoes> historico) {
+        return (int) ids.stream().filter(id -> acertou(historico.get(id))).count();
+    }
+
+    private Map<String, HistoricoQuestoes> historico(Usuario usuario, Collection<List<String>> ids) {
+        List<String> todos = ids.stream().flatMap(List::stream).toList();
+        return historicoRepository.findByUsuarioIdAndQuestaoIdIn(usuario.getId(), todos).stream()
+                .collect(Collectors.toMap(HistoricoQuestoes::getQuestaoId, h -> h, (a, b) -> a));
+    }
+
+    private List<String> idsParaRevisar(Collection<HistoricoQuestoes> historico, LocalDate hoje) {
+        return historico.stream()
+                .filter(h -> h.getUltimaResolucao() != null)
+                .filter(h -> TrilhaCalendario.deveRevisar(h.getStatusAtual(), h.getErros(), h.getAcertos(),
+                        h.getUltimaResolucao().toLocalDate(), hoje))
+                .sorted(Comparator.comparing(HistoricoQuestoes::getUltimaResolucao))
+                .map(HistoricoQuestoes::getQuestaoId)
+                .toList();
+    }
+
+    private List<Questao> carregarQuestoes(List<String> ids, Usuario usuario) {
+        Map<String, Questao> porId = questaoRepository.findAllById(ids).stream()
+                .collect(Collectors.toMap(Questao::getId, q -> q));
+        List<Questao> questoes = ids.stream().map(porId::get).filter(q -> q != null).toList();
+        if (!usuario.isPremium()) {
+            // A resolução é Premium: não sai do servidor para quem não assina.
+            questoes.forEach(q -> {
+                q.setResolucaoTexto(null);
+                q.setResolucaoVideoId(null);
+            });
+        }
+        return questoes;
+    }
+
+    private boolean acertou(HistoricoQuestoes historico) {
+        return historico != null && "ACERTOU".equals(historico.getStatusAtual());
+    }
+}
