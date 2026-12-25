@@ -22,6 +22,7 @@ import com.example.studyhub.repository.QuestaoRepository;
 import com.example.studyhub.service.TrilhaCatalogo.Disciplina;
 import com.example.studyhub.service.TrilhaCatalogo.Tema;
 import com.example.studyhub.service.TrilhaCatalogo.Trilha;
+import com.example.studyhub.service.TrilhaProva.Prova;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.mongodb.core.MongoTemplate;
 import org.springframework.data.mongodb.core.query.Criteria;
@@ -178,29 +179,36 @@ public class TrilhaService {
         return carregarQuestoes(idsParaRevisar(historico.values(), LocalDate.now()), usuario);
     }
 
-    /** Sorteia uma prova com o número real de questões de cada disciplina, na ordem do catálogo. */
-    public List<String> sortearProva(String slug, Usuario usuario) {
-        Trilha trilha = buscarTrilha(slug);
-        List<Disciplina> cobradas = trilha.disciplinas().stream().filter(d -> d.questoesNaProva() > 0).toList();
-        if (cobradas.isEmpty()) {
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Esta trilha não tem simulado da prova.");
-        }
+    /**
+     * Sorteia as questões de um simulado, na ordem dos blocos da prova. "anteriores" são as questões
+     * dos simulados que o aluno já gerou nesta trilha, mesmo sem entregar.
+     */
+    List<String> sortearProva(String slug, Prova prova, Usuario usuario, List<String> anteriores) {
+        Map<String, List<String>> acervo = carregarBaterias(buscarTrilha(slug)).acervo().entrySet().stream()
+                .collect(Collectors.toMap(e -> e.getKey().slug(), Map.Entry::getValue));
 
-        Map<Disciplina, List<String>> acervo = carregarBaterias(trilha).acervo();
-        Set<String> respondidas = historico(usuario, acervo.values()).keySet();
+        Map<String, Integer> usos = new HashMap<>();
+        historico(usuario, acervo.values()).keySet().forEach(id -> usos.merge(id, 1, Integer::sum));
+        anteriores.forEach(id -> usos.merge(id, 1, Integer::sum));
+
         Random random = new Random();
-        List<String> prova = cobradas.stream()
-                .flatMap(d -> TrilhaProva.sortear(
-                        acervo.getOrDefault(d, List.of()), respondidas, d.questoesNaProva(), random).stream())
+        List<String> questoes = prova.blocos().stream()
+                .flatMap(bloco -> TrilhaProva.sortear(bloco, acervo, usos, random).stream())
                 .toList();
-        if (prova.isEmpty()) {
+        if (questoes.isEmpty()) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Esta trilha ainda não tem questões.");
         }
-        return prova;
+        return questoes;
+    }
+
+    Prova buscarProva(String slug, String prova) {
+        return TrilhaProva.buscar(slug, prova)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Simulado não encontrado."));
     }
 
     public ProvaDTO montarProva(String slug, Simulado simulado, Usuario usuario) {
         Trilha trilha = buscarTrilha(slug);
+        Prova prova = buscarProva(slug, simulado.getProva());
         List<Questao> questoes = new ArrayList<>();
         List<ProvaDTO.Item> itens = new ArrayList<>();
         for (Questao questao : carregarQuestoes(simulado.getQuestoes(), usuario)) {
@@ -214,8 +222,8 @@ public class TrilhaService {
             });
         }
         return new ProvaDTO(simulado.getId(), simulado.getNome(), simulado.getDificuldade(),
-                TrilhaProva.duracaoMinutos(questoes.size()),
-                TrilhaProva.acertosParaPassar(questoes.size()), questoes, itens);
+                prova.minutosPara(questoes.size()),
+                prova.acertosPara(questoes.size()), questoes, itens);
     }
 
     public void salvarPlano(String slug, Usuario usuario, LocalDate dataProva) {

@@ -149,17 +149,24 @@ public class SimuladoService {
         return salvo;
     }
 
-    /** Simulado com a proporção real da prova. Usa o mesmo limite mensal dos automáticos. */
-    public Simulado gerarProva(String trilha, Usuario usuario) {
+    /** Sorteia um simulado da trilha. Usa o mesmo limite mensal dos automáticos. */
+    public Simulado gerarProva(String trilha, String provaSlug, Usuario usuario) {
+        TrilhaProva.Prova prova = trilhaService.buscarProva(trilha, provaSlug);
         verificarLimiteMensal(usuario);
-        List<String> questoes = trilhaService.sortearProva(trilha, usuario);
+
+        List<String> anteriores = repository.findByIdUserOrderByDataDesc(usuario.getId()).stream()
+                .filter(s -> trilha.equals(s.getTrilha()) && s.getQuestoes() != null)
+                .flatMap(s -> s.getQuestoes().stream())
+                .toList();
+        List<String> questoes = trilhaService.sortearProva(trilha, prova, usuario, anteriores);
 
         LocalDate hoje = LocalDate.now(ZoneId.of("America/Sao_Paulo"));
         Simulado simulado = new Simulado(
-                "Simulado " + trilha.toUpperCase() + " " + hoje.format(DateTimeFormatter.ofPattern("dd/MM/yyyy")),
-                "Questões na mesma proporção da prova.", usuario.getId(), questoes, false,
+                prova.titulo() + " " + hoje.format(DateTimeFormatter.ofPattern("dd/MM/yyyy")),
+                "Questões sorteadas da trilha.", usuario.getId(), questoes, false,
                 calcularNivelAutomatico(questoes));
         simulado.setTrilha(trilha);
+        simulado.setProva(prova.slug());
         Simulado salvo = repository.save(simulado);
 
         descontarLimiteMensal(usuario);

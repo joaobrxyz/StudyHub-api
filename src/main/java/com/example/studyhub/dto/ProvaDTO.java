@@ -5,8 +5,10 @@ import com.example.studyhub.model.Questao;
 
 import java.util.List;
 
-/** Simulado no formato da prova. "itens" tem a matéria e o tema de cada questão, na mesma ordem de "questoes". */
-public record ProvaDTO(String id, String nome, Dificuldade dificuldade, int duracaoMinutos, int acertosParaPassar,
+/** Simulado de uma trilha. "acertosParaPassar" é null quando a prova não tem um mínimo.
+ * "itens" tem a matéria e o tema de cada questão, na mesma ordem de "questoes".
+ */
+public record ProvaDTO(String id, String nome, Dificuldade dificuldade, int duracaoMinutos, Integer acertosParaPassar,
                        List<Questao> questoes, List<Item> itens) {
 
     public record Item(String questaoId, String disciplina, String tituloDisciplina, String tema, String tituloTema) {}

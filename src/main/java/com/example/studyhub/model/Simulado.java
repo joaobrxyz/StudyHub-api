@@ -32,8 +32,9 @@ public class Simulado {
 
     private Dificuldade dificuldade;
 
-    // Trilha da prova (ex: "oab"), quando o simulado segue a proporção real de uma. Null nos demais.
+    // Trilha (ex: "enem") e prova (ex: "dia-2") de onde o simulado foi sorteado. Null nos demais.
     private String trilha;
+    private String prova;
 
     public Simulado() {
         this.data = LocalDateTime.now(); // Define a data de criação automaticamente
@@ -80,6 +81,9 @@ public class Simulado {
 
     public String getTrilha() { return trilha; }
     public void setTrilha(String trilha) { this.trilha = trilha; }
+
+    public String getProva() { return prova; }
+    public void setProva(String prova) { this.prova = prova; }
 
     public Dificuldade getDificuldade() {
         return dificuldade;
