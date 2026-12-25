@@ -19,7 +19,8 @@ public final class TrilhaCatalogo {
 
     private static final int TAMANHO_TERMO_CURTO = 5;
 
-    private static final List<Trilha> TRILHAS = List.of(TrilhaOab.TRILHA);
+    private static final List<Trilha> TRILHAS = List.of(
+            TrilhaOab.TRILHA, TrilhaEnem.TRILHA, TrilhaConcursos.TRILHA, TrilhaSoftware.TRILHA, TrilhaJogos.TRILHA);
 
     private TrilhaCatalogo() {}
 
@@ -31,12 +32,23 @@ public final class TrilhaCatalogo {
         }
     }
 
-    public record Disciplina(String slug, String titulo, int questoesNaProva, String lei, String leiUrl,
+    /**
+     * "grupo" é o título sob o qual a disciplina aparece na tela. "area" limita as questões às que
+     * têm esse trecho no campo disciplina; vazia, aceita todas.
+     */
+    public record Disciplina(String slug, String titulo, String grupo, int questoesNaProva,
+                             String lei, String leiUrl, String area,
                              List<String> nomes, List<Tema> temas) {
 
         static Disciplina de(String titulo, int questoesNaProva, String lei, String leiUrl,
                              List<String> nomes, Tema... temas) {
-            return new Disciplina(gerarSlug(titulo), titulo, questoesNaProva, lei, leiUrl, nomes, List.of(temas));
+            String grupo = questoesNaProva >= 6 ? "Mais cobradas" : questoesNaProva >= 3 ? "Peso médio" : "Menos cobradas";
+            return new Disciplina(gerarSlug(titulo), titulo, grupo, questoesNaProva, lei, leiUrl, "", nomes,
+                    List.of(temas));
+        }
+
+        static Disciplina de(String titulo, String grupo, String area, List<String> nomes, Tema... temas) {
+            return new Disciplina(gerarSlug(titulo), titulo, grupo, 0, null, null, area, nomes, List.of(temas));
         }
 
         public Optional<Tema> tema(String temaSlug) {
@@ -45,21 +57,50 @@ public final class TrilhaCatalogo {
         }
     }
 
-    public record Trilha(String slug, String titulo, String instituicao, List<Disciplina> disciplinas) {
+    /**
+     * Com "porTopico", a disciplina é descoberta pela taxonomia. É o caso do ENEM, em que o campo
+     * disciplina guarda só a área ("Ciências da Natureza e suas Tecnologias").
+     */
+    public record Trilha(String slug, String titulo, List<String> instituicoes, boolean porTopico,
+                         List<Disciplina> disciplinas) {
 
         public Optional<Disciplina> disciplina(String disciplinaSlug) {
             return disciplinas.stream().filter(d -> d.slug().equals(disciplinaSlug)).findFirst();
         }
     }
 
+    public static List<Trilha> todas() {
+        return TRILHAS;
+    }
+
     public static Optional<Trilha> buscar(String slug) {
         return TRILHAS.stream().filter(t -> t.slug().equals(slug)).findFirst();
     }
 
+    public static Optional<Disciplina> identificarDisciplina(Trilha trilha, String nomeNoBanco, List<String> topicos) {
+        if (!trilha.porTopico()) return disciplinaPeloNome(trilha.disciplinas(), nomeNoBanco);
+
+        String area = normalizar(nomeNoBanco);
+        List<Disciplina> daArea = trilha.disciplinas().stream().filter(d -> area.contains(d.area())).toList();
+        List<String> niveis = semPrimeiroNivel(topicos);
+
+        for (String nivel : niveis) {
+            Optional<Disciplina> disciplina = disciplinaPeloNome(daArea, nivel);
+            if (disciplina.isPresent()) return disciplina;
+        }
+        // Nenhum nível cita a matéria: usa a que tem um tema parecido.
+        for (String nivel : niveis) {
+            for (Disciplina disciplina : daArea) {
+                if (melhorTema(disciplina, nivel) != OUTROS) return Optional.of(disciplina);
+            }
+        }
+        return disciplinaPeloNome(daArea, nomeNoBanco);
+    }
+
     /** Vence o nome mais longo: "Direito Processual Penal" não pode cair em "Direito Penal". */
-    public static Optional<Disciplina> identificarDisciplina(Trilha trilha, String nomeNoBanco) {
-        String texto = " " + normalizar(nomeNoBanco) + " ";
-        return trilha.disciplinas().stream()
+    private static Optional<Disciplina> disciplinaPeloNome(List<Disciplina> disciplinas, String nome) {
+        String texto = " " + normalizar(nome) + " ";
+        return disciplinas.stream()
                 .filter(d -> tamanhoDoNome(d, texto) > 0)
                 .max(Comparator.comparingInt(d -> tamanhoDoNome(d, texto)));
     }
@@ -73,13 +114,16 @@ public final class TrilhaCatalogo {
      * usado quando ela não aponta nenhum tema, porque ele cita assuntos laterais.
      */
     public static Tema classificar(Disciplina disciplina, List<String> topicos, String enunciado) {
-        // O primeiro nível é a própria disciplina e não ajuda a separar os temas.
-        List<String> niveis = topicos == null || topicos.size() < 2 ? List.of() : topicos.subList(1, topicos.size());
-        for (String nivel : niveis) {
+        for (String nivel : semPrimeiroNivel(topicos)) {
             Tema tema = melhorTema(disciplina, nivel);
             if (tema != OUTROS) return tema;
         }
         return melhorTema(disciplina, enunciado);
+    }
+
+    /** O primeiro nível é a própria disciplina ou área e não ajuda a separar. */
+    private static List<String> semPrimeiroNivel(List<String> topicos) {
+        return topicos == null || topicos.size() < 2 ? List.of() : topicos.subList(1, topicos.size());
     }
 
     private static Tema melhorTema(Disciplina disciplina, String bruto) {

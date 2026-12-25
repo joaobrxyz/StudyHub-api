@@ -3,6 +3,7 @@ package com.example.studyhub.service;
 import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO.TemaResumo;
+import com.example.studyhub.dto.ProgressoTrilhaDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
 import com.example.studyhub.dto.TrilhaDTO;
 import com.example.studyhub.dto.TrilhaDTO.DisciplinaResumo;
@@ -46,7 +47,7 @@ import java.util.stream.Stream;
 public class TrilhaService {
 
     static final int QUESTOES_POR_TEMA = 10;
-    private static final Duration VALIDADE_CACHE = Duration.ofMinutes(10);
+    private static final Duration VALIDADE_CACHE = Duration.ofHours(1);
 
     @Autowired
     private MongoTemplate mongoTemplate;
@@ -70,6 +71,17 @@ public class TrilhaService {
 
     private final Map<String, Baterias> cache = new ConcurrentHashMap<>();
 
+    /** Progresso em todas as trilhas, para a página inicial. */
+    public List<ProgressoTrilhaDTO> listarProgresso(Usuario usuario) {
+        return TrilhaCatalogo.todas().stream().map(trilha -> {
+            Map<Chave, List<String>> baterias = baterias(trilha);
+            Map<String, HistoricoQuestoes> historico = historico(usuario, baterias.values());
+            List<String> ids = baterias.values().stream().flatMap(List::stream).toList();
+            return new ProgressoTrilhaDTO(trilha.slug(), ids.size(), respondidas(ids, historico),
+                    baterias.size(), baterias.size() - pendentes(baterias, historico).size());
+        }).toList();
+    }
+
     public TrilhaDTO resumo(String slug, Usuario usuario) {
         Trilha trilha = buscarTrilha(slug);
         Map<Chave, List<String>> baterias = baterias(trilha);
@@ -84,7 +96,7 @@ public class TrilhaService {
             if (temas.isEmpty()) continue;
             List<String> ids = temas.stream().flatMap(c -> baterias.get(c).stream()).toList();
             disciplinas.add(new DisciplinaResumo(
-                    disciplina.slug(), disciplina.titulo(), disciplina.questoesNaProva(), ids.size(),
+                    disciplina.slug(), disciplina.titulo(), disciplina.grupo(), disciplina.questoesNaProva(), ids.size(),
                     respondidas(ids, historico), acertos(ids, historico), temas.size(),
                     (int) temas.stream().filter(c -> !pendentes.contains(c)).count()));
         }
@@ -196,12 +208,15 @@ public class TrilhaService {
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Tema não encontrado."));
     }
 
-    /** Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora. */
-    private Map<Chave, List<String>> baterias(Trilha trilha) {
+    /**
+     * Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora.
+     * É synchronized para dois acessos simultâneos não lerem o acervo inteiro ao mesmo tempo.
+     */
+    private synchronized Map<Chave, List<String>> baterias(Trilha trilha) {
         Baterias atual = cache.get(trilha.slug());
         if (atual != null && atual.expiraEm().isAfter(Instant.now())) return atual.ids();
 
-        Query query = new Query(Criteria.where("instituicao").is(trilha.instituicao()));
+        Query query = new Query(Criteria.where("instituicao").in(trilha.instituicoes()));
         query.fields().include("disciplina", "topicos", "enunciado", "ano");
 
         // Provas mais recentes primeiro; o id desempata para a bateria não mudar entre acessos.
@@ -212,7 +227,8 @@ public class TrilhaService {
 
         Map<Chave, List<String>> encontradas = new HashMap<>();
         for (Questao questao : questoes) {
-            TrilhaCatalogo.identificarDisciplina(trilha, questao.getDisciplina()).ifPresent(disciplina -> {
+            TrilhaCatalogo.identificarDisciplina(
+                    trilha, questao.getDisciplina(), questao.getTopicos()).ifPresent(disciplina -> {
                 Tema tema = TrilhaCatalogo.classificar(disciplina, questao.getTopicos(), questao.getEnunciado());
                 List<String> bateria = encontradas.computeIfAbsent(new Chave(disciplina, tema), c -> new ArrayList<>());
                 if (bateria.size() < QUESTOES_POR_TEMA) bateria.add(questao.getId());
@@ -230,13 +246,22 @@ public class TrilhaService {
         return ordenadas;
     }
 
-    /** Temas com questão sem resposta, começando pelas disciplinas que mais caem na prova. */
+    /**
+     * Temas com questão sem resposta, começando pelas disciplinas que mais caem na prova.
+     * Disciplinas de mesmo peso se alternam, para não estudar uma inteira antes de ver a próxima.
+     */
     private List<Chave> pendentes(Map<Chave, List<String>> baterias, Map<String, HistoricoQuestoes> historico) {
         return baterias.entrySet().stream()
                 .filter(e -> !historico.keySet().containsAll(e.getValue()))
                 .map(Map.Entry::getKey)
-                .sorted(Comparator.comparingInt((Chave c) -> c.disciplina().questoesNaProva()).reversed())
+                .sorted(Comparator.comparingInt((Chave c) -> c.disciplina().questoesNaProva()).reversed()
+                        .thenComparingInt(this::posicaoNaDisciplina))
                 .toList();
+    }
+
+    private int posicaoNaDisciplina(Chave chave) {
+        int posicao = chave.disciplina().temas().indexOf(chave.tema());
+        return posicao >= 0 ? posicao : Integer.MAX_VALUE; // "Outros temas" fica por último
     }
 
     private LocalDate dataProva(String slug, Usuario usuario) {

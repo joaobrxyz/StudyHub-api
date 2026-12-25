@@ -3,6 +3,7 @@ package com.example.studyhub.controller;
 import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
+import com.example.studyhub.dto.ProgressoTrilhaDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
 import com.example.studyhub.dto.TrilhaDTO;
 import com.example.studyhub.model.AulaTrilha;
@@ -30,6 +31,11 @@ public class TrilhaController {
 
     @Autowired
     private UsuarioService usuarioService;
+
+    @GetMapping
+    public ResponseEntity<List<ProgressoTrilhaDTO>> listarProgresso() {
+        return ResponseEntity.ok(trilhaService.listarProgresso(usuarioService.verificarAutenticacao()));
+    }
 
     @GetMapping("/{slug}")
     public ResponseEntity<TrilhaDTO> resumo(@PathVariable String slug) {

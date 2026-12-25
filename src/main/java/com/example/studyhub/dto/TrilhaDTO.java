@@ -23,6 +23,7 @@ public record TrilhaDTO(
     public record DisciplinaResumo(
             String slug,
             String titulo,
+            String grupo,
             int questoesNaProva,
             int totalQuestoes,
             int respondidas,

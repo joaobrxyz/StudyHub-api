@@ -16,7 +16,8 @@ final class TrilhaOab {
 
     private TrilhaOab() {}
 
-    static final Trilha TRILHA = new Trilha("oab", "OAB 1ª fase", "OAB - FGV", List.of(
+    static final Trilha TRILHA = new Trilha("oab", "OAB 1ª fase",
+            List.of("OAB - FGV"), false, List.of(
             Disciplina.de("Ética Profissional", 8, "Estatuto da Advocacia",
                     "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm",
                     List.of("etica", "estatuto da oab", "estatuto da advocacia"),
@@ -207,7 +208,7 @@ final class TrilhaOab {
                             "fato gerador", "solidariedade", "responsabilidade dos socios", "denuncia espontanea",
                             "substituicao tributaria"),
                     Tema.de("Crédito tributário e lançamento", "CTN, arts. 139 a 150",
-                            "credito tributario", "lancamento"),
+                            "lancamento"),
                     Tema.de("Suspensão, extinção e exclusão do crédito", "CTN, arts. 151 a 182",
                             "suspensao da exigibilidade", "suspensao do credito", "extincao", "exclusao do credito",
                             "prescricao", "decadencia", "parcelamento", "moratoria", "isencao", "anistia",
