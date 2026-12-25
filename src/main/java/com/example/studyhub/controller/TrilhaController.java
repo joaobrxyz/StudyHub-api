@@ -1,0 +1,71 @@
+package com.example.studyhub.controller;
+
+import com.example.studyhub.dto.AulaTrilhaDTO;
+import com.example.studyhub.dto.DisciplinaTrilhaDTO;
+import com.example.studyhub.dto.PlanoTrilhaDTO;
+import com.example.studyhub.dto.TemaDetalheDTO;
+import com.example.studyhub.dto.TrilhaDTO;
+import com.example.studyhub.model.AulaTrilha;
+import com.example.studyhub.model.Questao;
+import com.example.studyhub.service.TrilhaService;
+import com.example.studyhub.service.UsuarioService;
+import jakarta.validation.Valid;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/trilhas")
+public class TrilhaController {
+
+    @Autowired
+    private TrilhaService trilhaService;
+
+    @Autowired
+    private UsuarioService usuarioService;
+
+    @GetMapping("/{slug}")
+    public ResponseEntity<TrilhaDTO> resumo(@PathVariable String slug) {
+        return ResponseEntity.ok(trilhaService.resumo(slug, usuarioService.verificarAutenticacao()));
+    }
+
+    @GetMapping("/{slug}/disciplinas/{disciplina}")
+    public ResponseEntity<DisciplinaTrilhaDTO> detalharDisciplina(@PathVariable String slug,
+                                                                  @PathVariable String disciplina) {
+        return ResponseEntity.ok(
+                trilhaService.detalharDisciplina(slug, disciplina, usuarioService.verificarAutenticacao()));
+    }
+
+    @GetMapping("/{slug}/disciplinas/{disciplina}/temas/{tema}")
+    public ResponseEntity<TemaDetalheDTO> detalharTema(@PathVariable String slug, @PathVariable String disciplina,
+                                                       @PathVariable String tema) {
+        return ResponseEntity.ok(
+                trilhaService.detalharTema(slug, disciplina, tema, usuarioService.verificarAutenticacao()));
+    }
+
+    // Recurso Premium, como o filtro "Meus Erros"
+    @GetMapping("/{slug}/revisao")
+    public ResponseEntity<List<Questao>> revisao(@PathVariable String slug) {
+        return ResponseEntity.ok(trilhaService.questoesParaRevisar(slug, usuarioService.verificarAcessoPremium()));
+    }
+
+    @PutMapping("/{slug}/plano")
+    public ResponseEntity<Void> salvarPlano(@PathVariable String slug, @RequestBody PlanoTrilhaDTO dto) {
+        trilhaService.salvarPlano(slug, usuarioService.verificarAutenticacao(), dto.dataProva());
+        return ResponseEntity.noContent().build();
+    }
+
+    @PutMapping("/{slug}/disciplinas/{disciplina}/temas/{tema}/aula")
+    public ResponseEntity<AulaTrilha> salvarAula(@PathVariable String slug, @PathVariable String disciplina,
+                                                 @PathVariable String tema, @Valid @RequestBody AulaTrilhaDTO dto) {
+        usuarioService.verificarPermissaoAdmin();
+        return ResponseEntity.ok(trilhaService.salvarAula(slug, disciplina, tema, dto));
+    }
+}
