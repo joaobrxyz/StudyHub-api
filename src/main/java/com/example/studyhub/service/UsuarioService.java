@@ -66,6 +66,16 @@ public class UsuarioService {
         return user;
     }
 
+    /** Resolução é recurso Premium. O admin também vê, para revisar o conteúdo. */
+    public boolean podeVerResolucao() {
+        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+        if (authentication == null || authentication instanceof AnonymousAuthenticationToken) return false;
+
+        return buscarPorEmail(authentication.getName())
+                .map(u -> u.isPremium() || "ADMIN".equalsIgnoreCase(u.getRole()))
+                .orElse(false);
+    }
+
     // Buscar usuário por e-mail
     public Optional<Usuario> buscarPorEmail(String email) {
         return repository.findByEmail(email);

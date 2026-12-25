@@ -10,6 +10,7 @@ import com.mercadopago.client.payment.PaymentClient;
 import com.mercadopago.resources.payment.Payment; // Import correto do recurso
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -66,14 +67,25 @@ public class WebhookController {
         if ("approved".equals(payment.getStatus()) && payment.getExternalReference() != null) {
             String usuarioId = payment.getExternalReference();
 
-            // Salva o registro do pagamento no seu histórico
-            // Usei getPaymentMethodId() que é o padrão do SDK do Mercado Pago
-            Pagamento pagamento = new Pagamento(usuarioId, paymentId, payment.getStatus(), payment.getPaymentMethodId());
-            pagamentoRepository.save(pagamento);
+            // Usa o ID devolvido pelo Mercado Pago: o do aviso poderia vir como "0123" e parecer outro pagamento
+            String idConfirmado = String.valueOf(payment.getId());
 
-            // Busca o usuário e ativa o Premium
+            // Cobre os pagamentos antigos, gravados com um _id próprio
+            if (pagamentoRepository.existsByMercadoPagoId(idConfirmado)) return;
+
             Usuario usuario = usuarioRepository.findById(usuarioId)
                     .orElseThrow(() -> new RuntimeException("Usuário não encontrado: " + usuarioId));
+
+            // Cada pagamento vale uma única vez. Com o ID do Mercado Pago como _id, o insert falha
+            // se o mesmo aviso chegar de novo, mesmo que dois cheguem juntos.
+            Pagamento pagamento = new Pagamento(usuarioId, idConfirmado, payment.getStatus(), payment.getPaymentMethodId());
+            pagamento.setId(idConfirmado);
+            try {
+                pagamentoRepository.insert(pagamento);
+            } catch (DuplicateKeyException e) {
+                return;
+            }
+
             LocalDateTime dataAtual = LocalDateTime.now();
             LocalDateTime novaDataExpiracao;
 
