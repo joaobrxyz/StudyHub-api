@@ -59,24 +59,10 @@ public class HistoricoQuestoesService {
         mongoTemplate.upsert(query, update, HistoricoQuestoes.class);
 
         Usuario usuario = mongoTemplate.findById(usuarioId, Usuario.class);
-        if (usuario != null) {
-            LocalDate hoje = LocalDate.now();
-            LocalDate ultima = usuario.getDataUltimaAtividade();
-
-            // Se ele ainda não estudou hoje
-            if (ultima == null || !ultima.equals(hoje)) {
-                if (ultima != null && ultima.equals(hoje.minusDays(1))) {
-                    // Estudou ontem? Aumenta o streak
-                    usuario.setStreakAtual(usuario.getStreakAtual() + 1);
-                } else {
-                    // Ficou um dia sem estudar? Reseta para 1
-                    usuario.setStreakAtual(1);
-                }
-                usuario.setDataUltimaAtividade(hoje);
-                mongoTemplate.save(usuario);
-            }
+        if (usuario != null && usuario.registrarEstudo(TrilhaCalendario.hoje())) {
+            mongoTemplate.save(usuario);
         }
-        Query queryVol = new Query(Criteria.where("usuarioId").is(usuarioId).and("data").is(LocalDate.now()));
+        Query queryVol = new Query(Criteria.where("usuarioId").is(usuarioId).and("data").is(TrilhaCalendario.hoje()));
         Update updateVol = new Update().inc("quantidade", 1); // +1 questão no dia de hoje
 
         mongoTemplate.upsert(queryVol, updateVol, VolumeEstudo.class);
@@ -145,7 +131,7 @@ public class HistoricoQuestoesService {
         }).toList();
     }
     public List<VolumeEstudo> buscarEvolucaoSemanal(String usuarioId) {
-        LocalDate seteDiasAtras = LocalDate.now().minusDays(6);
+        LocalDate seteDiasAtras = TrilhaCalendario.hoje().minusDays(6);
         Query query = new Query(Criteria.where("usuarioId").is(usuarioId)
                 .and("data").gte(seteDiasAtras))
                 .with(Sort.by(Sort.Direction.ASC, "data"));
@@ -186,23 +172,12 @@ public class HistoricoQuestoesService {
 
         // Lógica de Streak: Atualiza apenas uma vez por lote
         Usuario usuario = mongoTemplate.findById(usuarioId, Usuario.class);
-        if (usuario != null) {
-            LocalDate hoje = LocalDate.now();
-            LocalDate ultima = usuario.getDataUltimaAtividade();
-
-            if (ultima == null || !ultima.equals(hoje)) {
-                if (ultima != null && ultima.equals(hoje.minusDays(1))) {
-                    usuario.setStreakAtual(usuario.getStreakAtual() + 1);
-                } else {
-                    usuario.setStreakAtual(1);
-                }
-                usuario.setDataUltimaAtividade(hoje);
-                mongoTemplate.save(usuario);
-            }
+        if (usuario != null && usuario.registrarEstudo(TrilhaCalendario.hoje())) {
+            mongoTemplate.save(usuario);
         }
 
         // Lógica de Volume: Incrementa o total de questões do lote de uma vez
-        Query queryVol = new Query(Criteria.where("usuarioId").is(usuarioId).and("data").is(LocalDate.now()));
+        Query queryVol = new Query(Criteria.where("usuarioId").is(usuarioId).and("data").is(TrilhaCalendario.hoje()));
         Update updateVol = new Update().inc("quantidade", dtos.size());
         mongoTemplate.upsert(queryVol, updateVol, VolumeEstudo.class);
     }

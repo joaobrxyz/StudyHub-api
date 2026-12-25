@@ -3,6 +3,7 @@ package com.example.studyhub.controller;
 import com.example.studyhub.dto.UpdateUserDTO;
 import com.example.studyhub.dto.UserDTO;
 import com.example.studyhub.model.Usuario;
+import com.example.studyhub.service.TrilhaCalendario;
 import com.example.studyhub.service.SimuladoService;
 import com.example.studyhub.service.UsuarioService;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -30,7 +31,7 @@ public class UsuarioController {
         long qtdSimulados = simuladoService.contarSimuladosPorUsuario(usuario.getId());
 
         // Mapeia para o DTO de resposta (criaremos no próximo passo)
-        UserDTO response = new UserDTO(usuario.getNome(), usuario.getEmail(), qtdSimulados, usuario.getCurso(), usuario.getStreakAtual(), usuario.isPremium(), usuario.getDataFimPremium());
+        UserDTO response = new UserDTO(usuario.getNome(), usuario.getEmail(), qtdSimulados, usuario.getCurso(), usuario.calcularStreak(TrilhaCalendario.hoje()), usuario.isPremium(), usuario.getDataFimPremium());
 
         return ResponseEntity.ok(response);
     }
