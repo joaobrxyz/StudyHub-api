@@ -114,6 +114,9 @@ class TrilhaCatalogoTest {
 
     @Test
     void slugsNaoSeRepetemETermosEstaoNormalizados() {
+        for (Trilha t : TrilhaCatalogo.todas()) {
+            assertEquals((long) t.disciplinas().size(), t.disciplinas().stream().map(Disciplina::slug).distinct().count());
+        }
         for (Disciplina disciplina : TrilhaCatalogo.todas().stream().flatMap(t -> t.disciplinas().stream()).toList()) {
             List<String> slugs = disciplina.temas().stream().map(Tema::slug).toList();
             assertEquals(slugs.size(), new HashSet<>(slugs).size());

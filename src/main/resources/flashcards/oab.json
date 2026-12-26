@@ -1,0 +1,3434 @@
+[
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "Quais atividades são privativas da advocacia?",
+    "verso": "Postular em juízo e prestar consultoria, assessoria e direção jurídicas.",
+    "fonte": "Estatuto da OAB, art. 1º, I e II"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "É preciso ser advogado para impetrar habeas corpus?",
+    "verso": "Não. O habeas corpus não é atividade privativa da advocacia, em nenhuma instância ou tribunal.",
+    "fonte": "Estatuto da OAB, art. 1º, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "O que o contrato social de uma pessoa jurídica precisa ter para ser registrado?",
+    "verso": "O visto de um advogado, sob pena de nulidade.",
+    "fonte": "Estatuto da OAB, art. 1º, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "O advogado pode divulgar a advocacia junto com outra atividade?",
+    "verso": "Não. A divulgação conjunta é vedada.",
+    "fonte": "Estatuto da OAB, art. 1º, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "O que acontece com o ato privativo de advogado praticado por quem não é inscrito na OAB?",
+    "verso": "É nulo, sem prejuízo das sanções civis, penais e administrativas.",
+    "fonte": "Estatuto da OAB, art. 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "Vale o ato praticado por advogado suspenso ou licenciado?",
+    "verso": "Não, é nulo. O mesmo vale para o impedido, no âmbito do impedimento, e para quem passou a exercer atividade incompatível.",
+    "fonte": "Estatuto da OAB, art. 4º, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "Em caso de urgência, em quanto tempo o advogado precisa apresentar a procuração?",
+    "verso": "Em 15 dias, prorrogáveis por igual período.",
+    "fonte": "Estatuto da OAB, art. 5º, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "Depois de renunciar, por quanto tempo o advogado continua representando o cliente?",
+    "verso": "Por 10 dias após a notificação da renúncia, salvo se for substituído antes.",
+    "fonte": "Estatuto da OAB, art. 5º, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "atividade-da-advocacia-e-mandato",
+    "frente": "Consultoria e assessoria jurídicas dependem de mandato ou contrato escrito?",
+    "verso": "Não. Podem ser verbais ou por escrito e independem de mandato ou contrato de honorários.",
+    "fonte": "Estatuto da OAB, art. 5º, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Existe hierarquia entre advogados, juízes e membros do Ministério Público?",
+    "verso": "Não. Todos devem se tratar com consideração e respeito recíprocos.",
+    "fonte": "Estatuto da OAB, art. 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Onde o advogado fica preso antes do trânsito em julgado?",
+    "verso": "Em sala de Estado Maior. Se não houver, em prisão domiciliar.",
+    "fonte": "Estatuto da OAB, art. 7º, V"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Quando o advogado pode ser preso em flagrante por motivo ligado à profissão?",
+    "verso": "Só em caso de crime inafiançável.",
+    "fonte": "Estatuto da OAB, art. 7º, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Quem deve estar presente na prisão em flagrante do advogado por motivo ligado à profissão?",
+    "verso": "Um representante da OAB, sob pena de nulidade.",
+    "fonte": "Estatuto da OAB, art. 7º, IV"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "O advogado precisa de procuração para conversar com o cliente preso?",
+    "verso": "Não. Pode se comunicar com ele pessoal e reservadamente, mesmo sem procuração.",
+    "fonte": "Estatuto da OAB, art. 7º, III"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Quanto tempo o advogado espera por um ato judicial antes de poder se retirar?",
+    "verso": "30 minutos após o horário marcado, se a autoridade ainda não tiver chegado. Ele deve protocolar uma comunicação em juízo.",
+    "fonte": "Estatuto da OAB, art. 7º, XX"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "O que é preciso para quebrar a inviolabilidade do escritório de advocacia?",
+    "verso": "Indícios de crime praticado por advogado, decisão judicial motivada e mandado específico, cumprido na presença de representante da OAB.",
+    "fonte": "Estatuto da OAB, art. 7º, § 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Violar as prerrogativas do art. 7º, II a V, é crime?",
+    "verso": "Sim. A pena é de detenção de 2 a 4 anos, e multa.",
+    "fonte": "Estatuto da OAB, art. 7º-B"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Cite dois direitos da advogada gestante nos tribunais.",
+    "verso": "Entrar sem passar por detector de metais e raio X, e ter vaga reservada na garagem dos fóruns.",
+    "fonte": "Estatuto da OAB, art. 7º-A, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "direitos-e-prerrogativas",
+    "frente": "Que direito tem a advogada que deu à luz ou adotou e é a única patrona da causa?",
+    "verso": "A suspensão dos prazos processuais, desde que notifique o cliente por escrito.",
+    "fonte": "Estatuto da OAB, art. 7º-A, IV"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "Quais são os requisitos para se inscrever como advogado?",
+    "verso": "Capacidade civil, diploma em Direito, título de eleitor e quitação militar (se brasileiro), aprovação no Exame de Ordem, não exercer atividade incompatível, idoneidade moral e compromisso perante o conselho.",
+    "fonte": "Estatuto da OAB, art. 8º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "Que quórum é exigido para declarar a inidoneidade moral de um candidato?",
+    "verso": "Dois terços dos votos de todos os membros do conselho competente.",
+    "fonte": "Estatuto da OAB, art. 8º, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "Em qual Conselho Seccional o estagiário se inscreve?",
+    "verso": "No do lugar onde fica o seu curso jurídico.",
+    "fonte": "Estatuto da OAB, art. 9º, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "Quando o advogado precisa de inscrição suplementar em outro estado?",
+    "verso": "Quando passa a atuar ali com habitualidade: mais de cinco causas por ano.",
+    "fonte": "Estatuto da OAB, art. 10, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "O advogado mudou o domicílio profissional para outro estado. O que ele deve fazer?",
+    "verso": "Pedir a transferência da inscrição para o Conselho Seccional correspondente.",
+    "fonte": "Estatuto da OAB, art. 10, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "Atividade incompatível: quando a inscrição é cancelada e quando é licenciada?",
+    "verso": "Exercício definitivo leva ao cancelamento. Exercício temporário leva à licença.",
+    "fonte": "Estatuto da OAB, arts. 11, IV, e 12, II"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "Além da atividade incompatível definitiva, o que cancela a inscrição?",
+    "verso": "Pedido do advogado, exclusão, falecimento ou perda de um dos requisitos da inscrição.",
+    "fonte": "Estatuto da OAB, art. 11"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "inscricao-na-oab-e-estagio",
+    "frente": "Quem teve a inscrição cancelada recupera o número antigo ao pedir uma nova?",
+    "verso": "Não. O novo pedido não restaura o número anterior.",
+    "fonte": "Estatuto da OAB, art. 11, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "Quais tipos de sociedade os advogados podem formar?",
+    "verso": "Sociedade simples de prestação de serviços de advocacia ou sociedade unipessoal de advocacia.",
+    "fonte": "Estatuto da OAB, art. 15"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "Como a sociedade de advogados adquire personalidade jurídica?",
+    "verso": "Com o registro aprovado no Conselho Seccional da OAB onde tem sede.",
+    "fonte": "Estatuto da OAB, art. 15, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "O advogado pode integrar duas sociedades de advocacia?",
+    "verso": "Não na mesma área territorial do Conselho Seccional.",
+    "fonte": "Estatuto da OAB, art. 15, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "Sócios da mesma sociedade podem defender clientes com interesses opostos?",
+    "verso": "Não podem representar em juízo clientes de interesses opostos.",
+    "fonte": "Estatuto da OAB, art. 15, § 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "A sociedade de advogados pode ser registrada na junta comercial ou em cartório?",
+    "verso": "Não. O registro é feito na OAB.",
+    "fonte": "Estatuto da OAB, art. 16, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "A sociedade de advogados pode ter nome de fantasia?",
+    "verso": "Não. Também não pode ter forma de sociedade empresária.",
+    "fonte": "Estatuto da OAB, art. 16"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "Como se forma o nome da sociedade unipessoal de advocacia?",
+    "verso": "Com o nome do titular, completo ou parcial, e a expressão \"Sociedade Individual de Advocacia\".",
+    "fonte": "Estatuto da OAB, art. 16, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "Como o sócio responde pelos danos causados ao cliente?",
+    "verso": "De forma subsidiária e ilimitada, sem prejuízo da responsabilidade disciplinar.",
+    "fonte": "Estatuto da OAB, art. 17"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "sociedade-de-advogados",
+    "frente": "O advogado associado tem vínculo de emprego com a sociedade?",
+    "verso": "Não. A associação é feita por contrato próprio, registrado no Conselho Seccional.",
+    "fonte": "Estatuto da OAB, arts. 17-A e 17-B"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "advogado-empregado",
+    "frente": "A relação de emprego reduz a independência do advogado?",
+    "verso": "Não. Ela não retira a isenção técnica nem a independência profissional.",
+    "fonte": "Estatuto da OAB, art. 18"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "advogado-empregado",
+    "frente": "O advogado empregado é obrigado a cuidar de causas pessoais do empregador?",
+    "verso": "Não, se estiverem fora da relação de emprego.",
+    "fonte": "Estatuto da OAB, art. 18, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "advogado-empregado",
+    "frente": "Em quais regimes o advogado empregado pode trabalhar?",
+    "verso": "Presencial, não presencial (teletrabalho) ou misto.",
+    "fonte": "Estatuto da OAB, art. 18, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "advogado-empregado",
+    "frente": "Qual é a jornada do advogado empregado que presta serviço para empresas?",
+    "verso": "Até 8 horas por dia e 40 horas por semana.",
+    "fonte": "Estatuto da OAB, art. 20"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "advogado-empregado",
+    "frente": "Qual é o adicional de hora extra do advogado empregado?",
+    "verso": "No mínimo 100% sobre a hora normal, mesmo com contrato escrito.",
+    "fonte": "Estatuto da OAB, art. 20, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "advogado-empregado",
+    "frente": "Qual é o horário noturno do advogado empregado e o adicional?",
+    "verso": "Das 20h às 5h, com adicional de 25%.",
+    "fonte": "Estatuto da OAB, art. 20, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "advogado-empregado",
+    "frente": "Nas causas do empregador, de quem são os honorários de sucumbência?",
+    "verso": "Dos advogados empregados.",
+    "fonte": "Estatuto da OAB, art. 21"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "Quais são os três tipos de honorários advocatícios?",
+    "verso": "Convencionados, fixados por arbitramento judicial e de sucumbência.",
+    "fonte": "Estatuto da OAB, art. 22"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "Sem combinar a forma de pagamento, quando os honorários são devidos?",
+    "verso": "Um terço no início, um terço até a decisão de primeira instância e o restante no final.",
+    "fonte": "Estatuto da OAB, art. 22, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "Como o advogado recebe os honorários contratuais direto do valor da causa?",
+    "verso": "Juntando o contrato aos autos antes de ser expedido o mandado de levantamento ou o precatório.",
+    "fonte": "Estatuto da OAB, art. 22, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "A quem pertencem os honorários de sucumbência?",
+    "verso": "Ao advogado, que pode executar essa parte da sentença em nome próprio.",
+    "fonte": "Estatuto da OAB, art. 23"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "Que força tem o contrato escrito de honorários?",
+    "verso": "É título executivo, e o crédito é privilegiado em falência, recuperação judicial e concurso de credores.",
+    "fonte": "Estatuto da OAB, art. 24"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "Em quanto tempo prescreve a cobrança de honorários?",
+    "verso": "Em 5 anos.",
+    "fonte": "Estatuto da OAB, art. 25"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "O advogado substabelecido com reserva de poderes pode cobrar honorários sozinho?",
+    "verso": "Não. Precisa da intervenção de quem substabeleceu, salvo se tiver contrato próprio com o cliente.",
+    "fonte": "Estatuto da OAB, art. 26"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "No bloqueio universal dos bens do cliente, quanto pode ser liberado para honorários?",
+    "verso": "Até 20% dos bens bloqueados, exceto em causas da Lei de Drogas.",
+    "fonte": "Estatuto da OAB, art. 24-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "Qual é o limite da cláusula quota litis?",
+    "verso": "Os honorários devem ser em dinheiro e, somados aos de sucumbência, não podem superar o que o cliente ganhou.",
+    "fonte": "Código de Ética da OAB, art. 50"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "honorarios-advocaticios",
+    "frente": "O advogado pode receber honorários por cartão de crédito?",
+    "verso": "Sim. É permitido, com credenciamento junto a uma operadora.",
+    "fonte": "Código de Ética da OAB, art. 53"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "Qual é a diferença entre incompatibilidade e impedimento?",
+    "verso": "Incompatibilidade é a proibição total de advogar. Impedimento é a proibição parcial.",
+    "fonte": "Estatuto da OAB, art. 27"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "Quem exerce atividade incompatível pode advogar em causa própria?",
+    "verso": "A regra é não: a proibição alcança até a causa própria.",
+    "fonte": "Estatuto da OAB, art. 28"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "O prefeito pode advogar durante o mandato?",
+    "verso": "Não. O chefe do Poder Executivo exerce função incompatível.",
+    "fonte": "Estatuto da OAB, art. 28, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "Quem se afasta temporariamente do cargo incompatível pode voltar a advogar?",
+    "verso": "Não. A incompatibilidade permanece enquanto o afastamento for temporário.",
+    "fonte": "Estatuto da OAB, art. 28, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "O gerente de banco pode advogar?",
+    "verso": "Não. Função de direção ou gerência em instituição financeira é incompatível, inclusive em banco privado.",
+    "fonte": "Estatuto da OAB, art. 28, VIII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "Contra quem o servidor público em geral é impedido de advogar?",
+    "verso": "Contra a Fazenda Pública que o remunera ou à qual está vinculada a entidade que o emprega.",
+    "fonte": "Estatuto da OAB, art. 30, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "Qual é o impedimento dos membros do Poder Legislativo?",
+    "verso": "Não podem advogar contra nem a favor de pessoas jurídicas de direito público e outras entidades ligadas ao poder público.",
+    "fonte": "Estatuto da OAB, art. 30, II"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "O professor de curso jurídico em universidade pública tem o impedimento do servidor?",
+    "verso": "Não. Os docentes dos cursos jurídicos são exceção.",
+    "fonte": "Estatuto da OAB, art. 30, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "incompatibilidades-e-impedimentos",
+    "frente": "Em que situação o procurador-geral pode advogar durante o cargo?",
+    "verso": "Só nas atividades ligadas à função que exerce.",
+    "fonte": "Estatuto da OAB, art. 29"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "Quando o advogado responde pelos atos que pratica na profissão?",
+    "verso": "Quando age com dolo ou culpa.",
+    "fonte": "Estatuto da OAB, art. 32"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "Na lide temerária, quando o advogado responde junto com o cliente?",
+    "verso": "Quando se une a ele para lesar a parte contrária. A responsabilidade é solidária e apurada em ação própria.",
+    "fonte": "Estatuto da OAB, art. 32, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "O advogado pode aceitar procuração de quem já tem advogado na causa?",
+    "verso": "Só com o prévio conhecimento do colega, salvo motivo justo ou medida urgente e inadiável.",
+    "fonte": "Código de Ética da OAB, art. 14"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "Ao renunciar, o advogado deve explicar o motivo?",
+    "verso": "Não. A renúncia é feita sem mencionar o motivo.",
+    "fonte": "Código de Ética da OAB, art. 16"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "O cliente que revoga o mandato deixa de dever os honorários contratados?",
+    "verso": "Não. Ele continua obrigado a pagar, e o advogado mantém o direito à sucumbência proporcional.",
+    "fonte": "Código de Ética da OAB, art. 17"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "O que é preciso para substabelecer sem reserva de poderes?",
+    "verso": "O prévio e inequívoco conhecimento do cliente.",
+    "fonte": "Código de Ética da OAB, art. 26, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "O advogado pode ser patrono e preposto do mesmo cliente no mesmo processo?",
+    "verso": "Não, ao mesmo tempo é proibido.",
+    "fonte": "Código de Ética da OAB, art. 25"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "O sigilo profissional depende de pedido do cliente?",
+    "verso": "Não. O sigilo é de ordem pública.",
+    "fonte": "Código de Ética da OAB, art. 36"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "Quando o sigilo profissional pode ceder?",
+    "verso": "Em situações excepcionais de justa causa, como grave ameaça à vida ou à honra, ou para a defesa do próprio advogado.",
+    "fonte": "Código de Ética da OAB, art. 37"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "O advogado pode recusar uma defesa criminal por achar o acusado culpado?",
+    "verso": "A opinião dele sobre a culpa não deve ser considerada: assumir a defesa criminal é direito e dever do advogado.",
+    "fonte": "Código de Ética da OAB, art. 23"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "etica-sigilo-e-relacao-com-o-cliente",
+    "frente": "O que é advocacia pro bono?",
+    "verso": "A prestação gratuita, eventual e voluntária de serviços a instituições sem fins econômicos ou a pessoas sem recursos.",
+    "fonte": "Código de Ética da OAB, art. 30"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "Que caráter deve ter a publicidade do advogado?",
+    "verso": "Meramente informativo, com discrição e sobriedade, sem captar clientela.",
+    "fonte": "Código de Ética da OAB, art. 39"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "O advogado pode anunciar em rádio, cinema ou televisão?",
+    "verso": "Não. Esses meios são vedados.",
+    "fonte": "Código de Ética da OAB, art. 40, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "O advogado pode anunciar em outdoor, muro ou veículo?",
+    "verso": "Não. São meios vedados, assim como panfletos e mala direta para captar clientes.",
+    "fonte": "Código de Ética da OAB, art. 40"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "O que o cartão de visita do advogado precisa trazer?",
+    "verso": "O nome do advogado, ou da sociedade, e o número de inscrição na OAB.",
+    "fonte": "Código de Ética da OAB, art. 44"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "Qual é a diferença entre publicidade ativa e passiva?",
+    "verso": "A ativa alcança um público indeterminado, mesmo quem não procurou. A passiva alcança só quem buscou a informação ou aceitou recebê-la.",
+    "fonte": "Provimento 205/2021, art. 2º, VI e VII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "O advogado pode divulgar descontos ou serviço gratuito para atrair clientes?",
+    "verso": "Não. Também não pode usar valores ou forma de pagamento para captar clientela.",
+    "fonte": "Provimento 205/2021, art. 3º, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "O advogado pode usar anúncios como o Google Ads?",
+    "verso": "Sim, quando respondem a uma busca iniciada pelo próprio interessado e com palavras de acordo com a ética.",
+    "fonte": "Provimento 205/2021, Anexo Único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "O advogado pode pagar para aparecer em ranking ou receber prêmio?",
+    "verso": "Não. É vedado pagar por essas honrarias.",
+    "fonte": "Provimento 205/2021, art. 5º, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "O advogado pode mostrar carros e viagens na publicidade profissional?",
+    "verso": "Não. É vedada a ostentação de bens ligados à profissão, assim como prometer resultados ou usar casos concretos.",
+    "fonte": "Provimento 205/2021, art. 6º, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "publicidade-profissional",
+    "frente": "Atender clientes em coworking é infração ética?",
+    "verso": "Não. É permitido, mas o advogado não pode fazer publicidade junto com as outras empresas do local.",
+    "fonte": "Provimento 205/2021, art. 8º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Quais são as quatro sanções disciplinares?",
+    "verso": "Censura, suspensão, exclusão e multa.",
+    "fonte": "Estatuto da OAB, art. 35"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Em que caso a censura pode virar advertência?",
+    "verso": "Quando há circunstância atenuante. A advertência é feita em ofício reservado, sem registro nos assentamentos.",
+    "fonte": "Estatuto da OAB, art. 36, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Quanto tempo dura a suspensão?",
+    "verso": "De 30 dias a 12 meses, em regra.",
+    "fonte": "Estatuto da OAB, art. 37, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Quanto dura a suspensão de quem se recusa a prestar contas ao cliente?",
+    "verso": "Até pagar integralmente a dívida, com correção monetária.",
+    "fonte": "Estatuto da OAB, art. 37, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Quando se aplica a exclusão?",
+    "verso": "Depois de três suspensões ou por falsa prova de requisito da inscrição, inidoneidade moral ou crime infamante.",
+    "fonte": "Estatuto da OAB, art. 38"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Qual é o quórum para excluir um advogado?",
+    "verso": "Dois terços dos membros do Conselho Seccional.",
+    "fonte": "Estatuto da OAB, art. 38, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Qual é o valor da multa disciplinar?",
+    "verso": "De uma a dez anuidades. Ela é aplicada junto com a censura ou a suspensão, quando há agravantes.",
+    "fonte": "Estatuto da OAB, art. 39"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Quando o advogado punido pode pedir a reabilitação?",
+    "verso": "Um ano depois de cumprir a sanção, com provas de bom comportamento.",
+    "fonte": "Estatuto da OAB, art. 41"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Em quanto tempo prescreve a punição disciplinar?",
+    "verso": "Em 5 anos, contados da constatação oficial do fato.",
+    "fonte": "Estatuto da OAB, art. 43"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "O que acontece com o processo disciplinar parado por mais de três anos?",
+    "verso": "É arquivado, de ofício ou a pedido, se estiver esperando despacho ou julgamento.",
+    "fonte": "Estatuto da OAB, art. 43, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "infracoes-e-sancoes-disciplinares",
+    "frente": "Assédio moral, assédio sexual e discriminação geram qual sanção?",
+    "verso": "Suspensão.",
+    "fonte": "Estatuto da OAB, arts. 34, XXX, e 37, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Qual é o prazo para manifestações e recursos nos processos da OAB?",
+    "verso": "15 dias.",
+    "fonte": "Estatuto da OAB, art. 69"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Quem tem o poder de punir o advogado?",
+    "verso": "O Conselho Seccional do lugar onde ocorreu a infração, salvo se a falta for cometida perante o Conselho Federal.",
+    "fonte": "Estatuto da OAB, art. 70"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Qual órgão julga os processos disciplinares na Seccional?",
+    "verso": "O Tribunal de Ética e Disciplina.",
+    "fonte": "Estatuto da OAB, art. 70, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Quem pode suspender o advogado preventivamente?",
+    "verso": "O Tribunal de Ética e Disciplina do conselho da inscrição principal, se o caso prejudicar a dignidade da advocacia. O acusado é ouvido antes.",
+    "fonte": "Estatuto da OAB, art. 70, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Com a suspensão preventiva, em quanto tempo o processo deve terminar?",
+    "verso": "Em até 90 dias.",
+    "fonte": "Estatuto da OAB, art. 70, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Como começa o processo disciplinar?",
+    "verso": "De ofício ou por representação de qualquer autoridade ou pessoa interessada.",
+    "fonte": "Estatuto da OAB, art. 72"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "O processo disciplinar é público?",
+    "verso": "Não. Corre em sigilo até o fim, com acesso só às partes, seus defensores e à autoridade judiciária competente.",
+    "fonte": "Estatuto da OAB, art. 72, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "O que acontece se o acusado não for encontrado ou for revel?",
+    "verso": "É designado um defensor dativo.",
+    "fonte": "Estatuto da OAB, art. 73, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Quando cabe a revisão do processo disciplinar?",
+    "verso": "Por erro de julgamento ou condenação baseada em falsa prova.",
+    "fonte": "Estatuto da OAB, art. 73, § 5º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "processo-disciplinar",
+    "frente": "Quais recursos não têm efeito suspensivo?",
+    "verso": "Os que tratam de eleições, de suspensão preventiva e de cancelamento de inscrição obtida com falsa prova.",
+    "fonte": "Estatuto da OAB, art. 77"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quais são os órgãos da OAB?",
+    "verso": "Conselho Federal, Conselhos Seccionais, Subseções e Caixas de Assistência dos Advogados.",
+    "fonte": "Estatuto da OAB, art. 45"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "A OAB tem vínculo com a Administração Pública?",
+    "verso": "Não. Ela não mantém vínculo funcional nem hierárquico com nenhum órgão público.",
+    "fonte": "Estatuto da OAB, art. 44, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quando pode ser criada uma Caixa de Assistência?",
+    "verso": "Quando o Conselho Seccional tiver mais de 1.500 inscritos.",
+    "fonte": "Estatuto da OAB, art. 45, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quantos advogados são necessários para criar uma Subseção?",
+    "verso": "No mínimo 15, com domicílio profissional na área.",
+    "fonte": "Estatuto da OAB, art. 60, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quando a Subseção pode ter um conselho próprio?",
+    "verso": "Quando houver mais de 100 advogados na área.",
+    "fonte": "Estatuto da OAB, art. 60, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quem edita o Código de Ética e o Regulamento Geral?",
+    "verso": "O Conselho Federal.",
+    "fonte": "Estatuto da OAB, art. 54, V"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quem fixa a tabela de honorários válida no estado?",
+    "verso": "O Conselho Seccional.",
+    "fonte": "Estatuto da OAB, art. 58, V"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quando ocorrem as eleições da OAB?",
+    "verso": "Na segunda quinzena de novembro do último ano do mandato, com voto obrigatório.",
+    "fonte": "Estatuto da OAB, art. 63"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quanto dura o mandato nos órgãos da OAB e quando começa?",
+    "verso": "Três anos, a partir de 1º de janeiro. O do Conselho Federal começa em 1º de fevereiro.",
+    "fonte": "Estatuto da OAB, art. 65"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "etica-profissional",
+    "tema": "estrutura-da-oab-e-eleicoes",
+    "frente": "Quanto tempo de profissão é exigido para se candidatar na OAB?",
+    "verso": "Mais de 3 anos para Conselheiro Seccional e Subseções. Mais de 5 anos para os demais cargos.",
+    "fonte": "Estatuto da OAB, art. 63, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "filosofia-antiga-e-justica",
+    "frente": "Para Aristóteles, qual é a diferença entre justiça distributiva e corretiva?",
+    "verso": "A distributiva reparte bens conforme o mérito de cada um. A corretiva restabelece a igualdade entre as partes de uma relação.",
+    "fonte": "Aristóteles, Ética a Nicômaco"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "filosofia-antiga-e-justica",
+    "frente": "O que é equidade para Aristóteles?",
+    "verso": "A correção da lei quando a sua generalidade leva a uma injustiça no caso concreto.",
+    "fonte": "Aristóteles, Ética a Nicômaco"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "contratualismo-e-iluminismo",
+    "frente": "Para Hobbes, por que as pessoas criam o Estado?",
+    "verso": "Para sair do estado de natureza, uma guerra de todos contra todos, e garantir a segurança.",
+    "fonte": "Hobbes, Leviatã"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "contratualismo-e-iluminismo",
+    "frente": "Para Locke, qual é a finalidade do governo?",
+    "verso": "Proteger os direitos naturais: vida, liberdade e propriedade.",
+    "fonte": "Locke, Segundo Tratado sobre o Governo"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "contratualismo-e-iluminismo",
+    "frente": "O que é a vontade geral em Rousseau?",
+    "verso": "A vontade voltada ao interesse comum, que não se confunde com a soma das vontades particulares.",
+    "fonte": "Rousseau, Do Contrato Social"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "kant-utilitarismo-e-moral",
+    "frente": "O que diz o imperativo categórico de Kant?",
+    "verso": "Que devemos agir segundo máximas que possam valer como lei universal.",
+    "fonte": "Kant, Fundamentação da Metafísica dos Costumes"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "kant-utilitarismo-e-moral",
+    "frente": "Qual é o critério moral do utilitarismo?",
+    "verso": "A maior felicidade para o maior número de pessoas.",
+    "fonte": "Bentham e Mill"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "positivismo-juridico",
+    "frente": "O que é a norma fundamental de Kelsen?",
+    "verso": "Uma norma pressuposta, que dá validade a todo o ordenamento jurídico.",
+    "fonte": "Kelsen, Teoria Pura do Direito"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "positivismo-juridico",
+    "frente": "O que é a textura aberta do Direito em Hart?",
+    "verso": "A imprecisão da linguagem das normas, que deixa casos duvidosos para a decisão do juiz.",
+    "fonte": "Hart, O Conceito de Direito"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "pos-positivismo-e-teorias-contemporaneas",
+    "frente": "Como Dworkin diferencia regras e princípios?",
+    "verso": "Regras valem no tudo ou nada. Princípios têm dimensão de peso e são ponderados.",
+    "fonte": "Dworkin, Levando os Direitos a Sério"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "pos-positivismo-e-teorias-contemporaneas",
+    "frente": "O que são princípios para Robert Alexy?",
+    "verso": "Mandados de otimização, cumpridos na maior medida possível conforme as condições do caso.",
+    "fonte": "Alexy, Teoria dos Direitos Fundamentais"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "pos-positivismo-e-teorias-contemporaneas",
+    "frente": "O que é a posição original de John Rawls?",
+    "verso": "Uma situação hipotética em que os princípios de justiça são escolhidos sob o véu da ignorância.",
+    "fonte": "Rawls, Uma Teoria da Justiça"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "hermeneutica-e-interpretacao",
+    "frente": "O que é interpretação teleológica?",
+    "verso": "A que busca a finalidade da norma."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "filosofia-do-direito",
+    "tema": "hermeneutica-e-interpretacao",
+    "frente": "Qual é a diferença entre analogia e interpretação extensiva?",
+    "verso": "A analogia aplica a norma a um caso não previsto. A interpretação extensiva amplia o alcance do texto a um caso que a norma já abrange."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "teoria-da-constituicao-e-poder-constituinte",
+    "frente": "Quais são as cláusulas pétreas?",
+    "verso": "A forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais.",
+    "fonte": "CF, art. 60, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "teoria-da-constituicao-e-poder-constituinte",
+    "frente": "Qual é o quórum para aprovar uma emenda constitucional?",
+    "verso": "Três quintos dos membros de cada Casa do Congresso, em dois turnos.",
+    "fonte": "CF, art. 60, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "teoria-da-constituicao-e-poder-constituinte",
+    "frente": "Quando a Constituição não pode ser emendada?",
+    "verso": "Durante intervenção federal, estado de defesa ou estado de sítio.",
+    "fonte": "CF, art. 60, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-e-garantias-fundamentais",
+    "frente": "Quando a polícia pode entrar em uma casa sem consentimento?",
+    "verso": "Em flagrante delito, desastre ou para prestar socorro, a qualquer hora. Por ordem judicial, só durante o dia.",
+    "fonte": "CF, art. 5º, XI"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-e-garantias-fundamentais",
+    "frente": "É preciso autorização para uma reunião pacífica em local público?",
+    "verso": "Não. Basta o prévio aviso à autoridade, sem armas e sem frustrar outra reunião já marcada.",
+    "fonte": "CF, art. 5º, XVI"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-e-garantias-fundamentais",
+    "frente": "Como uma associação pode ser dissolvida contra a sua vontade?",
+    "verso": "Só por decisão judicial transitada em julgado.",
+    "fonte": "CF, art. 5º, XIX"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "remedios-constitucionais",
+    "frente": "O que o habeas data protege?",
+    "verso": "O acesso e a correção de informações da própria pessoa em bancos de dados públicos ou de caráter público.",
+    "fonte": "CF, art. 5º, LXXII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "remedios-constitucionais",
+    "frente": "Quando cabe mandado de injunção?",
+    "verso": "Quando a falta de norma regulamentadora impede o exercício de direitos constitucionais.",
+    "fonte": "CF, art. 5º, LXXI"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "remedios-constitucionais",
+    "frente": "Quem pode propor ação popular?",
+    "verso": "Qualquer cidadão.",
+    "fonte": "CF, art. 5º, LXXIII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "remedios-constitucionais",
+    "frente": "Quais entidades podem impetrar mandado de segurança coletivo?",
+    "verso": "Partido político com representação no Congresso, organização sindical, entidade de classe e associação em funcionamento há pelo menos um ano.",
+    "fonte": "CF, art. 5º, LXX"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-sociais",
+    "frente": "O direito de greve é garantido aos trabalhadores?",
+    "verso": "Sim. Cabe a eles decidir quando exercê-lo e quais interesses defender.",
+    "fonte": "CF, art. 9º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-sociais",
+    "frente": "Pode haver mais de um sindicato da mesma categoria no mesmo município?",
+    "verso": "Não. A Constituição adota a unicidade sindical, e a base não pode ser menor que um município.",
+    "fonte": "CF, art. 8º, II"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "nacionalidade-e-direitos-politicos",
+    "frente": "Quais cargos são privativos de brasileiro nato?",
+    "verso": "Presidente e Vice, presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa.",
+    "fonte": "CF, art. 12, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "nacionalidade-e-direitos-politicos",
+    "frente": "Para quem o voto é facultativo?",
+    "verso": "Analfabetos, maiores de 70 anos e quem tem entre 16 e 18 anos.",
+    "fonte": "CF, art. 14, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "nacionalidade-e-direitos-politicos",
+    "frente": "Qual é a idade mínima para ser Presidente, Governador, Deputado e Vereador?",
+    "verso": "35, 30, 21 e 18 anos, nessa ordem.",
+    "fonte": "CF, art. 14, § 3º, VI"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "organizacao-do-estado",
+    "frente": "Quem legisla sobre Direito Civil, Penal e Processual?",
+    "verso": "A União, de forma privativa.",
+    "fonte": "CF, art. 22, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "organizacao-do-estado",
+    "frente": "Qual é a competência legislativa típica dos Municípios?",
+    "verso": "Legislar sobre assuntos de interesse local.",
+    "fonte": "CF, art. 30, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "organizacao-do-estado",
+    "frente": "Na competência concorrente, o que cabe à União e aos Estados?",
+    "verso": "A União edita normas gerais, e os Estados suplementam.",
+    "fonte": "CF, art. 24, §§ 1º e 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "poder-legislativo-e-processo-legislativo",
+    "frente": "Por quanto tempo vale uma medida provisória?",
+    "verso": "60 dias, prorrogáveis uma vez por igual período.",
+    "fonte": "CF, art. 62, §§ 3º e 7º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "poder-legislativo-e-processo-legislativo",
+    "frente": "O que é preciso para criar uma CPI?",
+    "verso": "Requerimento de um terço dos membros da Casa, fato determinado e prazo certo.",
+    "fonte": "CF, art. 58, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "poder-legislativo-e-processo-legislativo",
+    "frente": "Como o Congresso derruba um veto do Presidente?",
+    "verso": "Em sessão conjunta, pelo voto da maioria absoluta dos Deputados e dos Senadores.",
+    "fonte": "CF, art. 66, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "poder-executivo",
+    "frente": "Quem julga o Presidente nos crimes comuns e nos de responsabilidade?",
+    "verso": "O STF nos comuns e o Senado nos de responsabilidade, depois da autorização de dois terços da Câmara.",
+    "fonte": "CF, art. 86"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "poder-executivo",
+    "frente": "Vagos os cargos de Presidente e Vice nos dois últimos anos do mandato, o que acontece?",
+    "verso": "O Congresso faz eleição indireta em 30 dias.",
+    "fonte": "CF, art. 81, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "poder-judiciario-e-funcoes-essenciais",
+    "frente": "O que é o quinto constitucional?",
+    "verso": "A reserva de um quinto das vagas dos TRFs e Tribunais de Justiça para membros do Ministério Público e advogados.",
+    "fonte": "CF, art. 94"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "poder-judiciario-e-funcoes-essenciais",
+    "frente": "O que é preciso para o STF aprovar uma súmula vinculante?",
+    "verso": "Reiteradas decisões sobre matéria constitucional e o voto de dois terços dos seus membros.",
+    "fonte": "CF, art. 103-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "controle-de-constitucionalidade",
+    "frente": "Qual é a diferença de objeto entre ADI e ADC?",
+    "verso": "A ADI questiona lei federal ou estadual. A ADC só trata de lei ou ato normativo federal.",
+    "fonte": "CF, art. 102, I, a"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "controle-de-constitucionalidade",
+    "frente": "Quando cabe a ADPF?",
+    "verso": "Quando não há outro meio eficaz de sanar a lesão a preceito fundamental.",
+    "fonte": "Lei 9.882/1999, art. 4º, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "controle-de-constitucionalidade",
+    "frente": "O que é a cláusula de reserva de plenário?",
+    "verso": "Os tribunais só declaram a inconstitucionalidade pelo voto da maioria absoluta dos seus membros ou do órgão especial.",
+    "fonte": "CF, art. 97"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "ordem-economica-e-ordem-social",
+    "frente": "Quais são os três ramos da seguridade social?",
+    "verso": "Saúde, previdência social e assistência social.",
+    "fonte": "CF, art. 194"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-constitucional",
+    "tema": "ordem-economica-e-ordem-social",
+    "frente": "Qual é o mínimo da receita de impostos que cada ente aplica no ensino?",
+    "verso": "A União, 18%. Estados, Distrito Federal e Municípios, 25%.",
+    "fonte": "CF, art. 212"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "sistema-interamericano",
+    "frente": "Quais são os dois órgãos de proteção do Pacto de San José?",
+    "verso": "A Comissão e a Corte Interamericana de Direitos Humanos.",
+    "fonte": "Convenção Americana, art. 33"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "sistema-interamericano",
+    "frente": "Quem pode levar um caso à Corte Interamericana?",
+    "verso": "Só os Estados Partes e a Comissão.",
+    "fonte": "Convenção Americana, art. 61"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "sistema-interamericano",
+    "frente": "Uma pessoa pode apresentar petição à Comissão Interamericana?",
+    "verso": "Sim. Qualquer pessoa, grupo ou entidade não governamental reconhecida pode.",
+    "fonte": "Convenção Americana, art. 44"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "sistema-interamericano",
+    "frente": "Qual é o prazo para apresentar a petição à Comissão?",
+    "verso": "Seis meses após a notificação da decisão interna definitiva, em regra com os recursos internos já esgotados.",
+    "fonte": "Convenção Americana, art. 46"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "sistema-global-e-onu",
+    "frente": "Quais documentos formam a Carta Internacional dos Direitos Humanos?",
+    "verso": "A Declaração Universal de 1948 e os dois Pactos de 1966, o de direitos civis e políticos e o de direitos econômicos, sociais e culturais.",
+    "fonte": "ONU"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "tratados-no-direito-brasileiro",
+    "frente": "Quando um tratado de direitos humanos equivale a emenda constitucional?",
+    "verso": "Quando é aprovado em cada Casa do Congresso, em dois turnos, por três quintos dos votos.",
+    "fonte": "CF, art. 5º, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "tratados-no-direito-brasileiro",
+    "frente": "Qual é o status dos demais tratados de direitos humanos, segundo o STF?",
+    "verso": "Supralegal: acima das leis e abaixo da Constituição.",
+    "fonte": "STF, RE 466.343"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "tratados-no-direito-brasileiro",
+    "frente": "O que é o incidente de deslocamento de competência?",
+    "verso": "O pedido do Procurador-Geral da República ao STJ para levar à Justiça Federal um caso de grave violação de direitos humanos.",
+    "fonte": "CF, art. 109, § 5º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "grupos-vulneraveis",
+    "frente": "Como a lei define pessoa com deficiência?",
+    "verso": "Quem tem impedimento de longo prazo que, em interação com barreiras, pode dificultar a participação plena na sociedade.",
+    "fonte": "Lei 13.146/2015, art. 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "grupos-vulneraveis",
+    "frente": "A partir de que idade a pessoa é considerada idosa?",
+    "verso": "A partir dos 60 anos.",
+    "fonte": "Lei 10.741/2003, art. 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "teoria-e-historia-dos-direitos-humanos",
+    "frente": "O que são direitos de primeira e de segunda geração?",
+    "verso": "Os de primeira são liberdades civis e políticas. Os de segunda são direitos sociais, econômicos e culturais."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direitos-humanos",
+    "tema": "teoria-e-historia-dos-direitos-humanos",
+    "frente": "O que significa dizer que os direitos humanos são indivisíveis?",
+    "verso": "Que formam um conjunto: não há hierarquia entre direitos civis, políticos, sociais, econômicos e culturais.",
+    "fonte": "Declaração de Viena, 1993"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "elegibilidade-e-inelegibilidade",
+    "frente": "O que é inelegibilidade reflexa?",
+    "verso": "A do cônjuge e dos parentes até o segundo grau do chefe do Executivo, no território dele.",
+    "fonte": "CF, art. 14, § 7º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "elegibilidade-e-inelegibilidade",
+    "frente": "O Governador que quer disputar outro cargo precisa renunciar?",
+    "verso": "Sim, até seis meses antes do pleito.",
+    "fonte": "CF, art. 14, § 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "partidos-convencoes-e-registro",
+    "frente": "Qual é a cota de gênero nas candidaturas proporcionais?",
+    "verso": "No mínimo 30% e no máximo 70% de cada gênero, por partido.",
+    "fonte": "Lei 9.504/1997, art. 10, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "partidos-convencoes-e-registro",
+    "frente": "Quando ocorrem as convenções partidárias?",
+    "verso": "De 20 de julho a 5 de agosto do ano da eleição.",
+    "fonte": "Lei 9.504/1997, art. 8º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "propaganda-eleitoral",
+    "frente": "A partir de quando a propaganda eleitoral é permitida?",
+    "verso": "Depois de 15 de agosto do ano da eleição.",
+    "fonte": "Lei 9.504/1997, art. 36"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "propaganda-eleitoral",
+    "frente": "É permitida propaganda eleitoral em outdoor?",
+    "verso": "Não, inclusive em outdoor eletrônico.",
+    "fonte": "Lei 9.504/1997, art. 39, § 8º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "financiamento-e-prestacao-de-contas",
+    "frente": "Qual é o limite de doação de uma pessoa física para campanha?",
+    "verso": "10% dos rendimentos brutos do ano anterior à eleição.",
+    "fonte": "Lei 9.504/1997, art. 23, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "justica-eleitoral-acoes-e-crimes",
+    "frente": "Qual é o prazo da ação de impugnação de mandato eletivo?",
+    "verso": "15 dias contados da diplomação.",
+    "fonte": "CF, art. 14, § 10"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-eleitoral",
+    "tema": "justica-eleitoral-acoes-e-crimes",
+    "frente": "O que é captação ilícita de sufrágio?",
+    "verso": "Doar, oferecer ou prometer vantagem pessoal ao eleitor em troca do voto.",
+    "fonte": "Lei 9.504/1997, art. 41-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "conflito-de-leis-no-espaco",
+    "frente": "Qual lei rege o começo e o fim da personalidade, o nome e a capacidade?",
+    "verso": "A do país onde a pessoa é domiciliada.",
+    "fonte": "LINDB, art. 7º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "conflito-de-leis-no-espaco",
+    "frente": "Qual lei se aplica às obrigações?",
+    "verso": "A do país em que se constituírem.",
+    "fonte": "LINDB, art. 9º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "conflito-de-leis-no-espaco",
+    "frente": "Qual lei rege a sucessão por morte?",
+    "verso": "A do último domicílio do falecido, seja qual for a natureza e a situação dos bens.",
+    "fonte": "LINDB, art. 10"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "jurisdicao-e-cooperacao-internacional",
+    "frente": "Quem homologa a sentença estrangeira no Brasil?",
+    "verso": "O Superior Tribunal de Justiça.",
+    "fonte": "CF, art. 105, I, i"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "jurisdicao-e-cooperacao-internacional",
+    "frente": "Quem executa a sentença estrangeira já homologada?",
+    "verso": "O juiz federal.",
+    "fonte": "CF, art. 109, X"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "jurisdicao-e-cooperacao-internacional",
+    "frente": "Quem julga ação sobre imóvel situado no Brasil?",
+    "verso": "Só a Justiça brasileira. A competência é exclusiva.",
+    "fonte": "CPC, art. 23, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "migracao-e-condicao-do-estrangeiro",
+    "frente": "Qual é a diferença entre deportação e expulsão?",
+    "verso": "A deportação retira quem está em situação migratória irregular. A expulsão decorre de condenação criminal e impede o reingresso por prazo determinado.",
+    "fonte": "Lei 13.445/2017, arts. 50 e 54"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "migracao-e-condicao-do-estrangeiro",
+    "frente": "O brasileiro nato pode ser extraditado?",
+    "verso": "Não, em nenhum caso.",
+    "fonte": "CF, art. 5º, LI"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "migracao-e-condicao-do-estrangeiro",
+    "frente": "Cabe extradição por crime político ou de opinião?",
+    "verso": "Não.",
+    "fonte": "CF, art. 5º, LII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "tratados-e-organizacoes-internacionais",
+    "frente": "Quem celebra e quem aprova os tratados no Brasil?",
+    "verso": "O Presidente celebra, sujeito a referendo do Congresso Nacional.",
+    "fonte": "CF, arts. 49, I, e 84, VIII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-internacional",
+    "tema": "tratados-e-organizacoes-internacionais",
+    "frente": "Qual é a sede da Corte Internacional de Justiça?",
+    "verso": "Haia, nos Países Baixos. É o principal órgão judiciário da ONU.",
+    "fonte": "Carta da ONU, art. 92"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "orcamento-publico",
+    "frente": "Quais são as três leis orçamentárias?",
+    "verso": "Plano plurianual, lei de diretrizes orçamentárias e lei orçamentária anual.",
+    "fonte": "CF, art. 165"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "orcamento-publico",
+    "frente": "O que diz o princípio da exclusividade orçamentária?",
+    "verso": "A lei orçamentária não pode ter matéria estranha à receita e à despesa, salvo autorização para créditos suplementares e operações de crédito.",
+    "fonte": "CF, art. 165, § 8º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "orcamento-publico",
+    "frente": "Qual é a diferença entre crédito suplementar, especial e extraordinário?",
+    "verso": "O suplementar reforça dotação existente. O especial cria dotação. O extraordinário atende despesa urgente e imprevisível.",
+    "fonte": "Lei 4.320/1964, art. 41"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "receita-e-despesa-publica",
+    "frente": "Quais são os estágios da despesa pública?",
+    "verso": "Empenho, liquidação e pagamento, nessa ordem.",
+    "fonte": "Lei 4.320/1964, arts. 58 a 64"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "receita-e-despesa-publica",
+    "frente": "Qual é o limite de gastos com pessoal na LRF?",
+    "verso": "Sobre a receita corrente líquida: 50% na União e 60% nos Estados e Municípios.",
+    "fonte": "LRF, art. 19"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "divida-credito-publico-e-precatorios",
+    "frente": "O que é a regra de ouro?",
+    "verso": "A proibição de operações de crédito maiores que as despesas de capital, com as ressalvas da Constituição.",
+    "fonte": "CF, art. 167, III"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "divida-credito-publico-e-precatorios",
+    "frente": "Em que ordem os precatórios são pagos?",
+    "verso": "Na ordem cronológica de apresentação, com preferência para os créditos alimentares.",
+    "fonte": "CF, art. 100"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "fiscalizacao-e-responsabilidade-fiscal",
+    "frente": "O TCU julga as contas do Presidente da República?",
+    "verso": "Não. Ele emite parecer prévio em 60 dias, e quem julga é o Congresso.",
+    "fonte": "CF, arts. 49, IX, e 71, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-financeiro",
+    "tema": "fiscalizacao-e-responsabilidade-fiscal",
+    "frente": "A decisão do TCU que impõe débito ou multa tem que força?",
+    "verso": "A de título executivo.",
+    "fonte": "CF, art. 71, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "limitacoes-ao-poder-de-tributar",
+    "frente": "O que é a anterioridade nonagesimal?",
+    "verso": "O tributo só pode ser cobrado 90 dias depois de publicada a lei que o criou ou aumentou.",
+    "fonte": "CF, art. 150, III, c"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "limitacoes-ao-poder-de-tributar",
+    "frente": "Cite quatro impostos que não seguem a anterioridade anual.",
+    "verso": "Importação, exportação, IPI e IOF.",
+    "fonte": "CF, art. 150, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "limitacoes-ao-poder-de-tributar",
+    "frente": "O que é imunidade recíproca?",
+    "verso": "A proibição de União, Estados, DF e Municípios cobrarem impostos sobre patrimônio, renda ou serviços uns dos outros.",
+    "fonte": "CF, art. 150, VI, a"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "competencia-e-especies-tributarias",
+    "frente": "Quais são as cinco espécies tributárias, segundo o STF?",
+    "verso": "Impostos, taxas, contribuições de melhoria, empréstimos compulsórios e contribuições especiais."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "competencia-e-especies-tributarias",
+    "frente": "Quando uma taxa pode ser cobrada?",
+    "verso": "Pelo exercício do poder de polícia ou por serviço público específico e divisível, usado ou posto à disposição.",
+    "fonte": "CF, art. 145, II"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "competencia-e-especies-tributarias",
+    "frente": "Que tipo de lei cria empréstimo compulsório?",
+    "verso": "Lei complementar, da União.",
+    "fonte": "CF, art. 148"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "impostos-em-especie",
+    "frente": "Quais são os impostos municipais tradicionais?",
+    "verso": "IPTU, ITBI e ISS.",
+    "fonte": "CF, art. 156"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "impostos-em-especie",
+    "frente": "O que IBS e CBS substituem na reforma tributária?",
+    "verso": "O IBS substitui ICMS e ISS. A CBS substitui PIS e Cofins. A troca é gradual.",
+    "fonte": "EC 132/2023"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "obrigacao-e-responsabilidade-tributaria",
+    "frente": "Qual é a diferença entre obrigação principal e acessória?",
+    "verso": "A principal é pagar tributo ou multa. A acessória é fazer ou não fazer algo no interesse da fiscalização.",
+    "fonte": "CTN, art. 113"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "obrigacao-e-responsabilidade-tributaria",
+    "frente": "Quando o administrador responde pessoalmente pelo tributo da empresa?",
+    "verso": "Quando age com excesso de poderes ou infração à lei, ao contrato social ou ao estatuto.",
+    "fonte": "CTN, art. 135"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "obrigacao-e-responsabilidade-tributaria",
+    "frente": "Quem compra um imóvel responde pelo IPTU atrasado?",
+    "verso": "Sim, salvo se a prova da quitação constar do título.",
+    "fonte": "CTN, art. 130"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "credito-tributario-e-lancamento",
+    "frente": "Quais são as três modalidades de lançamento?",
+    "verso": "De ofício, por declaração e por homologação.",
+    "fonte": "CTN, arts. 147 a 150"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "credito-tributario-e-lancamento",
+    "frente": "O lançamento segue a lei de qual data?",
+    "verso": "A vigente na data do fato gerador, mesmo que depois modificada ou revogada.",
+    "fonte": "CTN, art. 144"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "suspensao-extincao-e-exclusao-do-credito",
+    "frente": "O que suspende a exigibilidade do crédito tributário?",
+    "verso": "Moratória, depósito integral, reclamações e recursos administrativos, liminar ou tutela antecipada e parcelamento.",
+    "fonte": "CTN, art. 151"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "suspensao-extincao-e-exclusao-do-credito",
+    "frente": "O que exclui o crédito tributário?",
+    "verso": "Isenção e anistia.",
+    "fonte": "CTN, art. 175"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "suspensao-extincao-e-exclusao-do-credito",
+    "frente": "Qual é o prazo de prescrição da cobrança do crédito tributário?",
+    "verso": "Cinco anos da constituição definitiva.",
+    "fonte": "CTN, art. 174"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "processo-tributario-e-execucao-fiscal",
+    "frente": "Qual é o prazo dos embargos à execução fiscal?",
+    "verso": "30 dias, e é preciso garantir a execução.",
+    "fonte": "Lei 6.830/1980, art. 16"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "processo-tributario-e-execucao-fiscal",
+    "frente": "Em quanto tempo se pede a restituição de tributo pago a mais?",
+    "verso": "Em cinco anos, em regra contados do pagamento.",
+    "fonte": "CTN, art. 168"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "legislacao-tributaria",
+    "frente": "Que lei traz as normas gerais de direito tributário?",
+    "verso": "Lei complementar.",
+    "fonte": "CF, art. 146, III"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-tributario",
+    "tema": "legislacao-tributaria",
+    "frente": "Quando a lei tributária se aplica a fato passado?",
+    "verso": "Quando é expressamente interpretativa ou quando beneficia o infrator em ato não definitivamente julgado.",
+    "fonte": "CTN, art. 106"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "principios-e-poderes-administrativos",
+    "frente": "Quais princípios da Administração estão no caput do art. 37 da Constituição?",
+    "verso": "Legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "fonte": "CF, art. 37"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "principios-e-poderes-administrativos",
+    "frente": "Qual é a diferença entre excesso e desvio de poder?",
+    "verso": "No excesso, o agente ultrapassa sua competência. No desvio, busca finalidade diversa da prevista.",
+    "fonte": "Lei 4.717/1965, art. 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "organizacao-administrativa",
+    "frente": "Como nasce uma autarquia e como nasce uma empresa pública?",
+    "verso": "A autarquia é criada por lei específica. A empresa pública tem a criação autorizada por lei.",
+    "fonte": "CF, art. 37, XIX"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "organizacao-administrativa",
+    "frente": "Qual é a diferença entre empresa pública e sociedade de economia mista?",
+    "verso": "A empresa pública tem capital todo público e qualquer forma. A sociedade de economia mista tem capital misto e é sempre S.A.",
+    "fonte": "Lei 13.303/2016, arts. 3º e 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "atos-administrativos",
+    "frente": "Quais são os cinco elementos do ato administrativo?",
+    "verso": "Competência, finalidade, forma, motivo e objeto.",
+    "fonte": "Lei 4.717/1965, art. 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "atos-administrativos",
+    "frente": "Qual é a diferença entre anular e revogar um ato?",
+    "verso": "Anula-se o ato ilegal. Revoga-se o ato válido que deixou de ser conveniente ou oportuno.",
+    "fonte": "Súmula 473 do STF"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "processo-administrativo",
+    "frente": "Em quanto tempo a Administração perde o direito de anular ato favorável ao administrado?",
+    "verso": "Em cinco anos, salvo má-fé.",
+    "fonte": "Lei 9.784/1999, art. 54"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "processo-administrativo",
+    "frente": "É preciso advogado no processo administrativo disciplinar?",
+    "verso": "Não. A falta de defesa técnica por advogado não ofende a Constituição.",
+    "fonte": "Súmula Vinculante 5"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "licitacoes",
+    "frente": "Quais são as modalidades de licitação da Lei 14.133?",
+    "verso": "Pregão, concorrência, concurso, leilão e diálogo competitivo.",
+    "fonte": "Lei 14.133/2021, art. 28"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "licitacoes",
+    "frente": "Qual é a diferença entre dispensa e inexigibilidade?",
+    "verso": "Na inexigibilidade, a competição é inviável. Na dispensa, ela seria possível, mas a lei permite contratar direto.",
+    "fonte": "Lei 14.133/2021, arts. 74 e 75"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "licitacoes",
+    "frente": "Quando o pregão é obrigatório?",
+    "verso": "Para comprar bens e contratar serviços comuns.",
+    "fonte": "Lei 14.133/2021, art. 6º, XLI"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "contratos-administrativos",
+    "frente": "Quanto a Administração pode alterar o contrato sozinha?",
+    "verso": "Até 25% do valor atualizado, para mais ou para menos. Em reforma, acréscimo de até 50%.",
+    "fonte": "Lei 14.133/2021, art. 125"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "contratos-administrativos",
+    "frente": "O que são cláusulas exorbitantes?",
+    "verso": "Prerrogativas da Administração no contrato, como alterar, fiscalizar, extinguir unilateralmente e aplicar sanções.",
+    "fonte": "Lei 14.133/2021, art. 104"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "servicos-publicos-e-concessoes",
+    "frente": "Qual é a diferença entre encampação e caducidade?",
+    "verso": "A encampação é a retomada por interesse público, com lei e indenização prévia. A caducidade decorre da inexecução pelo concessionário.",
+    "fonte": "Lei 8.987/1995, arts. 37 e 38"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "servicos-publicos-e-concessoes",
+    "frente": "A concessão de serviço público exige licitação?",
+    "verso": "Sim, sempre.",
+    "fonte": "CF, art. 175"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "agentes-publicos",
+    "frente": "Em quanto tempo o servidor efetivo adquire estabilidade?",
+    "verso": "Após três anos de efetivo exercício e avaliação especial de desempenho.",
+    "fonte": "CF, art. 41"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "agentes-publicos",
+    "frente": "Qual é o prazo de validade do concurso público?",
+    "verso": "Até dois anos, prorrogável uma vez por igual período.",
+    "fonte": "CF, art. 37, III"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "improbidade-administrativa",
+    "frente": "Existe improbidade administrativa culposa?",
+    "verso": "Não. Desde a Lei 14.230/2021, só há improbidade com dolo.",
+    "fonte": "Lei 8.429/1992, art. 1º, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "improbidade-administrativa",
+    "frente": "Quais são os três tipos de ato de improbidade?",
+    "verso": "Enriquecimento ilícito, prejuízo ao erário e violação aos princípios da Administração.",
+    "fonte": "Lei 8.429/1992, arts. 9º a 11"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "responsabilidade-civil-do-estado",
+    "frente": "Como o Estado responde pelos danos causados por seus agentes?",
+    "verso": "De forma objetiva. Depois, pode cobrar do agente em caso de dolo ou culpa.",
+    "fonte": "CF, art. 37, § 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "responsabilidade-civil-do-estado",
+    "frente": "A vítima pode processar diretamente o agente público?",
+    "verso": "Não. Segundo o STF, a ação é contra o Estado, que tem direito de regresso.",
+    "fonte": "STF, Tema 940"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "intervencao-na-propriedade-e-bens-publicos",
+    "frente": "Bens públicos podem ser adquiridos por usucapião?",
+    "verso": "Não.",
+    "fonte": "CF, art. 183, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "intervencao-na-propriedade-e-bens-publicos",
+    "frente": "Como é a indenização na desapropriação comum?",
+    "verso": "Justa, prévia e em dinheiro.",
+    "fonte": "CF, art. 5º, XXIV"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-administrativo",
+    "tema": "intervencao-na-propriedade-e-bens-publicos",
+    "frente": "Qual é a diferença entre servidão administrativa e requisição?",
+    "verso": "A servidão é ônus real permanente sobre imóvel. A requisição é o uso temporário por perigo público iminente, com indenização posterior se houver dano.",
+    "fonte": "CF, art. 5º, XXV"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "principios-e-competencias",
+    "frente": "O que diz o princípio do poluidor-pagador?",
+    "verso": "Quem polui deve arcar com os custos de prevenir e reparar o dano.",
+    "fonte": "Lei 6.938/1981, art. 4º, VII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "principios-e-competencias",
+    "frente": "Qual é a diferença entre prevenção e precaução?",
+    "verso": "A prevenção trata de risco conhecido. A precaução, de risco incerto, sem certeza científica."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "licenciamento-ambiental",
+    "frente": "Quais são as três licenças do licenciamento trifásico?",
+    "verso": "Licença prévia, de instalação e de operação.",
+    "fonte": "Resolução Conama 237/1997, art. 8º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "licenciamento-ambiental",
+    "frente": "Quando o estudo prévio de impacto ambiental é exigido?",
+    "verso": "Em obra ou atividade com potencial de causar significativa degradação ambiental.",
+    "fonte": "CF, art. 225, § 1º, IV"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "florestas-e-unidades-de-conservacao",
+    "frente": "Qual é a reserva legal em imóvel rural fora da Amazônia Legal?",
+    "verso": "20% da área.",
+    "fonte": "Lei 12.651/2012, art. 12"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "florestas-e-unidades-de-conservacao",
+    "frente": "Quais são os dois grupos de unidades de conservação?",
+    "verso": "Proteção integral e uso sustentável.",
+    "fonte": "Lei 9.985/2000, art. 7º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "florestas-e-unidades-de-conservacao",
+    "frente": "Como se reduz ou extingue uma unidade de conservação?",
+    "verso": "Só por lei específica, mesmo que ela tenha sido criada por decreto.",
+    "fonte": "CF, art. 225, § 1º, III"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "responsabilidade-ambiental",
+    "frente": "A responsabilidade civil ambiental depende de culpa?",
+    "verso": "Não. É objetiva.",
+    "fonte": "Lei 6.938/1981, art. 14, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "responsabilidade-ambiental",
+    "frente": "A pessoa jurídica pode responder por crime ambiental?",
+    "verso": "Sim, sem excluir a responsabilidade das pessoas físicas.",
+    "fonte": "Lei 9.605/1998, art. 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "responsabilidade-ambiental",
+    "frente": "A reparação civil do dano ambiental prescreve?",
+    "verso": "Não. O STF a considera imprescritível.",
+    "fonte": "STF, Tema 999"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "recursos-hidricos-residuos-e-saneamento",
+    "frente": "O que é outorga de uso da água?",
+    "verso": "A autorização do poder público para usar recursos hídricos, por prazo determinado.",
+    "fonte": "Lei 9.433/1997, arts. 11 a 16"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-ambiental",
+    "tema": "recursos-hidricos-residuos-e-saneamento",
+    "frente": "O que é logística reversa?",
+    "verso": "O retorno de produtos e embalagens usados ao setor empresarial, para reaproveitamento ou destinação adequada.",
+    "fonte": "Lei 12.305/2010, art. 3º, XII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "pessoas-e-direitos-da-personalidade",
+    "frente": "Quando começa a personalidade civil?",
+    "verso": "No nascimento com vida, mas a lei protege os direitos do nascituro desde a concepção.",
+    "fonte": "CC, art. 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "pessoas-e-direitos-da-personalidade",
+    "frente": "Quem é absolutamente incapaz?",
+    "verso": "Só os menores de 16 anos.",
+    "fonte": "CC, art. 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "pessoas-e-direitos-da-personalidade",
+    "frente": "O casamento emancipa o menor?",
+    "verso": "Sim, o casamento faz cessar a incapacidade.",
+    "fonte": "CC, art. 5º, parágrafo único, II"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "bens-e-negocio-juridico",
+    "frente": "O negócio simulado é nulo ou anulável?",
+    "verso": "Nulo, mas subsiste o que se dissimulou, se for válido na substância e na forma.",
+    "fonte": "CC, art. 167"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "bens-e-negocio-juridico",
+    "frente": "Qual é o prazo para anular negócio por erro, dolo ou coação?",
+    "verso": "Quatro anos. Na coação, o prazo conta do dia em que ela cessar.",
+    "fonte": "CC, art. 178"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "bens-e-negocio-juridico",
+    "frente": "Qual é a diferença entre condição e termo?",
+    "verso": "A condição é evento futuro e incerto. O termo é evento futuro e certo.",
+    "fonte": "CC, arts. 121 e 131"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "prescricao-e-decadencia",
+    "frente": "Qual é o prazo geral de prescrição?",
+    "verso": "Dez anos, quando a lei não fixa prazo menor.",
+    "fonte": "CC, art. 205"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "prescricao-e-decadencia",
+    "frente": "Em quanto tempo prescreve a pretensão de reparação civil?",
+    "verso": "Em três anos. Se a responsabilidade for contratual, o STJ aplica dez.",
+    "fonte": "CC, art. 206, § 3º, V"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "obrigacoes",
+    "frente": "A solidariedade pode ser presumida?",
+    "verso": "Não. Resulta da lei ou da vontade das partes.",
+    "fonte": "CC, art. 265"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "obrigacoes",
+    "frente": "O credor é obrigado a receber prestação diferente, mas mais valiosa?",
+    "verso": "Não.",
+    "fonte": "CC, art. 313"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "obrigacoes",
+    "frente": "A multa da cláusula penal pode ser reduzida pelo juiz?",
+    "verso": "Sim, se a obrigação foi cumprida em parte ou se o valor for manifestamente excessivo.",
+    "fonte": "CC, art. 413"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "contratos",
+    "frente": "O que é evicção?",
+    "verso": "A perda da coisa, em geral por decisão judicial, por direito anterior de terceiro. O alienante responde nos contratos onerosos.",
+    "fonte": "CC, art. 447"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "contratos",
+    "frente": "Qual é o prazo para reclamar de vício redibitório fácil de notar?",
+    "verso": "30 dias para móvel e um ano para imóvel, contados da entrega.",
+    "fonte": "CC, art. 445"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "contratos",
+    "frente": "A fiança pode ser verbal?",
+    "verso": "Não. Exige forma escrita e não admite interpretação extensiva.",
+    "fonte": "CC, art. 819"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "responsabilidade-civil",
+    "frente": "Quando a responsabilidade civil independe de culpa?",
+    "verso": "Nos casos previstos em lei ou quando a atividade normalmente implica risco para os outros.",
+    "fonte": "CC, art. 927, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "responsabilidade-civil",
+    "frente": "Os pais respondem pelos danos causados por filhos menores?",
+    "verso": "Sim, mesmo sem culpa, pelos que estiverem sob sua autoridade e companhia.",
+    "fonte": "CC, arts. 932, I, e 933"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "posse-e-direitos-reais",
+    "frente": "Qual é o prazo da usucapião extraordinária?",
+    "verso": "15 anos, ou 10 se o possuidor mora no imóvel ou fez obras produtivas.",
+    "fonte": "CC, art. 1.238"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "posse-e-direitos-reais",
+    "frente": "Quais são os requisitos da usucapião especial urbana?",
+    "verso": "Área de até 250 m², cinco anos sem oposição, uso para moradia e não ter outro imóvel.",
+    "fonte": "CC, art. 1.240"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "posse-e-direitos-reais",
+    "frente": "Como se transfere a propriedade de um imóvel por ato entre vivos?",
+    "verso": "Com o registro do título no Registro de Imóveis.",
+    "fonte": "CC, art. 1.245"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "familia",
+    "frente": "Qual é o regime de bens quando o casal não escolhe nenhum?",
+    "verso": "Comunhão parcial de bens.",
+    "fonte": "CC, art. 1.640"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "familia",
+    "frente": "O divórcio exige separação prévia?",
+    "verso": "Não. Desde a EC 66/2010, pode ser pedido diretamente.",
+    "fonte": "CF, art. 226, § 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "familia",
+    "frente": "O que o juiz considera ao fixar os alimentos?",
+    "verso": "A necessidade de quem pede e os recursos de quem paga.",
+    "fonte": "CC, art. 1.694, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "sucessoes",
+    "frente": "Quem são os herdeiros necessários?",
+    "verso": "Descendentes, ascendentes e cônjuge.",
+    "fonte": "CC, art. 1.845"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "sucessoes",
+    "frente": "Quanto da herança pode ser deixado em testamento quando há herdeiros necessários?",
+    "verso": "Metade. A outra metade é a legítima.",
+    "fonte": "CC, art. 1.789"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-civil",
+    "tema": "sucessoes",
+    "frente": "A partir de que idade se pode fazer testamento?",
+    "verso": "A partir dos 16 anos.",
+    "fonte": "CC, art. 1.860, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "direitos-fundamentais-e-prevencao",
+    "frente": "Qual é a idade da criança e a do adolescente no ECA?",
+    "verso": "Criança tem até 12 anos incompletos. Adolescente, de 12 a 18 anos.",
+    "fonte": "ECA, art. 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "direitos-fundamentais-e-prevencao",
+    "frente": "Até que idade é preciso autorização para viajar sozinho dentro do país?",
+    "verso": "Até os 16 anos incompletos, com as exceções previstas em lei.",
+    "fonte": "ECA, art. 83"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "familia-substituta-guarda-e-adocao",
+    "frente": "Quais são os requisitos de idade para adotar?",
+    "verso": "Ter 18 anos ou mais e ser pelo menos 16 anos mais velho que o adotando.",
+    "fonte": "ECA, art. 42"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "familia-substituta-guarda-e-adocao",
+    "frente": "A adoção pode ser desfeita?",
+    "verso": "Não. É irrevogável.",
+    "fonte": "ECA, art. 39, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "familia-substituta-guarda-e-adocao",
+    "frente": "Avós e irmãos podem adotar?",
+    "verso": "Não. Ascendentes e irmãos do adotando não podem.",
+    "fonte": "ECA, art. 42, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "ato-infracional-e-medidas-socioeducativas",
+    "frente": "Quanto tempo dura a internação, no máximo?",
+    "verso": "Três anos, com liberação compulsória aos 21 anos.",
+    "fonte": "ECA, art. 121, §§ 3º e 5º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "ato-infracional-e-medidas-socioeducativas",
+    "frente": "Qual é o prazo máximo da internação antes da sentença?",
+    "verso": "45 dias.",
+    "fonte": "ECA, art. 108"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "ato-infracional-e-medidas-socioeducativas",
+    "frente": "Uma criança que pratica ato infracional recebe medida socioeducativa?",
+    "verso": "Não. Recebe medida de proteção.",
+    "fonte": "ECA, art. 105"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "medidas-de-protecao-e-conselho-tutelar",
+    "frente": "Quantos membros tem o Conselho Tutelar e qual é o mandato?",
+    "verso": "Cinco membros, com mandato de quatro anos e recondução por novo processo de escolha.",
+    "fonte": "ECA, art. 132"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "medidas-de-protecao-e-conselho-tutelar",
+    "frente": "Qual é a natureza do Conselho Tutelar?",
+    "verso": "Órgão permanente, autônomo e não jurisdicional.",
+    "fonte": "ECA, art. 131"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "justica-da-infancia-recursos-e-crimes",
+    "frente": "Qual é o prazo dos recursos no ECA?",
+    "verso": "10 dias, exceto os embargos de declaração. Não há preparo.",
+    "fonte": "ECA, art. 198"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "estatuto-da-crianca-e-do-adolescente",
+    "tema": "justica-da-infancia-recursos-e-crimes",
+    "frente": "Que ação penal cabe nos crimes do ECA?",
+    "verso": "Pública incondicionada.",
+    "fonte": "ECA, art. 227"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "relacao-de-consumo-e-direitos-basicos",
+    "frente": "Quem é consumidor para o CDC?",
+    "verso": "Pessoa física ou jurídica que adquire ou usa produto ou serviço como destinatário final.",
+    "fonte": "CDC, art. 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "relacao-de-consumo-e-direitos-basicos",
+    "frente": "Quando o juiz pode inverter o ônus da prova?",
+    "verso": "Quando a alegação é verossímil ou o consumidor é hipossuficiente.",
+    "fonte": "CDC, art. 6º, VIII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "fato-do-produto-e-do-servico",
+    "frente": "Como responde o profissional liberal pelo fato do serviço?",
+    "verso": "Mediante verificação de culpa.",
+    "fonte": "CDC, art. 14, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "fato-do-produto-e-do-servico",
+    "frente": "Em quanto tempo prescreve a ação por acidente de consumo?",
+    "verso": "Cinco anos, contados do conhecimento do dano e de sua autoria.",
+    "fonte": "CDC, art. 27"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "vicio-do-produto-e-do-servico",
+    "frente": "Qual é o prazo para reclamar de vício aparente?",
+    "verso": "30 dias para produto ou serviço não durável e 90 dias para durável.",
+    "fonte": "CDC, art. 26"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "vicio-do-produto-e-do-servico",
+    "frente": "Se o vício não for sanado em 30 dias, o que o consumidor pode exigir?",
+    "verso": "Troca do produto, devolução do dinheiro corrigido ou abatimento do preço, à sua escolha.",
+    "fonte": "CDC, art. 18, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "oferta-publicidade-e-praticas-abusivas",
+    "frente": "Qual é a diferença entre publicidade enganosa e abusiva?",
+    "verso": "A enganosa induz a erro. A abusiva fere valores, como a que é discriminatória, explora o medo ou se aproveita da criança.",
+    "fonte": "CDC, art. 37"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "oferta-publicidade-e-praticas-abusivas",
+    "frente": "O que é venda casada?",
+    "verso": "Condicionar a venda de um produto ou serviço à compra de outro. É prática abusiva.",
+    "fonte": "CDC, art. 39, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "protecao-contratual-e-superendividamento",
+    "frente": "Qual é o prazo de arrependimento em compra fora da loja?",
+    "verso": "Sete dias, contados da assinatura do contrato ou do recebimento.",
+    "fonte": "CDC, art. 49"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "protecao-contratual-e-superendividamento",
+    "frente": "O que o consumidor cobrado indevidamente pode receber?",
+    "verso": "O dobro do que pagou em excesso, com correção e juros, salvo engano justificável.",
+    "fonte": "CDC, art. 42, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "protecao-contratual-e-superendividamento",
+    "frente": "Qual é o prazo máximo do plano de pagamento do superendividado?",
+    "verso": "Cinco anos.",
+    "fonte": "CDC, art. 104-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "defesa-do-consumidor-em-juizo",
+    "frente": "Onde o consumidor pode propor a ação contra o fornecedor?",
+    "verso": "No seu próprio domicílio.",
+    "fonte": "CDC, art. 101, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-consumidor",
+    "tema": "defesa-do-consumidor-em-juizo",
+    "frente": "Quando cabe a desconsideração da personalidade jurídica no CDC?",
+    "verso": "Também quando a personalidade for obstáculo ao ressarcimento do consumidor.",
+    "fonte": "CDC, art. 28, § 5º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "empresario-e-estabelecimento",
+    "frente": "Quem é empresário?",
+    "verso": "Quem exerce profissionalmente atividade econômica organizada para a produção ou circulação de bens ou serviços.",
+    "fonte": "CC, art. 966"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "empresario-e-estabelecimento",
+    "frente": "Por quanto tempo quem vende o estabelecimento responde pelas dívidas?",
+    "verso": "Um ano, solidariamente com o comprador.",
+    "fonte": "CC, art. 1.146"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "empresario-e-estabelecimento",
+    "frente": "Quem vende o estabelecimento pode concorrer com o comprador?",
+    "verso": "Não, por cinco anos, salvo autorização expressa.",
+    "fonte": "CC, art. 1.147"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "sociedade-limitada-e-teoria-societaria",
+    "frente": "Como os sócios da limitada respondem?",
+    "verso": "Cada um até o valor de suas quotas, mas todos respondem solidariamente pela integralização do capital.",
+    "fonte": "CC, art. 1.052"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "sociedade-limitada-e-teoria-societaria",
+    "frente": "Uma sociedade limitada pode ter um só sócio?",
+    "verso": "Sim.",
+    "fonte": "CC, art. 1.052, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "sociedade-anonima",
+    "frente": "Até onde vai a responsabilidade do acionista?",
+    "verso": "Até o preço de emissão das ações que subscreveu ou adquiriu.",
+    "fonte": "Lei 6.404/1976, art. 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "sociedade-anonima",
+    "frente": "Quais são as espécies de ações?",
+    "verso": "Ordinárias, preferenciais e de fruição.",
+    "fonte": "Lei 6.404/1976, art. 15"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "titulos-de-credito",
+    "frente": "Quais são os princípios dos títulos de crédito?",
+    "verso": "Cartularidade, literalidade e autonomia.",
+    "fonte": "CC, art. 887"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "titulos-de-credito",
+    "frente": "Qual é o prazo de apresentação do cheque?",
+    "verso": "30 dias na mesma praça e 60 dias em praça diferente.",
+    "fonte": "Lei 7.357/1985, art. 33"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "titulos-de-credito",
+    "frente": "Qual é a diferença entre aval e fiança?",
+    "verso": "O aval é autônomo e dado no título. A fiança é contrato acessório e, em regra, tem benefício de ordem."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "falencia-e-recuperacao-de-empresas",
+    "frente": "Quem pode pedir recuperação judicial?",
+    "verso": "O devedor que exerce atividade regular há mais de dois anos e cumpre os demais requisitos legais.",
+    "fonte": "Lei 11.101/2005, art. 48"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "falencia-e-recuperacao-de-empresas",
+    "frente": "Qual é o prazo para apresentar o plano de recuperação?",
+    "verso": "60 dias da publicação da decisão que defere o processamento.",
+    "fonte": "Lei 11.101/2005, art. 53"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "falencia-e-recuperacao-de-empresas",
+    "frente": "Que valor de dívida permite pedir a falência por impontualidade?",
+    "verso": "Acima de 40 salários mínimos, em títulos protestados.",
+    "fonte": "Lei 11.101/2005, art. 94, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "propriedade-industrial",
+    "frente": "Quanto dura a patente de invenção e a de modelo de utilidade?",
+    "verso": "20 e 15 anos, contados do depósito.",
+    "fonte": "Lei 9.279/1996, art. 40"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "propriedade-industrial",
+    "frente": "Quanto dura o registro de marca?",
+    "verso": "10 anos, prorrogáveis por períodos iguais e sucessivos.",
+    "fonte": "Lei 9.279/1996, art. 133"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-empresarial",
+    "tema": "contratos-empresariais",
+    "frente": "Quando o franqueador deve entregar a Circular de Oferta de Franquia?",
+    "verso": "No mínimo 10 dias antes da assinatura do contrato ou de qualquer pagamento.",
+    "fonte": "Lei 13.966/2019, art. 2º, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "normas-fundamentais-jurisdicao-e-competencia",
+    "frente": "Qual é o foro geral das ações pessoais?",
+    "verso": "O domicílio do réu.",
+    "fonte": "CPC, art. 46"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "normas-fundamentais-jurisdicao-e-competencia",
+    "frente": "O juiz pode decidir sobre questão que não foi debatida pelas partes?",
+    "verso": "Não, nem quando pode conhecer dela de ofício. É a vedação à decisão surpresa.",
+    "fonte": "CPC, art. 10"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "partes-litisconsorcio-e-intervencao-de-terceiros",
+    "frente": "Qual é a diferença entre denunciação da lide e chamamento ao processo?",
+    "verso": "A denunciação traz quem deve indenizar em regresso. O chamamento traz codevedores, como fiador e devedor solidário.",
+    "fonte": "CPC, arts. 125 e 130"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "partes-litisconsorcio-e-intervencao-de-terceiros",
+    "frente": "Quando há litisconsórcio necessário?",
+    "verso": "Por disposição de lei ou quando a eficácia da sentença depende da citação de todos.",
+    "fonte": "CPC, art. 114"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "atos-processuais-prazos-e-nulidades",
+    "frente": "Como se contam os prazos processuais em dias?",
+    "verso": "Só em dias úteis.",
+    "fonte": "CPC, art. 219"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "atos-processuais-prazos-e-nulidades",
+    "frente": "Qual é o prazo da Fazenda Pública para se manifestar?",
+    "verso": "Em dobro, contado da intimação pessoal.",
+    "fonte": "CPC, art. 183"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "tutela-provisoria",
+    "frente": "Quais são os requisitos da tutela de urgência?",
+    "verso": "Probabilidade do direito e perigo de dano ou risco ao resultado útil do processo.",
+    "fonte": "CPC, art. 300"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "tutela-provisoria",
+    "frente": "A tutela da evidência exige perigo de demora?",
+    "verso": "Não.",
+    "fonte": "CPC, art. 311"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "procedimento-comum-e-provas",
+    "frente": "Qual é o prazo da contestação?",
+    "verso": "15 dias.",
+    "fonte": "CPC, art. 335"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "procedimento-comum-e-provas",
+    "frente": "A quem cabe o ônus da prova?",
+    "verso": "Ao autor, quanto ao fato constitutivo. Ao réu, quanto a fato impeditivo, modificativo ou extintivo.",
+    "fonte": "CPC, art. 373"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "sentenca-e-coisa-julgada",
+    "frente": "O que é coisa julgada material?",
+    "verso": "A autoridade que torna imutável e indiscutível a decisão de mérito não mais sujeita a recurso.",
+    "fonte": "CPC, art. 502"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "sentenca-e-coisa-julgada",
+    "frente": "Qual é o prazo da ação rescisória?",
+    "verso": "Dois anos, em regra contados do trânsito em julgado da última decisão do processo.",
+    "fonte": "CPC, art. 975"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "cumprimento-de-sentenca-e-execucao",
+    "frente": "O que acontece se o devedor não paga em 15 dias no cumprimento de sentença?",
+    "verso": "Incidem multa de 10% e honorários de 10%.",
+    "fonte": "CPC, art. 523, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "cumprimento-de-sentenca-e-execucao",
+    "frente": "É preciso garantir o juízo para embargar a execução?",
+    "verso": "Não. Os embargos independem de penhora, depósito ou caução.",
+    "fonte": "CPC, art. 914"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "procedimentos-especiais",
+    "frente": "Quando cabe ação monitória?",
+    "verso": "Quando há prova escrita sem eficácia de título executivo.",
+    "fonte": "CPC, art. 700"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "procedimentos-especiais",
+    "frente": "Qual é o prazo para a ação possessória seguir o rito especial?",
+    "verso": "Até um ano e um dia da turbação ou do esbulho.",
+    "fonte": "CPC, art. 558"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "recursos-e-precedentes",
+    "frente": "Qual é o prazo dos recursos no CPC?",
+    "verso": "15 dias, exceto os embargos de declaração, que são em cinco.",
+    "fonte": "CPC, art. 1.003, § 5º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "recursos-e-precedentes",
+    "frente": "Quando cabem embargos de declaração?",
+    "verso": "Contra qualquer decisão com obscuridade, contradição, omissão ou erro material.",
+    "fonte": "CPC, art. 1.022"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "recursos-e-precedentes",
+    "frente": "O que é o IRDR?",
+    "verso": "O incidente que fixa tese quando há processos repetidos sobre a mesma questão de direito e risco à isonomia.",
+    "fonte": "CPC, art. 976"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "principios-e-aplicacao-da-lei-penal",
+    "frente": "Quando se considera praticado o crime?",
+    "verso": "No momento da ação ou omissão, mesmo que o resultado ocorra depois.",
+    "fonte": "CP, art. 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "principios-e-aplicacao-da-lei-penal",
+    "frente": "Qual é a teoria do lugar do crime?",
+    "verso": "Ubiquidade: vale o lugar da ação ou omissão e o do resultado.",
+    "fonte": "CP, art. 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "principios-e-aplicacao-da-lei-penal",
+    "frente": "A lei penal mais benéfica alcança fatos já julgados?",
+    "verso": "Sim, mesmo depois do trânsito em julgado.",
+    "fonte": "CP, art. 2º, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "fato-tipico-dolo-culpa-e-tentativa",
+    "frente": "Qual é a diferença entre dolo eventual e culpa consciente?",
+    "verso": "No dolo eventual, o agente aceita o resultado. Na culpa consciente, prevê, mas confia que não vai ocorrer."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "fato-tipico-dolo-culpa-e-tentativa",
+    "frente": "Qual é a redução de pena na tentativa?",
+    "verso": "De um a dois terços, salvo disposição em contrário.",
+    "fonte": "CP, art. 14, parágrafo único"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "fato-tipico-dolo-culpa-e-tentativa",
+    "frente": "Quem desiste voluntariamente da execução responde por quê?",
+    "verso": "Só pelos atos já praticados.",
+    "fonte": "CP, art. 15"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "ilicitude-e-culpabilidade",
+    "frente": "Quais são as excludentes de ilicitude do Código Penal?",
+    "verso": "Estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito.",
+    "fonte": "CP, art. 23"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "ilicitude-e-culpabilidade",
+    "frente": "O que acontece no erro de proibição inevitável?",
+    "verso": "O agente fica isento de pena. Se era evitável, a pena pode cair de um sexto a um terço.",
+    "fonte": "CP, art. 21"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "concurso-de-pessoas-e-de-crimes",
+    "frente": "Qual é a diferença entre concurso material e formal?",
+    "verso": "No material, há mais de uma ação. No formal, uma só ação causa dois ou mais crimes.",
+    "fonte": "CP, arts. 69 e 70"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "concurso-de-pessoas-e-de-crimes",
+    "frente": "Qual é a redução para a participação de menor importância?",
+    "verso": "De um sexto a um terço.",
+    "fonte": "CP, art. 29, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "penas-e-medidas-de-seguranca",
+    "frente": "Qual é o tempo máximo de cumprimento da pena de prisão?",
+    "verso": "40 anos.",
+    "fonte": "CP, art. 75"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "penas-e-medidas-de-seguranca",
+    "frente": "Qual é o regime inicial do não reincidente condenado a mais de 4 e até 8 anos?",
+    "verso": "Pode ser o semiaberto.",
+    "fonte": "CP, art. 33, § 2º, b"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "acao-penal-e-extincao-da-punibilidade",
+    "frente": "Qual é o prazo para a vítima representar ou oferecer queixa?",
+    "verso": "Seis meses do dia em que souber quem é o autor. São 12 meses em caso de violência doméstica contra a mulher.",
+    "fonte": "CP, art. 103"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "acao-penal-e-extincao-da-punibilidade",
+    "frente": "Em que idades o prazo de prescrição cai pela metade?",
+    "verso": "Menor de 21 anos na data do crime ou maior de 70 na data da sentença. Não vale para violência sexual contra a mulher.",
+    "fonte": "CP, art. 115"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-a-pessoa",
+    "frente": "O feminicídio é crime autônomo?",
+    "verso": "Sim, desde a Lei 14.994/2024, com pena de 20 a 40 anos.",
+    "fonte": "CP, art. 121-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-a-pessoa",
+    "frente": "Quando o aborto praticado por médico não é punido?",
+    "verso": "Quando é o único meio de salvar a gestante ou quando a gravidez resulta de estupro, com o consentimento dela.",
+    "fonte": "CP, art. 128"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-o-patrimonio",
+    "frente": "Qual é a diferença entre furto e roubo?",
+    "verso": "No roubo há violência, grave ameaça ou redução da resistência da vítima.",
+    "fonte": "CP, arts. 155 e 157"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-o-patrimonio",
+    "frente": "Quando o latrocínio se consuma?",
+    "verso": "Quando a vítima morre, mesmo que o agente não leve os bens.",
+    "fonte": "Súmula 610 do STF"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-o-patrimonio",
+    "frente": "O estelionato depende de representação da vítima?",
+    "verso": "Não. A Lei 15.397/2026 revogou essa exigência, e a ação é pública incondicionada.",
+    "fonte": "CP, arts. 100 e 171"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-a-dignidade-sexual",
+    "frente": "O consentimento afasta o estupro de vulnerável de menor de 14 anos?",
+    "verso": "Não. O consentimento e a experiência sexual anterior são irrelevantes.",
+    "fonte": "CP, art. 217-A, § 5º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-a-dignidade-sexual",
+    "frente": "Que ação penal cabe nos crimes contra a dignidade sexual?",
+    "verso": "Pública incondicionada.",
+    "fonte": "CP, art. 225"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-a-fe-e-a-administracao-publica",
+    "frente": "Qual é a diferença entre concussão e corrupção passiva?",
+    "verso": "Na concussão, o funcionário exige a vantagem. Na corrupção passiva, solicita, recebe ou aceita promessa.",
+    "fonte": "CP, arts. 316 e 317"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "crimes-contra-a-fe-e-a-administracao-publica",
+    "frente": "O que acontece se o dano do peculato culposo for reparado antes da sentença irrecorrível?",
+    "verso": "Extingue-se a punibilidade. Se for depois, a pena cai pela metade.",
+    "fonte": "CP, art. 312, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "legislacao-penal-especial",
+    "frente": "Quem recebe a redução do tráfico privilegiado?",
+    "verso": "O agente primário, de bons antecedentes, que não se dedica a crimes nem integra organização criminosa.",
+    "fonte": "Lei 11.343/2006, art. 33, § 4º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-penal",
+    "tema": "legislacao-penal-especial",
+    "frente": "Quantas pessoas formam uma organização criminosa?",
+    "verso": "Quatro ou mais, com estrutura ordenada e divisão de tarefas.",
+    "fonte": "Lei 12.850/2013, art. 1º, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "inquerito-policial",
+    "frente": "Qual é o prazo do inquérito na polícia estadual?",
+    "verso": "10 dias com o investigado preso e 30 dias com ele solto.",
+    "fonte": "CPP, art. 10"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "inquerito-policial",
+    "frente": "O delegado pode arquivar o inquérito?",
+    "verso": "Não.",
+    "fonte": "CPP, art. 17"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "acao-penal-e-acordo-de-nao-persecucao",
+    "frente": "Quais são os requisitos do acordo de não persecução penal?",
+    "verso": "Confissão, crime sem violência ou grave ameaça e pena mínima inferior a quatro anos, entre outros.",
+    "fonte": "CPP, art. 28-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "acao-penal-e-acordo-de-nao-persecucao",
+    "frente": "Quando cabe a ação penal privada subsidiária da pública?",
+    "verso": "Quando o Ministério Público não oferece a denúncia no prazo legal.",
+    "fonte": "CPP, art. 29"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "competencia-e-questoes-incidentais",
+    "frente": "Qual é a regra geral de competência no processo penal?",
+    "verso": "O lugar em que a infração se consumou. Na tentativa, o do último ato de execução.",
+    "fonte": "CPP, art. 70"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "competencia-e-questoes-incidentais",
+    "frente": "Em crimes conexos, o que prevalece: júri ou juízo comum?",
+    "verso": "O júri, em regra. Há exceção para homicídios de membros de certas organizações criminosas e milícias.",
+    "fonte": "CPP, art. 78, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "provas",
+    "frente": "O que acontece com a prova ilícita?",
+    "verso": "Deve ser retirada do processo, assim como as que derivam dela, salvo se houver fonte independente.",
+    "fonte": "CPP, art. 157"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "provas",
+    "frente": "A confissão basta para condenar?",
+    "verso": "Não. Ela deve ser confrontada com as outras provas.",
+    "fonte": "CPP, art. 197"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "prisao-cautelares-e-liberdade",
+    "frente": "O juiz pode decretar prisão preventiva de ofício?",
+    "verso": "Não. Precisa de pedido do Ministério Público, do querelante, do assistente ou de representação da polícia.",
+    "fonte": "CPP, art. 311"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "prisao-cautelares-e-liberdade",
+    "frente": "Em quanto tempo deve ocorrer a audiência de custódia?",
+    "verso": "Em até 24 horas após a prisão.",
+    "fonte": "CPP, art. 310"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "prisao-cautelares-e-liberdade",
+    "frente": "Quando o delegado pode arbitrar fiança?",
+    "verso": "Quando a pena máxima não passa de quatro anos.",
+    "fonte": "CPP, art. 322"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "procedimentos-e-sentenca",
+    "frente": "Quando se usa o procedimento ordinário e quando se usa o sumário?",
+    "verso": "Ordinário, se a pena máxima é de quatro anos ou mais. Sumário, se é menor que quatro.",
+    "fonte": "CPP, art. 394, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "procedimentos-e-sentenca",
+    "frente": "Qual é o prazo da resposta à acusação?",
+    "verso": "10 dias.",
+    "fonte": "CPP, art. 396"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "tribunal-do-juri",
+    "frente": "Que crimes o júri julga?",
+    "verso": "Os dolosos contra a vida, tentados ou consumados, e os conexos.",
+    "fonte": "CF, art. 5º, XXXVIII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "tribunal-do-juri",
+    "frente": "Quantos jurados formam o Conselho de Sentença?",
+    "verso": "Sete, sorteados entre 25.",
+    "fonte": "CPP, art. 447"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "tribunal-do-juri",
+    "frente": "Que recurso cabe da pronúncia e da impronúncia?",
+    "verso": "Da pronúncia, recurso em sentido estrito. Da impronúncia, apelação.",
+    "fonte": "CPP, arts. 416 e 581, IV"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "recursos-habeas-corpus-e-revisao-criminal",
+    "frente": "Qual é o prazo da apelação criminal?",
+    "verso": "Cinco dias para interpor e oito para as razões.",
+    "fonte": "CPP, arts. 593 e 600"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "recursos-habeas-corpus-e-revisao-criminal",
+    "frente": "A revisão criminal tem prazo?",
+    "verso": "Não. Pode ser pedida a qualquer tempo, sempre em favor do condenado.",
+    "fonte": "CPP, art. 622"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "execucao-penal",
+    "frente": "Como funciona a remição da pena?",
+    "verso": "Um dia de pena a cada três de trabalho ou a cada 12 horas de estudo.",
+    "fonte": "LEP, art. 126"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-penal",
+    "tema": "execucao-penal",
+    "frente": "Que recurso cabe das decisões do juiz da execução?",
+    "verso": "Agravo em execução, sem efeito suspensivo.",
+    "fonte": "LEP, art. 197"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "segurados-filiacao-e-carencia",
+    "frente": "O que é período de graça?",
+    "verso": "O tempo em que a pessoa mantém a qualidade de segurado sem contribuir, em regra 12 meses.",
+    "fonte": "Lei 8.213/1991, art. 15"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "segurados-filiacao-e-carencia",
+    "frente": "Quem é segurado especial?",
+    "verso": "O pequeno produtor rural, o pescador artesanal e o indígena que trabalham em regime de economia familiar, entre outros.",
+    "fonte": "Lei 8.213/1991, art. 11, VII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "aposentadorias",
+    "frente": "Qual é a idade mínima para se aposentar pela regra permanente do INSS?",
+    "verso": "62 anos para mulheres e 65 para homens.",
+    "fonte": "CF, art. 201, § 7º, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "aposentadorias",
+    "frente": "Qual é a carência da aposentadoria por idade?",
+    "verso": "180 contribuições mensais.",
+    "fonte": "Lei 8.213/1991, art. 25, II"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "auxilios-pensao-e-salarios",
+    "frente": "Qual é a carência do auxílio por incapacidade temporária?",
+    "verso": "12 contribuições, dispensadas em caso de acidente ou de doença grave prevista em lista.",
+    "fonte": "Lei 8.213/1991, arts. 25 e 26"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "auxilios-pensao-e-salarios",
+    "frente": "A pensão por morte exige carência?",
+    "verso": "Não.",
+    "fonte": "Lei 8.213/1991, art. 26, I"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "auxilios-pensao-e-salarios",
+    "frente": "Qual é o valor da pensão por morte após a reforma?",
+    "verso": "50% da aposentadoria mais 10% por dependente, até 100%.",
+    "fonte": "EC 103/2019, art. 23"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "assistencia-social-e-bpc",
+    "frente": "Quem tem direito ao BPC?",
+    "verso": "A pessoa com deficiência e o idoso a partir de 65 anos que não têm como se sustentar nem ter o sustento provido pela família.",
+    "fonte": "Lei 8.742/1993, art. 20"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "assistencia-social-e-bpc",
+    "frente": "O BPC exige contribuição ao INSS?",
+    "verso": "Não. É benefício assistencial, não gera pensão nem 13º.",
+    "fonte": "Lei 8.742/1993"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "custeio-processo-e-regimes-proprios",
+    "frente": "Em quanto tempo decai o direito de pedir a revisão do benefício?",
+    "verso": "Em 10 anos.",
+    "fonte": "Lei 8.213/1991, art. 103"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-previdenciario",
+    "tema": "custeio-processo-e-regimes-proprios",
+    "frente": "É preciso pedir o benefício ao INSS antes de ir à Justiça?",
+    "verso": "Sim, em regra. O prévio requerimento é exigido, mas não o esgotamento da via administrativa.",
+    "fonte": "STF, Tema 350"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "contrato-e-relacao-de-emprego",
+    "frente": "Quais são os requisitos da relação de emprego?",
+    "verso": "Pessoa física, pessoalidade, não eventualidade, onerosidade e subordinação.",
+    "fonte": "CLT, arts. 2º e 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "contrato-e-relacao-de-emprego",
+    "frente": "Qual é a duração máxima do contrato de experiência?",
+    "verso": "90 dias, com no máximo uma prorrogação dentro desse prazo.",
+    "fonte": "CLT, arts. 445 e 451"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "jornada-e-descanso",
+    "frente": "Qual é o intervalo para quem trabalha mais de seis horas por dia?",
+    "verso": "De uma a duas horas. Norma coletiva pode reduzir para no mínimo 30 minutos.",
+    "fonte": "CLT, arts. 71 e 611-A, III"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "jornada-e-descanso",
+    "frente": "Qual é o descanso mínimo entre duas jornadas?",
+    "verso": "11 horas seguidas.",
+    "fonte": "CLT, art. 66"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "jornada-e-descanso",
+    "frente": "Qual é o horário noturno urbano e o adicional?",
+    "verso": "Das 22h às 5h, com pelo menos 20% a mais e hora de 52 minutos e 30 segundos.",
+    "fonte": "CLT, art. 73"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "ferias",
+    "frente": "As férias podem ser divididas?",
+    "verso": "Sim, em até três períodos, se o empregado concordar. Um deve ter ao menos 14 dias, e os outros, cinco.",
+    "fonte": "CLT, art. 134, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "ferias",
+    "frente": "O que acontece se as férias forem concedidas fora do prazo?",
+    "verso": "São pagas em dobro.",
+    "fonte": "CLT, art. 137"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "remuneracao-e-salario",
+    "frente": "Quais são os percentuais do adicional de insalubridade?",
+    "verso": "10%, 20% ou 40%, conforme o grau.",
+    "fonte": "CLT, art. 192"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "remuneracao-e-salario",
+    "frente": "Qual é o adicional de periculosidade?",
+    "verso": "30% sobre o salário-base.",
+    "fonte": "CLT, art. 193, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "alteracao-suspensao-e-interrupcao",
+    "frente": "Qual é a diferença entre suspensão e interrupção do contrato?",
+    "verso": "Na suspensão, em regra não há salário nem contagem de tempo. Na interrupção, há as duas coisas."
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "alteracao-suspensao-e-interrupcao",
+    "frente": "O empregador pode mudar o contrato se o empregado concordar?",
+    "verso": "Só se a mudança não causar prejuízo ao empregado.",
+    "fonte": "CLT, art. 468"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "extincao-do-contrato-e-estabilidade",
+    "frente": "O que o empregado recebe na rescisão por acordo?",
+    "verso": "Metade do aviso prévio indenizado e da multa do FGTS, as demais verbas por inteiro e até 80% do saldo do FGTS.",
+    "fonte": "CLT, art. 484-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "extincao-do-contrato-e-estabilidade",
+    "frente": "Quanto dura a estabilidade da gestante?",
+    "verso": "Da confirmação da gravidez até cinco meses após o parto.",
+    "fonte": "ADCT, art. 10, II, b"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "extincao-do-contrato-e-estabilidade",
+    "frente": "Quanto dura a estabilidade após acidente de trabalho?",
+    "verso": "No mínimo 12 meses após o fim do auxílio por acidente.",
+    "fonte": "Lei 8.213/1991, art. 118"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "extincao-do-contrato-e-estabilidade",
+    "frente": "Em quanto tempo as verbas rescisórias devem ser pagas?",
+    "verso": "Em até 10 dias do fim do contrato.",
+    "fonte": "CLT, art. 477, § 6º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "direito-coletivo-e-greve",
+    "frente": "Qual é a duração máxima de acordo ou convenção coletiva?",
+    "verso": "Dois anos, sem ultratividade.",
+    "fonte": "CLT, art. 614, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "direito-coletivo-e-greve",
+    "frente": "Com quanta antecedência se avisa a greve?",
+    "verso": "48 horas, ou 72 em serviços essenciais.",
+    "fonte": "Lei 7.783/1989, arts. 3º e 13"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "direito-do-trabalho",
+    "tema": "saude-seguranca-e-protecao-ao-trabalho",
+    "frente": "A partir de que idade se pode trabalhar?",
+    "verso": "16 anos, ou 14 como aprendiz. Trabalho noturno, perigoso ou insalubre, só a partir dos 18.",
+    "fonte": "CF, art. 7º, XXXIII"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "competencia-e-organizacao-da-justica-do-trabalho",
+    "frente": "Onde a reclamação trabalhista deve ser proposta?",
+    "verso": "Em regra, no local da prestação de serviços.",
+    "fonte": "CLT, art. 651"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "competencia-e-organizacao-da-justica-do-trabalho",
+    "frente": "A Justiça do Trabalho julga servidor estatutário?",
+    "verso": "Não. Segundo o STF, a competência é da Justiça comum.",
+    "fonte": "STF, ADI 3.395"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "partes-custas-e-honorarios",
+    "frente": "O que é jus postulandi e qual é o seu limite?",
+    "verso": "O direito de atuar sem advogado. Vale nas Varas e TRTs, mas não em recurso ao TST, ação rescisória, cautelar e mandado de segurança.",
+    "fonte": "Súmula 425 do TST"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "partes-custas-e-honorarios",
+    "frente": "Quais são os percentuais dos honorários de sucumbência trabalhistas?",
+    "verso": "De 5% a 15%.",
+    "fonte": "CLT, art. 791-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "atos-prazos-e-nulidades",
+    "frente": "Como se contam os prazos no processo do trabalho?",
+    "verso": "Em dias úteis.",
+    "fonte": "CLT, art. 775"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "atos-prazos-e-nulidades",
+    "frente": "Qual é a prescrição trabalhista?",
+    "verso": "Cinco anos, até o limite de dois anos após o fim do contrato.",
+    "fonte": "CF, art. 7º, XXIX"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "reclamacao-audiencia-e-resposta",
+    "frente": "O que acontece se o reclamante ou o reclamado faltar à audiência?",
+    "verso": "A falta do reclamante leva ao arquivamento. A do reclamado, à revelia e confissão sobre os fatos.",
+    "fonte": "CLT, art. 844"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "reclamacao-audiencia-e-resposta",
+    "frente": "O preposto precisa ser empregado da empresa?",
+    "verso": "Não.",
+    "fonte": "CLT, art. 843, § 3º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "reclamacao-audiencia-e-resposta",
+    "frente": "Qual é o limite de valor do rito sumaríssimo?",
+    "verso": "40 salários mínimos.",
+    "fonte": "CLT, art. 852-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "provas-e-sentenca",
+    "frente": "Quantas testemunhas cada parte pode levar?",
+    "verso": "Três no rito ordinário, duas no sumaríssimo e seis no inquérito para falta grave.",
+    "fonte": "CLT, arts. 821 e 852-H, § 2º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "recursos-trabalhistas",
+    "frente": "Qual é o prazo dos recursos trabalhistas?",
+    "verso": "Oito dias, exceto os embargos de declaração, que são em cinco.",
+    "fonte": "CLT, arts. 895 a 897-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "recursos-trabalhistas",
+    "frente": "Cabe recurso imediato de decisão interlocutória?",
+    "verso": "Em regra, não. A questão é discutida no recurso contra a decisão definitiva.",
+    "fonte": "CLT, art. 893, § 1º"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "recursos-trabalhistas",
+    "frente": "Qual é a diferença entre recurso ordinário e agravo de petição?",
+    "verso": "O ordinário ataca a sentença na fase de conhecimento. O agravo de petição, decisões na execução.",
+    "fonte": "CLT, arts. 895 e 897, a"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "execucao-trabalhista",
+    "frente": "Em quanto tempo o executado deve pagar ou garantir a execução?",
+    "verso": "Em 48 horas.",
+    "fonte": "CLT, art. 880"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "execucao-trabalhista",
+    "frente": "Em quanto tempo ocorre a prescrição intercorrente trabalhista?",
+    "verso": "Em dois anos.",
+    "fonte": "CLT, art. 11-A"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-do-trabalho",
+    "tema": "acoes-especiais-e-dissidio-coletivo",
+    "frente": "Quando é preciso inquérito para apurar falta grave?",
+    "verso": "Para dispensar empregado estável, como o dirigente sindical. O prazo é de 30 dias após a suspensão.",
+    "fonte": "CLT, art. 853"
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "game-design-e-seus-elementos",
+    "frente": "Quais são os quatro elementos da tétrade de Schell?",
+    "verso": "Mecânica, história, estética e tecnologia."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "game-design-e-seus-elementos",
+    "frente": "O que são mecânicas de jogo?",
+    "verso": "As regras e ações que definem o que o jogador pode fazer."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "introducao-ao-design-de-games",
+    "frente": "O que é um GDD?",
+    "verso": "O documento de design do jogo, que descreve mecânicas, história, arte e níveis."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "introducao-ao-design-de-games",
+    "frente": "O que é o estado de flow?",
+    "verso": "O envolvimento total, quando o desafio combina com a habilidade do jogador."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "construct-2-introducao",
+    "frente": "O que é o Construct?",
+    "verso": "Uma engine 2D que permite criar jogos com eventos, sem escrever código."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "construct-2-introducao",
+    "frente": "O que é a folha de eventos no Construct?",
+    "verso": "O lugar onde fica a lógica do jogo, em condições e ações."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "construct-2-elementos-de-jogos",
+    "frente": "O que é um sprite?",
+    "verso": "Uma imagem, parada ou animada, que representa um objeto do jogo."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "construct-2-elementos-de-jogos",
+    "frente": "O que são behaviors no Construct?",
+    "verso": "Comportamentos prontos para os objetos, como Platform, Solid e Bullet."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "construct-2-elementos-de-jogos",
+    "frente": "Para que servem as camadas (layers)?",
+    "verso": "Para organizar o que aparece na frente e atrás, como fundo, jogo e placar."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "construct-2-logica-de-jogo",
+    "frente": "Como funciona um evento no Construct?",
+    "verso": "Quando a condição é verdadeira, as ações são executadas."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "construct-2-logica-de-jogo",
+    "frente": "Para que serve uma variável global?",
+    "verso": "Para guardar valores que valem no jogo todo, como pontos e vidas."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "comunicacao-em-equipes-multidisciplinares",
+    "frente": "Quais são as áreas comuns de uma equipe de jogos?",
+    "verso": "Design, programação, arte, som, produção e testes."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "comunicacao-em-equipes-multidisciplinares",
+    "frente": "Por que usar uma linguagem comum na equipe?",
+    "verso": "Para evitar mal-entendidos entre áreas que usam termos diferentes."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "design-de-experiencias",
+    "frente": "O que é UX em jogos?",
+    "verso": "A experiência completa do jogador, dos menus ao que ele sente ao jogar."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "design-de-experiencias",
+    "frente": "O que é um playtest?",
+    "verso": "Um teste com jogadores para ver o que funciona e o que confunde."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "gamificacao",
+    "frente": "O que é gamificação?",
+    "verso": "Usar elementos de jogos fora de jogos, para engajar pessoas."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "game-engine-2d",
+    "tema": "gamificacao",
+    "frente": "O que é PBL na gamificação?",
+    "verso": "Pontos, medalhas (badges) e rankings (leaderboards)."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "generos-e-sistemas-de-jogos",
+    "frente": "O que caracteriza um jogo de plataforma?",
+    "verso": "Correr e pular entre obstáculos e plataformas."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "generos-e-sistemas-de-jogos",
+    "frente": "O que é um RPG?",
+    "verso": "Jogo em que o jogador assume um personagem que evolui ao longo da história."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "narrativa-e-personagens",
+    "frente": "Quais são as etapas da jornada do herói, em resumo?",
+    "verso": "Partida, iniciação e retorno."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "narrativa-e-personagens",
+    "frente": "O que é o arco de um personagem?",
+    "verso": "A mudança que ele vive ao longo da história."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "narrativa-e-personagens",
+    "frente": "Por que a silhueta do personagem importa?",
+    "verso": "Porque permite reconhecê-lo rápido, mesmo sem detalhes."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "cenarios-e-level-design",
+    "frente": "O que é level design?",
+    "verso": "O planejamento das fases: espaço, obstáculos, ritmo e caminhos."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "cenarios-e-level-design",
+    "frente": "O que é um tileset?",
+    "verso": "Um conjunto de blocos de imagem que, repetidos, formam o cenário."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "gamificacao-e-novas-tecnologias",
+    "frente": "Qual é a diferença entre realidade virtual e aumentada?",
+    "verso": "A virtual coloca o usuário em um ambiente digital. A aumentada põe elementos digitais no mundo real."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "animacao-e-producao",
+    "frente": "O que é um quadro-chave (keyframe)?",
+    "verso": "O quadro que marca uma pose importante. Os outros completam o movimento."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "animacao-e-producao",
+    "frente": "O que é squash and stretch?",
+    "verso": "Princípio da animação que deforma o objeto para dar peso e flexibilidade."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "criacao-de-cenarios-e-personagens",
+    "tema": "animacao-e-producao",
+    "frente": "O que é a antecipação na animação?",
+    "verso": "O pequeno movimento que prepara a ação, como agachar antes de pular."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "imagem-digital-bitmap-e-vetor",
+    "frente": "Qual é a diferença entre bitmap e vetor?",
+    "verso": "O bitmap é feito de pixels e perde qualidade ao ampliar. O vetor é feito de fórmulas e não perde."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "imagem-digital-bitmap-e-vetor",
+    "frente": "Qual é a diferença entre RGB e CMYK?",
+    "verso": "RGB é usado em telas, com luz. CMYK é usado em impressão, com tinta."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "imagem-digital-bitmap-e-vetor",
+    "frente": "Que formato usar para imagem com fundo transparente?",
+    "verso": "PNG. O JPEG não tem transparência."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "ilustracao-vetorial",
+    "frente": "O que é uma curva de Bézier?",
+    "verso": "Uma curva controlada por pontos e alças, base do desenho vetorial."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "ilustracao-vetorial",
+    "frente": "Cite dois programas de ilustração vetorial.",
+    "verso": "Adobe Illustrator e Inkscape."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "edicao-de-imagens",
+    "frente": "Para que servem as camadas na edição de imagens?",
+    "verso": "Para editar partes da imagem sem alterar as outras."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "edicao-de-imagens",
+    "frente": "O que faz uma máscara de camada?",
+    "verso": "Esconde ou mostra partes da camada sem apagá-las."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "edicao-de-imagens",
+    "frente": "O que é DPI?",
+    "verso": "Pontos por polegada, a resolução de impressão. 300 DPI é o valor comum para imprimir com qualidade."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "pixel-art-e-pintura-digital",
+    "frente": "O que é pixel art?",
+    "verso": "Arte feita pixel a pixel, em baixa resolução e com paleta limitada."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "ferramentas-para-desenvolvimento-grafico",
+    "tema": "pixel-art-e-pintura-digital",
+    "frente": "Por que ampliar pixel art com \"vizinho mais próximo\"?",
+    "verso": "Para manter os pixels nítidos, sem borrar."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "introducao-ao-som",
+    "frente": "O que são frequência e amplitude do som?",
+    "verso": "Frequência define se é grave ou agudo. Amplitude define o volume."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "introducao-ao-som",
+    "frente": "Que faixa de frequência o ouvido humano percebe?",
+    "verso": "De cerca de 20 Hz a 20.000 Hz."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "historia-da-sonorizacao-para-jogos",
+    "frente": "O que é chiptune?",
+    "verso": "Música feita com os chips de som de consoles e computadores antigos, ou que imita esse som."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "historia-da-sonorizacao-para-jogos",
+    "frente": "Por que os primeiros jogos tinham sons simples?",
+    "verso": "Por causa da pouca memória e dos poucos canais de som."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "producao-sonora-na-industria-de-jogos",
+    "frente": "Quais são os tipos de som em um jogo?",
+    "verso": "Música, efeitos sonoros, vozes e som ambiente."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "avancos-nos-sons-e-nas-musicas-para-jogos",
+    "frente": "O que é música adaptativa?",
+    "verso": "Música que muda conforme o que acontece no jogo."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "avancos-nos-sons-e-nas-musicas-para-jogos",
+    "frente": "O que é áudio espacial (3D)?",
+    "verso": "O som que dá a sensação de direção e distância."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "avancos-nos-sons-e-nas-musicas-para-jogos",
+    "frente": "O que faz um middleware de áudio, como FMOD ou Wwise?",
+    "verso": "Liga os sons à engine e controla como eles reagem ao jogo."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "gravacao-de-sons",
+    "frente": "O que é foley?",
+    "verso": "A criação de sons do dia a dia, como passos e tecidos, sincronizados com a cena."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "gravacao-de-sons",
+    "frente": "Qual é a diferença entre microfone dinâmico e condensador?",
+    "verso": "O dinâmico é resistente e aguenta sons fortes. O condensador é mais sensível e capta mais detalhes."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "gravacao-de-sons",
+    "frente": "O que diz o teorema de Nyquist?",
+    "verso": "A taxa de amostragem deve ser mais que o dobro da maior frequência a gravar."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "sonorizacao-do-audiovisual",
+    "frente": "Qual é a diferença entre som diegético e não diegético?",
+    "verso": "O diegético existe na história, e o personagem pode ouvir. O não diegético, como a trilha, só o público ouve."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "musica-no-audiovisual",
+    "frente": "O que é leitmotiv?",
+    "verso": "Um tema musical ligado a um personagem, lugar ou ideia."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "som-para-animacao-digital-2d",
+    "frente": "O que é lip sync?",
+    "verso": "A sincronia entre a fala e o movimento da boca do personagem."
+  },
+  {
+    "trilha": "jogos-digitais",
+    "disciplina": "efeitos-de-som-e-trilha-sonora",
+    "tema": "som-para-animacao-digital-2d",
+    "frente": "Por que gravar as vozes antes de animar?",
+    "verso": "Porque a animação segue o ritmo e a emoção da fala."
+  }
+]

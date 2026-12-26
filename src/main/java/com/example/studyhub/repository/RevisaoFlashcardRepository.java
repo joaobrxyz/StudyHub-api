@@ -10,6 +10,4 @@ public interface RevisaoFlashcardRepository extends MongoRepository<RevisaoFlash
     List<RevisaoFlashcard> findByUsuarioId(String usuarioId);
 
     long countByUsuarioIdAndUltimaRevisao(String usuarioId, LocalDate dia);
-
-    void deleteByFlashcardId(String flashcardId);
 }

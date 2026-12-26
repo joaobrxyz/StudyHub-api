@@ -166,6 +166,7 @@ public final class TrilhaCatalogo {
     }
 
     static String gerarSlug(String titulo) {
-        return normalizar(titulo).replaceAll("[^a-z0-9]+", "-").replaceAll("^-|-$", "");
+        // Sem trocar o "#", "Linguagem C#" e "Linguagem C" teriam o mesmo slug
+        return normalizar(titulo).replace("#", "-sharp").replaceAll("[^a-z0-9]+", "-").replaceAll("^-|-$", "");
     }
 }

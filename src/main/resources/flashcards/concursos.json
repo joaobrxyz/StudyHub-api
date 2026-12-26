@@ -1,0 +1,459 @@
+[
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "proposicoes-e-tabela-verdade",
+    "frente": "Quando \"P e Q\" é verdadeira?",
+    "verso": "Só quando P e Q são verdadeiras."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "proposicoes-e-tabela-verdade",
+    "frente": "Quando \"se P, então Q\" é falsa?",
+    "verso": "Só quando P é verdadeira e Q é falsa."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "proposicoes-e-tabela-verdade",
+    "frente": "Quantas linhas tem a tabela-verdade de n proposições?",
+    "verso": "2 elevado a n."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "negacao-e-equivalencia",
+    "frente": "Qual é a negação de \"P e Q\"?",
+    "verso": "\"Não P ou não Q\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "negacao-e-equivalencia",
+    "frente": "Qual é a negação de \"se P, então Q\"?",
+    "verso": "\"P e não Q\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "negacao-e-equivalencia",
+    "frente": "Quais são duas formas equivalentes de \"se P, então Q\"?",
+    "verso": "\"Se não Q, então não P\" e \"não P ou Q\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "argumentos-silogismos-e-quantificadores",
+    "frente": "Qual é a negação de \"todo A é B\"?",
+    "verso": "\"Algum A não é B\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "argumentos-silogismos-e-quantificadores",
+    "frente": "Qual é a negação de \"algum A é B\"?",
+    "verso": "\"Nenhum A é B\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "conjuntos-e-diagramas",
+    "frente": "Como se calcula a união de dois conjuntos?",
+    "verso": "n(A) + n(B) - n(A ∩ B)."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "sequencias-e-padroes",
+    "frente": "Como atacar uma sequência numérica?",
+    "verso": "Calcule as diferenças ou razões entre os termos e veja se há termos alternados."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "associacao-ordem-e-calendario",
+    "frente": "Que dia da semana será daqui a 100 dias, se hoje é segunda?",
+    "verso": "Quarta. 100 dividido por 7 deixa resto 2."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "contagem-e-probabilidade",
+    "frente": "O que diz o princípio fundamental da contagem?",
+    "verso": "Se há m opções para uma etapa e n para outra, há m x n maneiras de fazer as duas."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "contagem-e-probabilidade",
+    "frente": "O que é o princípio da casa dos pombos?",
+    "verso": "Com n + 1 objetos em n caixas, alguma caixa tem ao menos dois."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "raciocinio-logico",
+    "tema": "matematica-basica",
+    "frente": "Qual é a diferença entre MMC e MDC em problemas?",
+    "verso": "MMC, para eventos que voltam a coincidir. MDC, para dividir em partes iguais do maior tamanho."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "interpretacao-de-texto",
+    "frente": "Qual é a diferença entre compreender e interpretar?",
+    "verso": "Compreender é achar o que está escrito. Interpretar é concluir a partir do que está escrito."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "vocabulario-e-semantica",
+    "frente": "Qual é a diferença entre \"ratificar\" e \"retificar\"?",
+    "verso": "Ratificar é confirmar. Retificar é corrigir."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "vocabulario-e-semantica",
+    "frente": "O que são parônimos?",
+    "verso": "Palavras parecidas na escrita ou no som, com sentidos diferentes, como \"eminente\" e \"iminente\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "coesao-e-conectivos",
+    "frente": "Que relação indica \"porquanto\"?",
+    "verso": "Causa ou explicação. Equivale a \"porque\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "coesao-e-conectivos",
+    "frente": "Que relação indica \"conquanto\"?",
+    "verso": "Concessão. Equivale a \"embora\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "concordancia-regencia-e-crase",
+    "frente": "\"Fazem dois anos\" ou \"faz dois anos\"?",
+    "verso": "\"Faz dois anos\". O verbo fazer, indicando tempo, fica no singular."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "concordancia-regencia-e-crase",
+    "frente": "\"Houveram problemas\" está certo?",
+    "verso": "Não. No sentido de existir, haver é impessoal: \"houve problemas\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "concordancia-regencia-e-crase",
+    "frente": "Há crase antes de verbo ou de palavra masculina?",
+    "verso": "Em regra, não. A crase junta a preposição \"a\" com o artigo feminino \"a\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "concordancia-regencia-e-crase",
+    "frente": "Qual é a regência de \"assistir\" no sentido de ver?",
+    "verso": "Pede a preposição \"a\": \"assisti ao jogo\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "sintaxe-verbos-e-pronomes",
+    "frente": "Quando a próclise é obrigatória?",
+    "verso": "Com palavras que atraem o pronome, como negações, advérbios sem pausa e pronomes relativos."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "sintaxe-verbos-e-pronomes",
+    "frente": "Qual é a função do \"se\" em \"vendem-se casas\"?",
+    "verso": "Partícula apassivadora. \"Casas\" é o sujeito, por isso o verbo vai ao plural."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "pontuacao-e-ortografia",
+    "frente": "Pode haver vírgula entre sujeito e verbo?",
+    "verso": "Não, a menos que haja um termo intercalado entre duas vírgulas."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "pontuacao-e-ortografia",
+    "frente": "Quando se usa \"por que\" separado e sem acento?",
+    "verso": "Em perguntas e quando equivale a \"pelo qual\" ou \"por qual motivo\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "lingua-portuguesa",
+    "tema": "pontuacao-e-ortografia",
+    "frente": "Quando se usa \"mal\" e \"mau\"?",
+    "verso": "\"Mal\" é o contrário de \"bem\". \"Mau\" é o contrário de \"bom\"."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "licitacoes-e-contratos",
+    "frente": "Quais são os critérios de julgamento da Lei 14.133?",
+    "verso": "Menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance e maior retorno econômico.",
+    "fonte": "Lei 14.133/2021, art. 33"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "licitacoes-e-contratos",
+    "frente": "O que é diálogo competitivo?",
+    "verso": "Modalidade em que a Administração discute soluções com licitantes pré-selecionados antes das propostas finais.",
+    "fonte": "Lei 14.133/2021, art. 6º, XLII"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "atos-e-poderes-administrativos",
+    "frente": "Quais são os atributos do ato administrativo?",
+    "verso": "Presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "atos-e-poderes-administrativos",
+    "frente": "Qual é a diferença entre poder hierárquico e disciplinar?",
+    "verso": "O hierárquico organiza e dá ordens aos subordinados. O disciplinar pune servidores e quem tem vínculo com a Administração."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "organizacao-administrativa",
+    "frente": "Qual é a diferença entre desconcentração e descentralização?",
+    "verso": "Desconcentrar é distribuir competências entre órgãos da mesma pessoa. Descentralizar é passá-las a outra pessoa."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "organizacao-administrativa",
+    "frente": "Quem compõe a Administração indireta?",
+    "verso": "Autarquias, fundações públicas, empresas públicas e sociedades de economia mista.",
+    "fonte": "Decreto-Lei 200/1967, art. 4º"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "agentes-publicos-e-etica",
+    "frente": "Que cargos podem ser acumulados?",
+    "verso": "Dois de professor, um de professor com outro de qualquer natureza, e dois de profissionais de saúde, com horários compatíveis.",
+    "fonte": "CF, art. 37, XVI"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "agentes-publicos-e-etica",
+    "frente": "Qual é a diferença entre cargo em comissão e função de confiança?",
+    "verso": "A função é só para servidor efetivo. O cargo em comissão pode ser ocupado por quem não é concursado.",
+    "fonte": "CF, art. 37, V"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "controle-e-tribunais-de-contas",
+    "frente": "Quem exerce o controle externo da Administração federal?",
+    "verso": "O Congresso Nacional, com auxílio do TCU.",
+    "fonte": "CF, art. 71"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "controle-e-tribunais-de-contas",
+    "frente": "Qual é a diferença entre controle interno e externo?",
+    "verso": "O interno é feito dentro do próprio Poder. O externo, por outro Poder ou órgão.",
+    "fonte": "CF, arts. 70 e 74"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "responsabilidade-do-estado-e-bens-publicos",
+    "frente": "O que afasta a responsabilidade do Estado?",
+    "verso": "Culpa exclusiva da vítima, fato exclusivo de terceiro e força maior, porque rompem o nexo causal."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-administrativo",
+    "tema": "responsabilidade-do-estado-e-bens-publicos",
+    "frente": "Quais são os três tipos de bens públicos?",
+    "verso": "De uso comum do povo, de uso especial e dominicais.",
+    "fonte": "CC, art. 99"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-e-garantias-fundamentais",
+    "frente": "Qual é a diferença entre direito e garantia?",
+    "verso": "O direito declara um bem, como a liberdade. A garantia o protege, como o habeas corpus."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-e-garantias-fundamentais",
+    "frente": "Qual remédio protege direito líquido e certo?",
+    "verso": "O mandado de segurança, quando não cabe habeas corpus nem habeas data. O prazo é de 120 dias.",
+    "fonte": "CF, art. 5º, LXIX, e Lei 12.016/2009"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "direitos-e-garantias-fundamentais",
+    "frente": "Quais crimes são imprescritíveis na Constituição?",
+    "verso": "Racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+    "fonte": "CF, art. 5º, XLII e XLIV"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "organizacao-do-estado-e-servidores",
+    "frente": "Quais são os entes da Federação?",
+    "verso": "União, Estados, Distrito Federal e Municípios, todos autônomos.",
+    "fonte": "CF, art. 18"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "organizacao-do-estado-e-servidores",
+    "frente": "Quando o servidor estável perde o cargo?",
+    "verso": "Por sentença transitada em julgado, processo administrativo ou avaliação de desempenho insuficiente, com ampla defesa.",
+    "fonte": "CF, art. 41, § 1º"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "organizacao-do-estado-e-servidores",
+    "frente": "O servidor público pode fazer greve?",
+    "verso": "Sim, nos limites da lei. O militar não pode.",
+    "fonte": "CF, arts. 37, VII, e 142, § 3º, IV"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "poderes-e-funcoes-essenciais",
+    "frente": "Quantos Senadores cada Estado tem e qual é o mandato?",
+    "verso": "Três, com mandato de oito anos.",
+    "fonte": "CF, art. 46"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "poderes-e-funcoes-essenciais",
+    "frente": "Quais são as funções essenciais à Justiça?",
+    "verso": "Ministério Público, Advocacia Pública, Advocacia e Defensoria Pública.",
+    "fonte": "CF, arts. 127 a 135"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "direito-constitucional",
+    "tema": "poderes-e-funcoes-essenciais",
+    "frente": "Quais são os princípios institucionais do Ministério Público?",
+    "verso": "Unidade, indivisibilidade e independência funcional.",
+    "fonte": "CF, art. 127, § 1º"
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "banco-de-dados",
+    "frente": "Qual é a diferença entre WHERE e HAVING?",
+    "verso": "WHERE filtra linhas antes do agrupamento. HAVING filtra grupos depois dele."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "banco-de-dados",
+    "frente": "O que significa ACID?",
+    "verso": "Atomicidade, consistência, isolamento e durabilidade."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "banco-de-dados",
+    "frente": "Qual é a diferença entre INNER JOIN e LEFT JOIN?",
+    "verso": "O INNER traz só as linhas com correspondência. O LEFT traz todas da esquerda, com ou sem correspondência."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "programacao-e-desenvolvimento-web",
+    "frente": "O que significam os status HTTP 200, 404 e 500?",
+    "verso": "Sucesso, recurso não encontrado e erro interno do servidor."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "programacao-e-desenvolvimento-web",
+    "frente": "O que é uma API REST sem estado?",
+    "verso": "Cada requisição traz tudo o que o servidor precisa. Ele não guarda a sessão do cliente."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "engenharia-de-software-e-projetos",
+    "frente": "Qual é a diferença entre requisito funcional e não funcional?",
+    "verso": "O funcional diz o que o sistema faz. O não funcional, com que qualidade, como desempenho e segurança."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "engenharia-de-software-e-projetos",
+    "frente": "Quais são os três papéis do Scrum?",
+    "verso": "Product Owner, Scrum Master e Developers."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "seguranca-da-informacao",
+    "frente": "Quais são os três pilares da segurança da informação?",
+    "verso": "Confidencialidade, integridade e disponibilidade."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "seguranca-da-informacao",
+    "frente": "Qual é a diferença entre criptografia simétrica e assimétrica?",
+    "verso": "A simétrica usa a mesma chave. A assimétrica usa um par, a pública e a privada."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "seguranca-da-informacao",
+    "frente": "O que é phishing?",
+    "verso": "Golpe que se passa por alguém confiável para roubar dados."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "redes-e-infraestrutura",
+    "frente": "Qual é a diferença entre TCP e UDP?",
+    "verso": "O TCP confirma a entrega e a ordem. O UDP é mais rápido e não garante a entrega."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "redes-e-infraestrutura",
+    "frente": "O que faz o DNS?",
+    "verso": "Traduz nomes de domínio em endereços IP."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "governanca-itil-e-contratacao-de-ti",
+    "frente": "Qual é a diferença entre governança e gestão de TI?",
+    "verso": "A governança avalia, dirige e monitora. A gestão planeja, executa e acompanha as atividades."
+  },
+  {
+    "trilha": "concursos",
+    "disciplina": "tecnologia-da-informacao",
+    "tema": "governanca-itil-e-contratacao-de-ti",
+    "frente": "Na ITIL, qual é a diferença entre incidente e problema?",
+    "verso": "O incidente é a interrupção do serviço. O problema é a causa dos incidentes."
+  }
+]

@@ -1,0 +1,877 @@
+[
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "introducao-a-arquitetura-de-sistemas",
+    "frente": "O que é arquitetura de software?",
+    "verso": "A organização do sistema em componentes, suas relações e as decisões que são difíceis de mudar depois."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "introducao-a-arquitetura-de-sistemas",
+    "frente": "O que são atributos de qualidade?",
+    "verso": "Características como desempenho, segurança, disponibilidade e facilidade de manutenção."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "descricao-de-arquitetura-de-sistemas",
+    "frente": "Quais são as visões do modelo 4+1?",
+    "verso": "Lógica, de processo, de desenvolvimento, física e os cenários, que ligam as outras."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "descricao-de-arquitetura-de-sistemas",
+    "frente": "Quais são os quatro níveis do modelo C4?",
+    "verso": "Contexto, contêineres, componentes e código."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "padroes-de-projeto-de-arquitetura-de-sistemas",
+    "frente": "O que cada parte do MVC faz?",
+    "verso": "O Model cuida dos dados e regras, a View mostra, e o Controller recebe as ações do usuário."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "padroes-de-projeto-de-arquitetura-de-sistemas",
+    "frente": "Qual é a vantagem da arquitetura em camadas?",
+    "verso": "Separar responsabilidades: dá para mudar uma camada com pouco impacto nas outras."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "arquitetura-de-softwares-distribuidos",
+    "frente": "O que é um sistema distribuído?",
+    "verso": "Um conjunto de computadores independentes que o usuário vê como um sistema só."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "arquitetura-de-softwares-distribuidos",
+    "frente": "O que é escalabilidade horizontal?",
+    "verso": "Aumentar a capacidade com mais máquinas. A vertical melhora a máquina que já existe."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "modelos-de-arquitetura-para-sistemas-distribuidos",
+    "frente": "Qual é a diferença entre cliente-servidor e P2P?",
+    "verso": "No cliente-servidor, um nó oferece e o outro consome. No P2P, todos fazem os dois papéis."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "modelos-de-arquitetura-para-sistemas-distribuidos",
+    "frente": "O que é o modelo publicar/assinar?",
+    "verso": "Quem publica envia eventos a um intermediário, que os entrega a quem assinou, sem que um conheça o outro."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "arquitetura-soa",
+    "frente": "O que é SOA?",
+    "verso": "Arquitetura que organiza funções de negócio em serviços reutilizáveis e com contratos definidos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "arquitetura-soa",
+    "frente": "O que faz um ESB?",
+    "verso": "É o barramento que integra serviços: roteia, transforma e traduz mensagens."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "pratica-de-microsservicos",
+    "frente": "O que caracteriza um microsserviço?",
+    "verso": "É pequeno, focado em uma função de negócio, publicado de forma independente e, em geral, com banco próprio."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "pratica-de-microsservicos",
+    "frente": "Para que serve um API Gateway?",
+    "verso": "É a porta única de entrada: roteia as chamadas e cuida de autenticação e limites."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "pratica-de-microsservicos",
+    "frente": "O que faz o padrão Circuit Breaker?",
+    "verso": "Interrompe chamadas a um serviço com falha, para o erro não se espalhar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "arquiteturas-de-big-data",
+    "frente": "Quais são as camadas da arquitetura Lambda?",
+    "verso": "Lote, velocidade e serviço."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-software",
+    "tema": "arquiteturas-de-big-data",
+    "frente": "Qual é a diferença entre data lake e data warehouse?",
+    "verso": "O lake guarda dados brutos de qualquer formato. O warehouse guarda dados tratados e estruturados para análise."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "fundamentos-da-engenharia-de-requisitos",
+    "frente": "Quais são as etapas da engenharia de requisitos?",
+    "verso": "Elicitação, análise, especificação, validação e gerenciamento."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "fundamentos-da-engenharia-de-requisitos",
+    "frente": "O que é um stakeholder?",
+    "verso": "Qualquer pessoa ou grupo que afeta o sistema ou é afetado por ele."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "requisitos-de-software",
+    "frente": "O que torna um requisito bom?",
+    "verso": "Ser claro, completo, consistente, verificável e necessário."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "requisitos-de-software",
+    "frente": "Dê um exemplo de requisito não funcional.",
+    "verso": "\"A página deve carregar em até 2 segundos\"."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "requisitos-funcionais",
+    "frente": "Dê um exemplo de requisito funcional.",
+    "verso": "\"O sistema deve permitir que o aluno filtre questões por matéria\"."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "requisitos-funcionais",
+    "frente": "Qual é o formato de uma história de usuário?",
+    "verso": "\"Como [papel], quero [ação] para [benefício]\"."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "elicitacao-de-requisitos",
+    "frente": "Cite quatro técnicas de elicitação.",
+    "verso": "Entrevista, questionário, observação e workshop. Prototipagem também ajuda."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "elicitacao-de-requisitos",
+    "frente": "Quando a observação é melhor que a entrevista?",
+    "verso": "Quando o usuário faz tarefas no automático e não sabe descrevê-las bem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "validacao-de-requisitos",
+    "frente": "Que pergunta a validação responde?",
+    "verso": "\"Estamos construindo o produto certo?\""
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "verificacao-de-requisitos",
+    "frente": "Que pergunta a verificação responde?",
+    "verso": "\"Estamos construindo o produto do jeito certo?\""
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "verificacao-de-requisitos",
+    "frente": "O que é uma inspeção de requisitos?",
+    "verso": "Uma revisão formal do documento, em equipe, para achar erros antes de programar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "rastreabilidade-de-requisitos",
+    "frente": "Para que serve a matriz de rastreabilidade?",
+    "verso": "Para ligar cada requisito à sua origem, ao código e aos testes."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "rastreabilidade-de-requisitos",
+    "frente": "Qual é a diferença entre rastreabilidade para trás e para frente?",
+    "verso": "Para trás leva à origem do requisito. Para frente, ao projeto, código e testes."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "gerenciamento-de-requisitos",
+    "frente": "O que é scope creep?",
+    "verso": "O crescimento do escopo sem controle de prazo, custo e aprovação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "construcao-e-gerenciamento-de-requisitos",
+    "tema": "gerenciamento-de-requisitos",
+    "frente": "O que é uma baseline de requisitos?",
+    "verso": "A versão aprovada, que só muda por um processo de controle."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "conceitos-de-gerenciamento-de-projeto-de-software",
+    "frente": "O que define um projeto?",
+    "verso": "Um esforço temporário para criar um resultado único."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "conceitos-de-gerenciamento-de-projeto-de-software",
+    "frente": "Quais são as três restrições clássicas de um projeto?",
+    "verso": "Escopo, tempo e custo. Mudar uma afeta as outras."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "gerenciamento-de-riscos",
+    "frente": "Como se calcula a exposição ao risco?",
+    "verso": "Probabilidade vezes impacto."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "gerenciamento-de-riscos",
+    "frente": "Quais são as respostas clássicas a um risco negativo?",
+    "verso": "Evitar, mitigar, transferir e aceitar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "estimativas-de-custo-e-tempo",
+    "frente": "O que é estimativa de três pontos (PERT)?",
+    "verso": "(Otimista + 4 x mais provável + pessimista) dividido por 6."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "estimativas-de-custo-e-tempo",
+    "frente": "O que medem os pontos de função?",
+    "verso": "O tamanho do software pelas funções que ele entrega, sem depender da linguagem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "estimativas-de-custo-e-tempo",
+    "frente": "O que é o caminho crítico?",
+    "verso": "A sequência mais longa de atividades. Atraso nela atrasa o projeto."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "metodos-ageis-e-modelos-de-maturidade",
+    "frente": "Quais são os quatro valores do Manifesto Ágil?",
+    "verso": "Indivíduos e interações, software funcionando, colaboração com o cliente e resposta a mudanças."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "metodos-ageis-e-modelos-de-maturidade",
+    "frente": "Quais são os níveis do CMMI por estágios?",
+    "verso": "Inicial, gerenciado, definido, quantitativamente gerenciado e em otimização."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "gerenciamento-agil-de-projetos",
+    "frente": "Quais são os eventos do Scrum?",
+    "verso": "Sprint, planejamento, reunião diária, revisão e retrospectiva."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "gerenciamento-agil-de-projetos",
+    "frente": "Para que serve o limite de WIP no Kanban?",
+    "verso": "Para reduzir trabalho em andamento e mostrar os gargalos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "gerenciamento-de-projetos-modernos",
+    "frente": "O que é um MVP?",
+    "verso": "A versão mínima do produto que já permite aprender com usuários reais."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "equipes-de-alta-performance",
+    "frente": "Quais são as fases de Tuckman para equipes?",
+    "verso": "Formação, conflito, normatização, desempenho e encerramento."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "melhorias-de-processos-de-software",
+    "frente": "O que é o ciclo PDCA?",
+    "verso": "Planejar, fazer, checar e agir, em melhoria contínua."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "gerencia-de-projetos-de-software",
+    "tema": "melhorias-de-processos-de-software",
+    "frente": "O que é dívida técnica?",
+    "verso": "O custo futuro de escolher agora uma solução rápida em vez de uma melhor."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "seguranca-da-informacao",
+    "frente": "Qual é a diferença entre ameaça, vulnerabilidade e risco?",
+    "verso": "Ameaça é o que pode causar dano. Vulnerabilidade é a fraqueza. Risco é a chance de uma explorar a outra, com seu impacto."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "seguranca-da-informacao",
+    "frente": "Qual é a diferença entre autenticação e autorização?",
+    "verso": "Autenticação confirma quem é. Autorização define o que pode fazer."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "seguranca-de-redes-criptografia-e-certificados",
+    "frente": "O que garante a assinatura digital?",
+    "verso": "Autoria, integridade e não repúdio."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "seguranca-de-redes-criptografia-e-certificados",
+    "frente": "O que faz uma autoridade certificadora?",
+    "verso": "Emite certificados que ligam uma chave pública ao seu dono."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "arquitetura-de-firewall",
+    "frente": "Qual é a diferença entre firewall de pacotes e de aplicação?",
+    "verso": "O de pacotes olha IP e porta. O de aplicação analisa o conteúdo do tráfego."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "arquitetura-de-firewall",
+    "frente": "O que é uma DMZ?",
+    "verso": "Uma rede separada para serviços expostos à internet, que protege a rede interna."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "verificacao-e-auditoria-da-configuracao",
+    "frente": "O que é uma trilha de auditoria?",
+    "verso": "O registro de quem fez o quê e quando no sistema."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "verificacao-e-auditoria-da-configuracao",
+    "frente": "O que é hardening?",
+    "verso": "Reduzir a superfície de ataque: remover serviços, trocar senhas padrão e aplicar atualizações."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "blockchain",
+    "frente": "O que liga um bloco ao anterior na blockchain?",
+    "verso": "O hash do bloco anterior, guardado no cabeçalho."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "blockchain",
+    "frente": "Qual é a diferença entre blockchain pública e permissionada?",
+    "verso": "Na pública, qualquer um participa. Na permissionada, só quem é autorizado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "criptografia-aplicada-a-blockchain",
+    "frente": "Para que servem as chaves pública e privada em uma transação?",
+    "verso": "A privada assina a transação. A pública permite conferir a assinatura."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "criptografia-aplicada-a-blockchain",
+    "frente": "O que acontece se alguém perde a chave privada da carteira?",
+    "verso": "Perde o acesso aos ativos, porque não há quem a recupere."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "funcoes-hash-aplicadas-a-blockchain",
+    "frente": "Quais são as propriedades de uma boa função hash?",
+    "verso": "Mesma entrada gera a mesma saída, não dá para reverter e é inviável achar colisões."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "funcoes-hash-aplicadas-a-blockchain",
+    "frente": "O que é o efeito avalanche?",
+    "verso": "Uma pequena mudança na entrada altera o hash por completo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "funcoes-hash-aplicadas-a-blockchain",
+    "frente": "Para que serve a árvore de Merkle?",
+    "verso": "Para verificar se uma transação está no bloco sem baixar todas as outras."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "aplicacoes-de-blockchain",
+    "frente": "O que é um contrato inteligente?",
+    "verso": "Um programa na blockchain que executa regras sozinho quando as condições são atendidas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "aplicacoes-de-blockchain",
+    "frente": "Cite dois usos da blockchain além das criptomoedas.",
+    "verso": "Rastreio de cadeia de suprimentos e registro de documentos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "introducao-a-dart-e-flutter",
+    "frente": "O que é Flutter e qual linguagem ele usa?",
+    "verso": "Um kit do Google para criar apps de várias plataformas com um só código, em Dart."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "introducao-a-dart-e-flutter",
+    "frente": "O que faz o hot reload?",
+    "verso": "Aplica mudanças do código no app em execução, sem perder o estado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "introducao-a-dart-e-flutter",
+    "frente": "O que significa o \"?\" em \"String? nome\"?",
+    "verso": "Que a variável pode ser nula."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "estrutura-basica-de-aplicativos-flutter",
+    "frente": "Qual é a função do main() e do runApp()?",
+    "verso": "main() inicia o programa. runApp() mostra o widget raiz na tela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "estrutura-basica-de-aplicativos-flutter",
+    "frente": "O que faz o Scaffold?",
+    "verso": "Dá a estrutura básica da tela: barra, corpo e botão flutuante, por exemplo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "estrutura-basica-de-aplicativos-flutter",
+    "frente": "Para que serve o pubspec.yaml?",
+    "verso": "Para declarar dependências, imagens, fontes e a versão do app."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "modelagem-de-aplicativos-moveis",
+    "frente": "Como se navega para outra tela?",
+    "verso": "Com Navigator.push. Para voltar, Navigator.pop."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "layout-de-interfaces-no-flutter",
+    "frente": "Qual é a diferença entre Row e Column?",
+    "verso": "Row organiza os filhos na horizontal. Column, na vertical."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "layout-de-interfaces-no-flutter",
+    "frente": "O que faz o Expanded?",
+    "verso": "Faz o filho ocupar o espaço que sobra em uma Row ou Column."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "layout-de-interfaces-no-flutter",
+    "frente": "O que o Stack faz?",
+    "verso": "Coloca widgets uns sobre os outros."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "widgets-de-entrada-de-dados",
+    "frente": "Para que serve o TextEditingController?",
+    "verso": "Para ler e alterar o texto de um campo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "widgets-de-entrada-de-dados",
+    "frente": "Como se valida um formulário?",
+    "verso": "Com Form, uma GlobalKey e o validator de cada TextFormField."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "programacao-assincrona-em-flutter",
+    "frente": "O que é um Future?",
+    "verso": "Um valor que estará disponível depois, como a resposta de uma API."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "programacao-assincrona-em-flutter",
+    "frente": "Qual é a diferença entre Future e Stream?",
+    "verso": "O Future entrega um valor. O Stream entrega vários ao longo do tempo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "gerenciamento-de-estado",
+    "frente": "Qual é a diferença entre StatelessWidget e StatefulWidget?",
+    "verso": "O Stateless não muda depois de criado. O Stateful guarda estado e pode se redesenhar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "gerenciamento-de-estado",
+    "frente": "O que faz o setState()?",
+    "verso": "Avisa que o estado mudou, e o Flutter reconstrói o widget."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "consumo-de-servicos-na-nuvem",
+    "frente": "Como transformar a resposta JSON em objeto?",
+    "verso": "Com jsonDecode e, em geral, um construtor fromJson."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "aplicacoes-moveis-com-flutter",
+    "tema": "consumo-de-servicos-na-nuvem",
+    "frente": "Para que serve o FutureBuilder?",
+    "verso": "Para montar a tela conforme o estado do Future: carregando, erro ou dados."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "fundamentos-funcoes-e-ponteiros",
+    "frente": "Como se declara e se usa um ponteiro?",
+    "verso": "int *p = &x; p guarda o endereço de x, e *p acessa o valor."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "fundamentos-funcoes-e-ponteiros",
+    "frente": "O que fazem malloc e free?",
+    "verso": "malloc reserva memória dinâmica. free a libera."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "fundamentos-funcoes-e-ponteiros",
+    "frente": "Como uma função altera uma variável de quem a chamou?",
+    "verso": "Recebendo o endereço dela por ponteiro."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "estruturas-de-dados",
+    "frente": "Qual é a diferença entre pilha e fila?",
+    "verso": "Na pilha, o último a entrar é o primeiro a sair. Na fila, o primeiro a entrar é o primeiro a sair."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "estruturas-de-dados",
+    "frente": "Qual é a vantagem da lista encadeada sobre o vetor?",
+    "verso": "Inserir e remover sem deslocar os outros elementos, se já se tem a posição."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "estruturas-de-dados",
+    "frente": "O que é uma árvore binária de busca?",
+    "verso": "Árvore em que os menores ficam à esquerda e os maiores à direita de cada nó."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "algoritmos-e-complexidade",
+    "frente": "Qual é a complexidade da busca binária e o que ela exige?",
+    "verso": "O(log n). O vetor precisa estar ordenado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "algoritmos-e-complexidade",
+    "frente": "Qual é a complexidade do bubble sort e do merge sort?",
+    "verso": "Bubble sort: O(n²) no pior caso. Merge sort: O(n log n)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "visual-studio",
+    "frente": "O que é uma solução (solution) no Visual Studio?",
+    "verso": "O conjunto de um ou mais projetos que são abertos e compilados juntos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "visual-studio",
+    "frente": "Para que serve um breakpoint?",
+    "verso": "Para pausar a execução em uma linha e inspecionar variáveis."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "windows-forms-i",
+    "frente": "O que é um evento no Windows Forms?",
+    "verso": "Uma ação que o programa pode tratar, como o Click de um botão."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "windows-forms-i",
+    "frente": "Que propriedade identifica um controle no código?",
+    "verso": "Name. A propriedade Text é o que aparece na tela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "windows-forms-ii",
+    "frente": "Qual é a diferença entre Show() e ShowDialog()?",
+    "verso": "ShowDialog abre a janela em modo modal, que bloqueia a anterior. Show não bloqueia."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "windows-forms-ii",
+    "frente": "Para que servem CheckBox e RadioButton?",
+    "verso": "CheckBox permite várias opções. RadioButton, só uma do grupo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "windows-forms-iii",
+    "frente": "Como converter texto em número sem erro se o texto for inválido?",
+    "verso": "Com int.TryParse, que devolve falso em vez de lançar exceção."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "windows-forms-iii",
+    "frente": "Para que serve o try-catch?",
+    "verso": "Para tratar exceções sem que o programa feche."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "windows-forms-iv",
+    "frente": "Para que serve o DataGridView?",
+    "verso": "Para mostrar e editar dados em forma de tabela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "relatorios-i",
+    "frente": "O que é a fonte de dados (data source) de um relatório?",
+    "verso": "O conjunto de dados que preenche os campos do relatório."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "relatorios-ii",
+    "frente": "Para que serve um agrupamento em relatório?",
+    "verso": "Para reunir linhas com o mesmo valor e mostrar subtotais."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "aplicacao-em-c-sharp-com-banco-de-dados",
+    "frente": "Que classes do ADO.NET abrem a conexão e executam comandos no SQL Server?",
+    "verso": "SqlConnection e SqlCommand."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "aplicacao-em-c-sharp-com-banco-de-dados",
+    "frente": "Por que usar parâmetros no comando SQL?",
+    "verso": "Para evitar injeção de SQL."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c-sharp",
+    "tema": "aplicacao-em-c-sharp-com-banco-de-dados",
+    "frente": "Qual é a diferença entre ExecuteReader e ExecuteNonQuery?",
+    "verso": "ExecuteReader lê linhas de um SELECT. ExecuteNonQuery executa INSERT, UPDATE ou DELETE e devolve as linhas afetadas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "fundamentos-do-nosql-e-big-data",
+    "frente": "Quais são os quatro tipos principais de NoSQL?",
+    "verso": "Documentos, chave-valor, colunar e grafos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "fundamentos-do-nosql-e-big-data",
+    "frente": "Quais são os 3 Vs clássicos do big data?",
+    "verso": "Volume, velocidade e variedade."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "consistencia-e-sistemas-distribuidos",
+    "frente": "O que diz o teorema CAP?",
+    "verso": "Em uma falha de rede, o sistema distribuído precisa escolher entre consistência e disponibilidade."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "consistencia-e-sistemas-distribuidos",
+    "frente": "O que é consistência eventual?",
+    "verso": "As cópias podem divergir por um tempo, mas ficam iguais se não houver novas escritas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "consistencia-e-sistemas-distribuidos",
+    "frente": "O que é sharding?",
+    "verso": "Dividir os dados entre vários servidores."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "bancos-de-documentos-e-chave-valor",
+    "frente": "Como o MongoDB guarda os dados?",
+    "verso": "Em documentos BSON, parecidos com JSON, dentro de coleções."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "bancos-de-documentos-e-chave-valor",
+    "frente": "Para que o Redis é muito usado?",
+    "verso": "Cache, sessões e filas, por guardar chave-valor em memória."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "bancos-colunares",
+    "frente": "Quando um banco colunar é indicado?",
+    "verso": "Para muitas escritas e consultas por chave em grande volume, como no Cassandra."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "bancos-de-grafos",
+    "frente": "Quais são os elementos de um banco de grafos?",
+    "verso": "Nós, relacionamentos e propriedades."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "bancos-de-grafos",
+    "frente": "Que linguagem de consulta o Neo4j usa?",
+    "verso": "Cypher."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "xml-e-rdf",
+    "frente": "O que é uma tripla RDF?",
+    "verso": "Sujeito, predicado e objeto."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "xml-e-rdf",
+    "frente": "Que linguagem consulta dados RDF?",
+    "verso": "SPARQL."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "bancos-de-dados-nosql",
+    "tema": "xml-e-rdf",
+    "frente": "Quando um XML é bem formado?",
+    "verso": "Quando segue a sintaxe: uma raiz só, tags fechadas e bem aninhadas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "usabilidade-e-prototipagem",
+    "frente": "Qual é a diferença entre wireframe e protótipo?",
+    "verso": "O wireframe é o esboço da estrutura. O protótipo simula a interação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "usabilidade-e-prototipagem",
+    "frente": "O que é usabilidade?",
+    "verso": "A facilidade com que as pessoas atingem seus objetivos na interface."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "usabilidade-e-prototipagem",
+    "frente": "O que diz a heurística de visibilidade do estado do sistema?",
+    "verso": "O usuário deve saber o que está acontecendo, com resposta em tempo razoável."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "html-css-e-bootstrap",
+    "frente": "Para que serve o HTML semântico?",
+    "verso": "Para dar significado ao conteúdo, com tags como header, nav e main. Ajuda a acessibilidade e as buscas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "html-css-e-bootstrap",
+    "frente": "Quais são as partes do box model?",
+    "verso": "Conteúdo, padding, borda e margem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "html-css-e-bootstrap",
+    "frente": "Quantas colunas tem o grid do Bootstrap?",
+    "verso": "12."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "html-css-e-bootstrap",
+    "frente": "O que são media queries?",
+    "verso": "Regras CSS que se aplicam conforme a tela, base do design responsivo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "html-css-e-bootstrap",
+    "frente": "Quando usar Flexbox e quando usar Grid?",
+    "verso": "Flexbox, para organizar em uma dimensão. Grid, em linhas e colunas ao mesmo tempo."
+  }
+]
