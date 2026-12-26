@@ -16,6 +16,34 @@
   {
     "trilha": "enem",
     "disciplina": "lingua-portuguesa",
+    "tema": "interpretacao-e-estrategias-de-texto",
+    "frente": "O que é um texto polissêmico?",
+    "verso": "O que permite mais de um sentido, por causa de palavras ou construções com vários significados."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "interpretacao-e-estrategias-de-texto",
+    "frente": "O que é intertextualidade?",
+    "verso": "O diálogo entre textos: um retoma outro por citação, alusão, paródia ou paráfrase."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "interpretacao-e-estrategias-de-texto",
+    "frente": "Qual é a diferença entre paródia e paráfrase?",
+    "verso": "A paródia recria o texto com humor ou crítica. A paráfrase mantém a ideia com outras palavras."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "interpretacao-e-estrategias-de-texto",
+    "frente": "Por que ler o enunciado antes do texto no ENEM?",
+    "verso": "Para saber o que procurar e ler com um objetivo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
     "tema": "generos-textuais",
     "frente": "Qual é a diferença entre notícia e artigo de opinião?",
     "verso": "A notícia relata fatos com linguagem objetiva. O artigo de opinião defende um ponto de vista assinado."
@@ -30,9 +58,72 @@
   {
     "trilha": "enem",
     "disciplina": "lingua-portuguesa",
+    "tema": "generos-textuais",
+    "frente": "O que é uma resenha?",
+    "verso": "Um texto que descreve e avalia uma obra, como livro ou filme."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "generos-textuais",
+    "frente": "O que caracteriza a carta aberta?",
+    "verso": "Dirige-se a alguém, mas é publicada para que todos leiam, em geral com uma reivindicação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "generos-textuais",
+    "frente": "Qual é a finalidade do editorial?",
+    "verso": "Apresentar a opinião do próprio veículo sobre um tema atual."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "generos-textuais",
+    "frente": "O que é uma charge?",
+    "verso": "Um desenho de humor e crítica sobre um fato atual. Por isso depende do contexto."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "generos-textuais",
+    "frente": "O que é um texto injuntivo?",
+    "verso": "O que orienta a fazer algo, como receita, manual e bula."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
     "tema": "publicidade-e-campanhas",
     "frente": "Que verbos são comuns em anúncios e campanhas, e por quê?",
     "verso": "Verbos no imperativo, porque o objetivo é convencer o leitor a agir."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "publicidade-e-campanhas",
+    "frente": "O que é um slogan?",
+    "verso": "Uma frase curta e fácil de lembrar que resume a ideia da marca ou da campanha."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "publicidade-e-campanhas",
+    "frente": "Qual é a diferença entre publicidade comercial e campanha social?",
+    "verso": "A comercial quer vender. A social quer mudar atitudes ou informar, como as de vacinação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "publicidade-e-campanhas",
+    "frente": "Que papel a imagem tem em um anúncio?",
+    "verso": "Completa ou muda o sentido do texto verbal e chama a atenção do público."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "publicidade-e-campanhas",
+    "frente": "O que observar para descobrir o público-alvo de um anúncio?",
+    "verso": "A linguagem, as imagens, o produto e onde ele circula."
   },
   {
     "trilha": "enem",
@@ -58,6 +149,27 @@
   {
     "trilha": "enem",
     "disciplina": "lingua-portuguesa",
+    "tema": "funcoes-da-linguagem",
+    "frente": "Qual função da linguagem predomina no texto centrado em quem fala?",
+    "verso": "Emotiva ou expressiva, com primeira pessoa e sentimentos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "funcoes-da-linguagem",
+    "frente": "Qual função predomina quando o foco é a forma da mensagem?",
+    "verso": "A poética, comum na literatura e na publicidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "funcoes-da-linguagem",
+    "frente": "O que é função fática?",
+    "verso": "A que abre, mantém ou testa o contato, como \"alô\" e \"está me ouvindo?\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
     "tema": "variacao-linguistica-e-norma-padrao",
     "frente": "O que é variação linguística?",
     "verso": "A mudança na língua conforme região, época, grupo social ou situação."
@@ -68,6 +180,41 @@
     "tema": "variacao-linguistica-e-norma-padrao",
     "frente": "O que é preconceito linguístico?",
     "verso": "Julgar alguém inferior pelo modo como fala, como se só a norma-padrão fosse correta."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "variacao-linguistica-e-norma-padrao",
+    "frente": "O que é gíria?",
+    "verso": "Vocabulário informal de um grupo, que pode depois se espalhar pela sociedade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "variacao-linguistica-e-norma-padrao",
+    "frente": "O que é jargão?",
+    "verso": "O vocabulário próprio de uma profissão ou área."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "variacao-linguistica-e-norma-padrao",
+    "frente": "Qual é a diferença entre variação regional e social?",
+    "verso": "A regional muda conforme o lugar. A social, conforme grupo, escolaridade, idade ou classe."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "variacao-linguistica-e-norma-padrao",
+    "frente": "A norma-padrão é sempre a melhor escolha?",
+    "verso": "Não. A escolha adequada depende da situação, do interlocutor e do objetivo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "variacao-linguistica-e-norma-padrao",
+    "frente": "O que é variação histórica da língua?",
+    "verso": "A mudança ao longo do tempo, como \"vossa mercê\", que virou \"você\"."
   },
   {
     "trilha": "enem",
@@ -86,6 +233,34 @@
   {
     "trilha": "enem",
     "disciplina": "lingua-portuguesa",
+    "tema": "gramatica-coesao-e-coerencia",
+    "frente": "Que relação indicam \"caso\" e \"desde que\"?",
+    "verso": "Condição."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "gramatica-coesao-e-coerencia",
+    "frente": "Que relação indicam \"a fim de que\" e \"para que\"?",
+    "verso": "Finalidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "gramatica-coesao-e-coerencia",
+    "frente": "O que é anáfora na coesão textual?",
+    "verso": "A retomada de algo já dito, como o pronome que substitui um nome."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "gramatica-coesao-e-coerencia",
+    "frente": "Que diferença faz a vírgula em \"os alunos que estudaram passaram\"?",
+    "verso": "Sem vírgulas, só os que estudaram passaram. Com vírgulas, todos estudaram e passaram."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
     "tema": "argumentacao",
     "frente": "O que é argumento de autoridade?",
     "verso": "O que se apoia na opinião de um especialista ou de uma instituição reconhecida."
@@ -93,9 +268,58 @@
   {
     "trilha": "enem",
     "disciplina": "lingua-portuguesa",
+    "tema": "argumentacao",
+    "frente": "O que é argumento por dados?",
+    "verso": "O que usa números, pesquisas ou estatísticas para sustentar a tese."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "argumentacao",
+    "frente": "O que é contra-argumentação?",
+    "verso": "Apresentar uma ideia contrária para depois rebatê-la."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "argumentacao",
+    "frente": "Quais são os cinco elementos da proposta de intervenção na redação do ENEM?",
+    "verso": "Agente, ação, meio, finalidade e detalhamento."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "argumentacao",
+    "frente": "Quais são as cinco competências da redação do ENEM, em resumo?",
+    "verso": "Norma-padrão, tema e repertório, argumentação, coesão e proposta de intervenção."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
     "tema": "tecnologia-midia-e-comunicacao-digital",
     "frente": "O que é hipertexto?",
     "verso": "Texto digital com links, que permite uma leitura não linear."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "tecnologia-midia-e-comunicacao-digital",
+    "frente": "O que são fake news?",
+    "verso": "Notícias falsas feitas com aparência de verdadeiras, em geral para enganar ou influenciar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "tecnologia-midia-e-comunicacao-digital",
+    "frente": "O que é um meme?",
+    "verso": "Conteúdo, em geral de humor, que se espalha e é recriado pelos usuários na internet."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "tecnologia-midia-e-comunicacao-digital",
+    "frente": "O que é um texto multimodal?",
+    "verso": "O que combina linguagens, como palavras, imagens, sons e vídeos."
   },
   {
     "trilha": "enem",
@@ -120,6 +344,20 @@
   },
   {
     "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "semantica-e-figuras-de-linguagem",
+    "frente": "O que é antítese e o que é paradoxo?",
+    "verso": "Antítese aproxima ideias opostas. Paradoxo une ideias que se contradizem na mesma afirmação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "lingua-portuguesa",
+    "tema": "semantica-e-figuras-de-linguagem",
+    "frente": "O que é eufemismo?",
+    "verso": "Suavizar algo desagradável, como \"partiu\" no lugar de \"morreu\"."
+  },
+  {
+    "trilha": "enem",
     "disciplina": "literatura",
     "tema": "literatura-colonial-barroco-e-arcadismo",
     "frente": "Que conflito marca o Barroco?",
@@ -131,6 +369,34 @@
     "tema": "literatura-colonial-barroco-e-arcadismo",
     "frente": "O que o Arcadismo valoriza?",
     "verso": "A vida simples no campo, o equilíbrio e a imitação dos clássicos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "literatura-colonial-barroco-e-arcadismo",
+    "frente": "Qual é a diferença entre cultismo e conceptismo?",
+    "verso": "O cultismo joga com palavras e imagens. O conceptismo joga com ideias e raciocínios."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "literatura-colonial-barroco-e-arcadismo",
+    "frente": "Por que Gregório de Matos era chamado de \"Boca do Inferno\"?",
+    "verso": "Pela poesia satírica, que criticava a sociedade e as autoridades da Bahia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "literatura-colonial-barroco-e-arcadismo",
+    "frente": "O que quer dizer \"carpe diem\"?",
+    "verso": "\"Aproveite o dia\". É um tema comum no Arcadismo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "literatura-colonial-barroco-e-arcadismo",
+    "frente": "O que é o Quinhentismo?",
+    "verso": "A produção do século XVI no Brasil: cartas de viajantes e textos dos jesuítas."
   },
   {
     "trilha": "enem",
@@ -149,6 +415,34 @@
   {
     "trilha": "enem",
     "disciplina": "literatura",
+    "tema": "romantismo",
+    "frente": "Qual é a imagem do índio no Romantismo?",
+    "verso": "Um herói nacional idealizado, corajoso e nobre, como em José de Alencar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "romantismo",
+    "frente": "O que marca o ultrarromantismo?",
+    "verso": "Pessimismo, tédio, amor impossível e atração pela morte."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "romantismo",
+    "frente": "Que obra de José de Alencar trata da origem lendária do Ceará?",
+    "verso": "Iracema."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "romantismo",
+    "frente": "Por que o Romantismo valorizou a nação no Brasil?",
+    "verso": "Porque o país tinha acabado de se tornar independente e buscava uma identidade própria."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
     "tema": "realismo-e-naturalismo",
     "frente": "O que diferencia o Naturalismo do Realismo?",
     "verso": "O Naturalismo explica o comportamento pelo meio, pela raça e pelo momento, com visão científica."
@@ -159,6 +453,27 @@
     "tema": "realismo-e-naturalismo",
     "frente": "Que obra marca o início do Realismo no Brasil?",
     "verso": "Memórias Póstumas de Brás Cubas, de Machado de Assis, em 1881."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "realismo-e-naturalismo",
+    "frente": "O que marca o narrador de Machado de Assis na fase realista?",
+    "verso": "A ironia, a conversa com o leitor e a análise psicológica."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "realismo-e-naturalismo",
+    "frente": "Por que se duvida do narrador de Dom Casmurro?",
+    "verso": "Porque Bentinho conta a história em primeira pessoa e só mostra a sua versão sobre Capitu."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "realismo-e-naturalismo",
+    "frente": "Que obra de Aluísio Azevedo mostra a vida em habitação coletiva?",
+    "verso": "O Cortiço, romance naturalista."
   },
   {
     "trilha": "enem",
@@ -177,6 +492,34 @@
   {
     "trilha": "enem",
     "disciplina": "literatura",
+    "tema": "parnasianismo-simbolismo-e-pre-modernismo",
+    "frente": "O que marca o Simbolismo?",
+    "verso": "Musicalidade, sugestão, misticismo e imagens vagas, como em Cruz e Sousa."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "parnasianismo-simbolismo-e-pre-modernismo",
+    "frente": "O que Lima Barreto critica em Triste Fim de Policarpo Quaresma?",
+    "verso": "O nacionalismo ingênuo, a burocracia e o autoritarismo do início da República."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "parnasianismo-simbolismo-e-pre-modernismo",
+    "frente": "Quem é Jeca Tatu?",
+    "verso": "Personagem de Monteiro Lobato que representa o caipira pobre e abandonado pelo poder público."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "parnasianismo-simbolismo-e-pre-modernismo",
+    "frente": "O que chama a atenção na poesia de Augusto dos Anjos?",
+    "verso": "O vocabulário científico e os temas de morte e decomposição."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
     "tema": "modernismo",
     "frente": "O que foi a Semana de Arte Moderna de 1922?",
     "verso": "O evento em São Paulo que marcou o início do Modernismo no Brasil e rompeu com a arte acadêmica."
@@ -191,9 +534,65 @@
   {
     "trilha": "enem",
     "disciplina": "literatura",
+    "tema": "modernismo",
+    "frente": "O que propunha o Movimento Antropofágico?",
+    "verso": "\"Devorar\" a cultura estrangeira e transformá-la em algo brasileiro."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "modernismo",
+    "frente": "O que a primeira geração modernista defendia na poesia?",
+    "verso": "Verso livre, linguagem do dia a dia, humor e temas nacionais."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "modernismo",
+    "frente": "O que mostra Vidas Secas, de Graciliano Ramos?",
+    "verso": "A vida de uma família de retirantes, marcada pela seca, pela pobreza e pela dificuldade de se expressar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "modernismo",
+    "frente": "O que é marcante na linguagem de Guimarães Rosa?",
+    "verso": "A recriação da fala do sertão, com palavras inventadas e temas universais."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "modernismo",
+    "frente": "O que marca a prosa de Clarice Lispector?",
+    "verso": "A introspecção, com foco nos pensamentos e em momentos de revelação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
     "tema": "literatura-contemporanea",
     "frente": "O que é a poesia concreta?",
     "verso": "Poesia que explora o espaço da página e o aspecto visual das palavras."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "literatura-contemporanea",
+    "frente": "Que obra tornou Carolina Maria de Jesus conhecida?",
+    "verso": "Quarto de Despejo, diário sobre a vida na favela do Canindé, em São Paulo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "literatura-contemporanea",
+    "frente": "O que é escrevivência, de Conceição Evaristo?",
+    "verso": "A escrita que nasce da vivência, sobretudo das mulheres negras."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "literatura-contemporanea",
+    "frente": "O que foi a poesia marginal dos anos 1970?",
+    "verso": "Poesia informal, distribuída em cópias caseiras, fora das grandes editoras."
   },
   {
     "trilha": "enem",
@@ -208,6 +607,27 @@
     "tema": "teoria-e-analise-literaria",
     "frente": "O que é eu lírico?",
     "verso": "A voz que fala no poema, que não se confunde com o autor."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "teoria-e-analise-literaria",
+    "frente": "Qual é a diferença entre narrador-personagem e observador?",
+    "verso": "O personagem participa e conta em primeira pessoa. O observador conta de fora, em terceira."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "teoria-e-analise-literaria",
+    "frente": "O que é um soneto?",
+    "verso": "Poema de 14 versos, em geral com dois quartetos e dois tercetos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "literatura",
+    "tema": "teoria-e-analise-literaria",
+    "frente": "O que é discurso indireto livre?",
+    "verso": "A mistura da fala ou do pensamento do personagem com a voz do narrador, sem marcação."
   },
   {
     "trilha": "enem",
@@ -233,6 +653,34 @@
   {
     "trilha": "enem",
     "disciplina": "artes-e-educacao-fisica",
+    "tema": "artes-visuais-e-historia-da-arte",
+    "frente": "O que marca a arte do Renascimento?",
+    "verso": "Perspectiva, proporção, estudo do corpo e valorização do ser humano."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "artes-visuais-e-historia-da-arte",
+    "frente": "O que caracteriza o Expressionismo?",
+    "verso": "Formas distorcidas e cores fortes para expressar emoções."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "artes-visuais-e-historia-da-arte",
+    "frente": "O que o Surrealismo explora?",
+    "verso": "O sonho, o inconsciente e as associações sem lógica aparente."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "artes-visuais-e-historia-da-arte",
+    "frente": "O que é a Pop Art?",
+    "verso": "Movimento que usa imagens do consumo e da mídia para fazer arte."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
     "tema": "musica-danca-e-artes-cenicas",
     "frente": "O que foi a Tropicália?",
     "verso": "Movimento do fim dos anos 1960 que misturou cultura brasileira, vanguarda e música pop."
@@ -243,6 +691,34 @@
     "tema": "musica-danca-e-artes-cenicas",
     "frente": "O que são elementos da música: ritmo, melodia e harmonia?",
     "verso": "Ritmo é a organização no tempo. Melodia é a sequência de notas. Harmonia é a combinação de notas simultâneas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "musica-danca-e-artes-cenicas",
+    "frente": "O que são instalação e performance na arte contemporânea?",
+    "verso": "A instalação ocupa um espaço que o público percorre. A performance usa o corpo e a ação do artista."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "musica-danca-e-artes-cenicas",
+    "frente": "O que é o Teatro do Oprimido?",
+    "verso": "Método de Augusto Boal em que o público participa e discute situações de opressão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "musica-danca-e-artes-cenicas",
+    "frente": "De onde vem o samba?",
+    "verso": "Da cultura afro-brasileira, com raízes na Bahia e grande desenvolvimento no Rio de Janeiro."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "musica-danca-e-artes-cenicas",
+    "frente": "Quais são os quatro elementos do hip-hop?",
+    "verso": "DJ, MC, break e grafite."
   },
   {
     "trilha": "enem",
@@ -261,9 +737,65 @@
   {
     "trilha": "enem",
     "disciplina": "artes-e-educacao-fisica",
+    "tema": "cultura-popular-e-patrimonio",
+    "frente": "Qual é a diferença entre patrimônio material e imaterial?",
+    "verso": "O material é físico, como prédios e obras. O imaterial são saberes, festas e modos de fazer."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "cultura-popular-e-patrimonio",
+    "frente": "O que faz o Iphan?",
+    "verso": "Protege o patrimônio histórico e artístico nacional."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "cultura-popular-e-patrimonio",
+    "frente": "O que é o frevo?",
+    "verso": "Música e dança de Pernambuco, de ritmo acelerado, ligadas ao Carnaval."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "cultura-popular-e-patrimonio",
+    "frente": "O que é literatura de cordel?",
+    "verso": "Poesia popular em folhetos, com rimas e xilogravuras, muito forte no Nordeste."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
     "tema": "esporte-jogos-e-lutas",
     "frente": "Qual é a diferença entre jogo e esporte?",
     "verso": "O jogo tem regras flexíveis. O esporte tem regras oficiais, competição e instituições que o organizam."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "esporte-jogos-e-lutas",
+    "frente": "Qual é a diferença entre luta e briga?",
+    "verso": "A luta tem regras, técnica e respeito ao adversário. A briga não tem regras e busca agredir."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "esporte-jogos-e-lutas",
+    "frente": "O que são esportes de invasão?",
+    "verso": "Aqueles em que a equipe entra no campo do adversário para marcar, como futebol e basquete."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "esporte-jogos-e-lutas",
+    "frente": "O que são jogos cooperativos?",
+    "verso": "Jogos em que todos se ajudam para alcançar um objetivo comum."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "esporte-jogos-e-lutas",
+    "frente": "O que são os e-sports?",
+    "verso": "Competições organizadas de jogos eletrônicos."
   },
   {
     "trilha": "enem",
@@ -278,6 +810,34 @@
     "tema": "corpo-saude-e-atividade-fisica",
     "frente": "O que é sedentarismo?",
     "verso": "A falta de atividade física suficiente, fator de risco para várias doenças."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "corpo-saude-e-atividade-fisica",
+    "frente": "Para que serve o alongamento?",
+    "verso": "Para manter ou melhorar a flexibilidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "corpo-saude-e-atividade-fisica",
+    "frente": "O que é imagem corporal?",
+    "verso": "A forma como a pessoa vê e sente o próprio corpo, influenciada pela mídia e pela cultura."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "corpo-saude-e-atividade-fisica",
+    "frente": "Quais são os riscos dos anabolizantes sem indicação médica?",
+    "verso": "Problemas no coração, no fígado, nos hormônios e no humor."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "artes-e-educacao-fisica",
+    "tema": "corpo-saude-e-atividade-fisica",
+    "frente": "Quais são as principais capacidades físicas?",
+    "verso": "Força, resistência, velocidade, flexibilidade, agilidade, equilíbrio e coordenação."
   },
   {
     "trilha": "enem",
@@ -296,6 +856,41 @@
   {
     "trilha": "enem",
     "disciplina": "ingles",
+    "tema": "noticias-artigos-e-divulgacao-em-ingles",
+    "frente": "O que quer dizer \"despite\"?",
+    "verso": "\"Apesar de\". Indica contraste."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "noticias-artigos-e-divulgacao-em-ingles",
+    "frente": "O que quer dizer \"therefore\"?",
+    "verso": "\"Portanto\". Indica conclusão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "noticias-artigos-e-divulgacao-em-ingles",
+    "frente": "O que quer dizer \"whereas\"?",
+    "verso": "\"Enquanto\" ou \"ao passo que\". Compara ideias opostas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "noticias-artigos-e-divulgacao-em-ingles",
+    "frente": "O que indica \"might\" em \"It might rain\"?",
+    "verso": "Possibilidade: pode ser que chova."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "noticias-artigos-e-divulgacao-em-ingles",
+    "frente": "O que quer dizer \"researchers have found\"?",
+    "verso": "\"Pesquisadores descobriram\". É comum em textos de ciência."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
     "tema": "tirinhas-anuncios-e-campanhas-em-ingles",
     "frente": "O que quer dizer \"I wish I could\"?",
     "verso": "\"Quem me dera poder\". Expressa um desejo difícil ou irreal."
@@ -310,9 +905,65 @@
   {
     "trilha": "enem",
     "disciplina": "ingles",
+    "tema": "tirinhas-anuncios-e-campanhas-em-ingles",
+    "frente": "O que quer dizer \"Don't miss out\"?",
+    "verso": "\"Não perca\". É comum em anúncios."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "tirinhas-anuncios-e-campanhas-em-ingles",
+    "frente": "O que quer dizer \"Help us raise awareness\"?",
+    "verso": "\"Ajude-nos a conscientizar\". É comum em campanhas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "tirinhas-anuncios-e-campanhas-em-ingles",
+    "frente": "O que quer dizer \"should\" em \"You should recycle\"?",
+    "verso": "\"Deveria\". Indica conselho."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "tirinhas-anuncios-e-campanhas-em-ingles",
+    "frente": "Como achar o humor de uma tirinha em inglês?",
+    "verso": "Compare a fala com a imagem e procure a quebra de expectativa no último quadro."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
     "tema": "letras-de-musica-e-poemas-em-ingles",
     "frente": "O que quer dizer \"used to\" em \"I used to dream\"?",
     "verso": "Um hábito do passado que acabou: \"eu costumava sonhar\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "letras-de-musica-e-poemas-em-ingles",
+    "frente": "O que quer dizer \"I'm gonna\"?",
+    "verso": "Forma informal de \"I'm going to\": \"eu vou\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "letras-de-musica-e-poemas-em-ingles",
+    "frente": "O que quer dizer \"ain't\"?",
+    "verso": "Forma informal de \"am not\", \"isn't\", \"aren't\", \"hasn't\" ou \"haven't\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "letras-de-musica-e-poemas-em-ingles",
+    "frente": "O que quer dizer \"longing\"?",
+    "verso": "\"Saudade\" ou \"desejo intenso\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "letras-de-musica-e-poemas-em-ingles",
+    "frente": "O que quer dizer \"to give up\"?",
+    "verso": "\"Desistir\". É um phrasal verb."
   },
   {
     "trilha": "enem",
@@ -351,6 +1002,55 @@
   },
   {
     "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-ingles",
+    "frente": "\"Parents\" quer dizer \"parentes\"?",
+    "verso": "Não. Quer dizer \"pais\". \"Parentes\" é \"relatives\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-ingles",
+    "frente": "O que querem dizer \"attend\" e \"assist\"?",
+    "verso": "\"Attend\" é frequentar ou comparecer. \"Assist\" é ajudar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-ingles",
+    "frente": "O que quer dizer \"library\"?",
+    "verso": "\"Biblioteca\". \"Livraria\" é \"bookstore\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-ingles",
+    "frente": "O que quer dizer \"eventually\"?",
+    "verso": "\"Por fim\" ou \"com o tempo\". Não é \"eventualmente\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-ingles",
+    "frente": "O que indica o prefixo \"un-\", como em \"unfair\"?",
+    "verso": "Negação: \"injusto\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-ingles",
+    "frente": "O que indica o sufixo \"-ful\", como em \"hopeful\"?",
+    "verso": "\"Cheio de\": \"esperançoso\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "ingles",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-ingles",
+    "frente": "O que quer dizer \"unless\"?",
+    "verso": "\"A menos que\". Indica condição."
+  },
+  {
+    "trilha": "enem",
     "disciplina": "espanhol",
     "tema": "noticias-artigos-e-divulgacao-em-espanhol",
     "frente": "O que quer dizer \"sin embargo\"?",
@@ -366,9 +1066,72 @@
   {
     "trilha": "enem",
     "disciplina": "espanhol",
+    "tema": "noticias-artigos-e-divulgacao-em-espanhol",
+    "frente": "O que quer dizer \"además\"?",
+    "verso": "\"Além disso\". Acrescenta uma ideia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "noticias-artigos-e-divulgacao-em-espanhol",
+    "frente": "O que quer dizer \"mientras\"?",
+    "verso": "\"Enquanto\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "noticias-artigos-e-divulgacao-em-espanhol",
+    "frente": "O que quer dizer \"según\"?",
+    "verso": "\"Segundo\" ou \"de acordo com\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "noticias-artigos-e-divulgacao-em-espanhol",
+    "frente": "O que quer dizer \"así que\"?",
+    "verso": "\"Então\" ou \"por isso\". Indica consequência."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "noticias-artigos-e-divulgacao-em-espanhol",
+    "frente": "O que quer dizer \"desarrollo\"?",
+    "verso": "\"Desenvolvimento\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
     "tema": "tirinhas-anuncios-e-campanhas-em-espanhol",
     "frente": "O que quer dizer \"ojalá\"?",
     "verso": "\"Tomara\". Expressa desejo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "tirinhas-anuncios-e-campanhas-em-espanhol",
+    "frente": "O que quer dizer \"¡No te lo pierdas!\"?",
+    "verso": "\"Não perca!\". É comum em anúncios."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "tirinhas-anuncios-e-campanhas-em-espanhol",
+    "frente": "O que quer dizer \"basura\"?",
+    "verso": "\"Lixo\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "tirinhas-anuncios-e-campanhas-em-espanhol",
+    "frente": "O que quer dizer \"cuida tu salud\"?",
+    "verso": "\"Cuide da sua saúde\". O verbo está no imperativo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "tirinhas-anuncios-e-campanhas-em-espanhol",
+    "frente": "O que quer dizer \"rebajas\"?",
+    "verso": "\"Liquidação\" ou \"descontos\"."
   },
   {
     "trilha": "enem",
@@ -383,6 +1146,41 @@
     "tema": "literatura-e-cultura-hispanica",
     "frente": "Quem foi Frida Kahlo?",
     "verso": "Pintora mexicana, conhecida pelos autorretratos e pela valorização da cultura popular do México."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "literatura-e-cultura-hispanica",
+    "frente": "Quem escreveu Cem Anos de Solidão?",
+    "verso": "Gabriel García Márquez, colombiano."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "literatura-e-cultura-hispanica",
+    "frente": "O que é realismo mágico?",
+    "verso": "Narrativa em que fatos fantásticos aparecem como parte normal da realidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "literatura-e-cultura-hispanica",
+    "frente": "Quem foi Pablo Neruda?",
+    "verso": "Poeta chileno, vencedor do Nobel de Literatura em 1971."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "literatura-e-cultura-hispanica",
+    "frente": "O que é o Día de Muertos?",
+    "verso": "Festa mexicana que homenageia os mortos com altares, comida e flores."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "literatura-e-cultura-hispanica",
+    "frente": "Que quadro de Picasso denuncia um bombardeio na Guerra Civil Espanhola?",
+    "verso": "Guernica."
   },
   {
     "trilha": "enem",
@@ -421,6 +1219,48 @@
   },
   {
     "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-espanhol",
+    "frente": "O que quer dizer \"largo\"?",
+    "verso": "\"Comprido\" ou \"longo\". \"Largo\", em português, é \"ancho\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-espanhol",
+    "frente": "O que quer dizer \"apenas\"?",
+    "verso": "\"Mal\" ou \"quase não\". É um falso cognato."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-espanhol",
+    "frente": "O que quer dizer \"oficina\"?",
+    "verso": "\"Escritório\". A oficina mecânica é \"taller\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-espanhol",
+    "frente": "O que quer dizer \"cena\"?",
+    "verso": "\"Jantar\". A cena de teatro é \"escena\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-espanhol",
+    "frente": "O que quer dizer \"pronto\"?",
+    "verso": "\"Logo\" ou \"em breve\". \"Pronto\", em português, é \"listo\"."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "espanhol",
+    "tema": "vocabulario-e-estrategias-de-leitura-em-espanhol",
+    "frente": "O que quer dizer \"borracha\"?",
+    "verso": "\"Bêbada\". A borracha de apagar é \"goma\"."
+  },
+  {
+    "trilha": "enem",
     "disciplina": "historia",
     "tema": "antiguidade",
     "frente": "Quem podia participar da democracia ateniense?",
@@ -432,6 +1272,34 @@
     "tema": "antiguidade",
     "frente": "O que foi a política do pão e circo em Roma?",
     "verso": "A distribuição de comida e diversão para conter a insatisfação popular."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "antiguidade",
+    "frente": "O que foi a pólis?",
+    "verso": "A cidade-Estado grega, com governo e leis próprios."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "antiguidade",
+    "frente": "Por que o Egito é chamado de \"dádiva do Nilo\"?",
+    "verso": "Porque as cheias do rio fertilizavam o solo e sustentavam a agricultura."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "antiguidade",
+    "frente": "O que diferenciava Esparta de Atenas?",
+    "verso": "Esparta era militarizada e oligárquica. Atenas desenvolveu a democracia e valorizou o debate público."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "antiguidade",
+    "frente": "O que foram as lutas entre patrícios e plebeus?",
+    "verso": "Conflitos em Roma em que os plebeus conquistaram direitos, como as leis escritas e os tribunos da plebe."
   },
   {
     "trilha": "enem",
@@ -450,6 +1318,34 @@
   {
     "trilha": "enem",
     "disciplina": "historia",
+    "tema": "idade-media",
+    "frente": "Que poder a Igreja tinha na Idade Média europeia?",
+    "verso": "Grande poder religioso, cultural, político e econômico, com muitas terras."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "idade-media",
+    "frente": "O que foram as Cruzadas?",
+    "verso": "Expedições cristãs, entre os séculos XI e XIII, para tomar Jerusalém e outras áreas dos muçulmanos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "idade-media",
+    "frente": "O que foi a Peste Negra?",
+    "verso": "A epidemia do século XIV que matou grande parte da população europeia e agravou a crise do feudalismo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "idade-media",
+    "frente": "O que os árabes fizeram pelo conhecimento medieval?",
+    "verso": "Preservaram e ampliaram a ciência, a medicina, a matemática e a filosofia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
     "tema": "idade-moderna",
     "frente": "O que defendia o mercantilismo?",
     "verso": "Intervenção do Estado, acúmulo de metais e balança comercial favorável."
@@ -460,6 +1356,34 @@
     "tema": "idade-moderna",
     "frente": "O que foi a Reforma Protestante?",
     "verso": "O movimento iniciado por Lutero em 1517 contra práticas da Igreja, como a venda de indulgências."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "idade-moderna",
+    "frente": "O que foi o humanismo renascentista?",
+    "verso": "A valorização do ser humano, da razão e da cultura greco-romana."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "idade-moderna",
+    "frente": "O que era o absolutismo?",
+    "verso": "A concentração do poder nas mãos do rei, muitas vezes justificada pelo direito divino."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "idade-moderna",
+    "frente": "O que foi a Contrarreforma?",
+    "verso": "A reação católica à Reforma, com o Concílio de Trento, a Inquisição e a Companhia de Jesus."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "idade-moderna",
+    "frente": "O que foi o Tratado de Tordesilhas?",
+    "verso": "O acordo de 1494 que dividiu as terras a descobrir entre Portugal e Espanha."
   },
   {
     "trilha": "enem",
@@ -485,6 +1409,41 @@
   {
     "trilha": "enem",
     "disciplina": "historia",
+    "tema": "revolucoes-e-seculo-xix",
+    "frente": "O que defendiam os iluministas?",
+    "verso": "Razão, liberdade, igualdade perante a lei e crítica ao absolutismo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "revolucoes-e-seculo-xix",
+    "frente": "O que mudou no trabalho com a Revolução Industrial?",
+    "verso": "O artesão deu lugar ao operário, com jornadas longas, baixos salários e disciplina de fábrica."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "revolucoes-e-seculo-xix",
+    "frente": "O que foi o ludismo?",
+    "verso": "O movimento de trabalhadores ingleses que quebravam máquinas em protesto contra a perda de trabalho."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "revolucoes-e-seculo-xix",
+    "frente": "O que decidiu a Conferência de Berlim, de 1884 e 1885?",
+    "verso": "Regras para a partilha da África entre as potências europeias, sem ouvir os africanos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "revolucoes-e-seculo-xix",
+    "frente": "O que defendia o liberalismo econômico de Adam Smith?",
+    "verso": "Livre mercado, concorrência e pouca intervenção do Estado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
     "tema": "guerras-mundiais-e-seculo-xx",
     "frente": "O que foi o Tratado de Versalhes?",
     "verso": "O acordo de 1919 que impôs duras punições à Alemanha após a Primeira Guerra."
@@ -506,6 +1465,48 @@
   {
     "trilha": "enem",
     "disciplina": "historia",
+    "tema": "guerras-mundiais-e-seculo-xx",
+    "frente": "Quais foram as causas da Primeira Guerra Mundial?",
+    "verso": "Disputas imperialistas, nacionalismos, corrida armamentista e sistema de alianças."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "guerras-mundiais-e-seculo-xx",
+    "frente": "O que foi a Revolução Russa de 1917?",
+    "verso": "A derrubada do czarismo e, depois, a tomada do poder pelos bolcheviques."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "guerras-mundiais-e-seculo-xx",
+    "frente": "O que marcou o nazismo?",
+    "verso": "Racismo, antissemitismo, ditadura, culto ao líder e expansão territorial."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "guerras-mundiais-e-seculo-xx",
+    "frente": "O que foi o Holocausto?",
+    "verso": "O extermínio de cerca de seis milhões de judeus pelo nazismo, que também perseguiu outros grupos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "guerras-mundiais-e-seculo-xx",
+    "frente": "O que foi o New Deal?",
+    "verso": "O programa de Roosevelt contra a crise de 1929, com obras públicas e intervenção do Estado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "guerras-mundiais-e-seculo-xx",
+    "frente": "O que a queda do Muro de Berlim simboliza?",
+    "verso": "O fim da divisão da Alemanha e da Guerra Fria, a partir de 1989."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
     "tema": "africa-e-america",
     "frente": "O que foi o apartheid?",
     "verso": "O regime de segregação racial na África do Sul, de 1948 a 1994."
@@ -520,6 +1521,41 @@
   {
     "trilha": "enem",
     "disciplina": "historia",
+    "tema": "africa-e-america",
+    "frente": "O que foi o tráfico atlântico?",
+    "verso": "O transporte forçado de milhões de africanos para serem escravizados nas Américas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "africa-e-america",
+    "frente": "O que era a mita na América espanhola?",
+    "verso": "O trabalho forçado de indígenas, sobretudo nas minas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "africa-e-america",
+    "frente": "Que feitos marcaram os incas?",
+    "verso": "Um grande império nos Andes, com estradas, agricultura em terraços e administração centralizada."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "africa-e-america",
+    "frente": "O que favoreceu a descolonização da África e da Ásia após 1945?",
+    "verso": "O enfraquecimento da Europa, os movimentos nacionalistas e o contexto da Guerra Fria."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "africa-e-america",
+    "frente": "O que foi a Revolução Cubana?",
+    "verso": "A derrubada de Fulgencio Batista em 1959. Depois, o país se aproximou da União Soviética."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
     "tema": "brasil-colonia",
     "frente": "O que foram as capitanias hereditárias?",
     "verso": "Faixas de terra doadas pela Coroa a donatários para colonizar o Brasil."
@@ -530,6 +1566,48 @@
     "tema": "brasil-colonia",
     "frente": "O que foram os quilombos?",
     "verso": "Comunidades de resistência formadas por escravizados fugidos. Palmares foi o maior."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-colonia",
+    "frente": "O que era o pacto colonial?",
+    "verso": "A regra de que a colônia só podia comerciar com a metrópole."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-colonia",
+    "frente": "Quais eram as características do engenho de açúcar?",
+    "verso": "Grande propriedade, monocultura, trabalho escravizado e produção para exportação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-colonia",
+    "frente": "O que foi a Inconfidência Mineira?",
+    "verso": "O movimento de 1789, em Minas, contra os impostos e o domínio português. Tiradentes foi executado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-colonia",
+    "frente": "O que diferenciou a Conjuração Baiana da Inconfidência Mineira?",
+    "verso": "A Baiana, de 1798, teve forte participação popular e defendeu o fim da escravidão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-colonia",
+    "frente": "Qual foi o papel dos jesuítas na colônia?",
+    "verso": "Catequizar indígenas em missões e cuidar do ensino."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-colonia",
+    "frente": "O que a mineração mudou na colônia?",
+    "verso": "Atraiu população para o interior, formou cidades e levou a capital para o Rio de Janeiro."
   },
   {
     "trilha": "enem",
@@ -555,6 +1633,41 @@
   {
     "trilha": "enem",
     "disciplina": "historia",
+    "tema": "brasil-imperio",
+    "frente": "O que mudou com a vinda da família real em 1808?",
+    "verso": "Abertura dos portos, criação de instituições e fim, na prática, do pacto colonial."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-imperio",
+    "frente": "O que foram as revoltas regenciais?",
+    "verso": "Movimentos como Cabanagem, Farroupilha, Sabinada, Balaiada e a Revolta dos Malês."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-imperio",
+    "frente": "O que foi a Revolta dos Malês?",
+    "verso": "O levante de africanos escravizados e libertos, muitos muçulmanos, em Salvador, em 1835."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-imperio",
+    "frente": "O que determinou a Lei Eusébio de Queirós?",
+    "verso": "A proibição do tráfico de escravizados para o Brasil, em 1850."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "brasil-imperio",
+    "frente": "Que efeitos teve a Guerra do Paraguai no Brasil?",
+    "verso": "Endividamento e fortalecimento do Exército, que depois se afastou da monarquia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
     "tema": "republica-velha",
     "frente": "O que era o voto de cabresto?",
     "verso": "O voto controlado pelos coronéis, facilitado pelo voto aberto."
@@ -565,6 +1678,34 @@
     "tema": "republica-velha",
     "frente": "O que foi a Revolta da Vacina?",
     "verso": "A revolta popular de 1904, no Rio, contra a vacinação obrigatória e as reformas urbanas autoritárias."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "republica-velha",
+    "frente": "O que foi a política do café com leite?",
+    "verso": "O domínio de São Paulo e Minas Gerais na escolha dos presidentes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "republica-velha",
+    "frente": "O que foi a Guerra de Canudos?",
+    "verso": "O conflito de 1896 e 1897, na Bahia, em que o Exército destruiu a comunidade de Antônio Conselheiro."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "republica-velha",
+    "frente": "O que foi a Revolta da Chibata?",
+    "verso": "A revolta de marinheiros em 1910, liderada por João Cândido, contra os castigos físicos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "republica-velha",
+    "frente": "O que foi o tenentismo?",
+    "verso": "O movimento de jovens oficiais, nos anos 1920, contra as oligarquias da República Velha."
   },
   {
     "trilha": "enem",
@@ -583,6 +1724,34 @@
   {
     "trilha": "enem",
     "disciplina": "historia",
+    "tema": "era-vargas-e-periodo-democratico",
+    "frente": "O que marcou a Constituição de 1934?",
+    "verso": "Voto secreto, voto feminino e direitos trabalhistas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "era-vargas-e-periodo-democratico",
+    "frente": "O que é populismo na história do Brasil?",
+    "verso": "A relação direta entre líder e massas, com concessões sociais e controle político."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "era-vargas-e-periodo-democratico",
+    "frente": "O que foi o Plano de Metas?",
+    "verso": "O programa de Juscelino Kubitschek, com foco em energia, transporte e indústria, além de Brasília."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "era-vargas-e-periodo-democratico",
+    "frente": "O que eram as reformas de base de João Goulart?",
+    "verso": "Mudanças agrária, urbana, educacional e tributária, entre outras, que assustaram setores conservadores."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
     "tema": "ditadura-militar-e-redemocratizacao",
     "frente": "O que foi o AI-5?",
     "verso": "O ato de 1968 que fechou o Congresso, suspendeu garantias e endureceu a ditadura."
@@ -597,9 +1766,51 @@
   {
     "trilha": "enem",
     "disciplina": "historia",
+    "tema": "ditadura-militar-e-redemocratizacao",
+    "frente": "O que foi o \"milagre econômico\"?",
+    "verso": "O forte crescimento entre 1968 e 1973, com aumento da dívida externa e da desigualdade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "ditadura-militar-e-redemocratizacao",
+    "frente": "O que foi a Lei da Anistia de 1979?",
+    "verso": "A lei que perdoou crimes políticos e permitiu a volta de exilados. Também beneficiou agentes do Estado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "ditadura-militar-e-redemocratizacao",
+    "frente": "Por que a Constituição de 1988 é chamada de cidadã?",
+    "verso": "Porque ampliou direitos sociais, políticos e individuais após a ditadura."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
     "tema": "memoria-e-patrimonio",
     "frente": "Qual é a diferença entre memória e história?",
     "verso": "A memória é a lembrança de pessoas e grupos. A história é a investigação crítica do passado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "memoria-e-patrimonio",
+    "frente": "O que é tombamento?",
+    "verso": "O ato do poder público que protege um bem de valor cultural contra destruição ou descaracterização."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "memoria-e-patrimonio",
+    "frente": "O que são fontes históricas?",
+    "verso": "Vestígios usados para estudar o passado: documentos, objetos, imagens, relatos e construções."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "historia",
+    "tema": "memoria-e-patrimonio",
+    "frente": "Por que se discute a retirada de monumentos?",
+    "verso": "Porque eles mostram quem a sociedade escolheu homenagear e podem exaltar figuras ligadas à opressão."
   },
   {
     "trilha": "enem",
@@ -618,6 +1829,41 @@
   {
     "trilha": "enem",
     "disciplina": "geografia",
+    "tema": "cartografia",
+    "frente": "O que são latitude e longitude?",
+    "verso": "Latitude é a distância em graus até o Equador. Longitude, até o meridiano de Greenwich."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "cartografia",
+    "frente": "Quantos graus de longitude tem cada fuso horário?",
+    "verso": "15 graus, porque a Terra gira 360 graus em 24 horas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "cartografia",
+    "frente": "O que distorce a projeção de Mercator?",
+    "verso": "As áreas perto dos polos, que parecem maiores. As formas e os ângulos se mantêm."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "cartografia",
+    "frente": "O que preserva a projeção de Peters?",
+    "verso": "A proporção das áreas, com distorção das formas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "cartografia",
+    "frente": "O que são curvas de nível?",
+    "verso": "Linhas que unem pontos de mesma altitude. Quanto mais próximas, mais íngreme o terreno."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
     "tema": "relevo-solos-e-geologia",
     "frente": "O que são agentes internos e externos do relevo?",
     "verso": "Internos criam o relevo, como o tectonismo e o vulcanismo. Externos o modelam, como a chuva e o vento."
@@ -628,6 +1874,41 @@
     "tema": "relevo-solos-e-geologia",
     "frente": "O que é voçoroca?",
     "verso": "Uma grande erosão no solo, causada pela água e agravada pelo desmatamento."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "relevo-solos-e-geologia",
+    "frente": "O que são placas tectônicas?",
+    "verso": "Blocos da crosta que se movem e causam terremotos, vulcões e montanhas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "relevo-solos-e-geologia",
+    "frente": "Por que o Brasil tem poucos terremotos fortes?",
+    "verso": "Porque está no interior da placa Sul-Americana, longe das bordas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "relevo-solos-e-geologia",
+    "frente": "Quais são os três tipos de rocha?",
+    "verso": "Magmáticas, sedimentares e metamórficas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "relevo-solos-e-geologia",
+    "frente": "O que é intemperismo?",
+    "verso": "A desagregação e a decomposição das rochas pela ação do clima, da água e dos seres vivos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "relevo-solos-e-geologia",
+    "frente": "O que é lixiviação?",
+    "verso": "A lavagem dos nutrientes do solo pela água da chuva."
   },
   {
     "trilha": "enem",
@@ -646,6 +1927,34 @@
   {
     "trilha": "enem",
     "disciplina": "geografia",
+    "tema": "clima",
+    "frente": "Qual é a diferença entre tempo e clima?",
+    "verso": "Tempo é o estado momentâneo da atmosfera. Clima é o padrão observado por muitos anos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "clima",
+    "frente": "O que é inversão térmica?",
+    "verso": "Ar frio preso perto do solo por uma camada de ar quente, que concentra a poluição."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "clima",
+    "frente": "Como a altitude afeta a temperatura?",
+    "verso": "Quanto maior a altitude, menor a temperatura."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "clima",
+    "frente": "O que é maritimidade?",
+    "verso": "A influência do mar, que reduz a diferença entre as temperaturas máxima e mínima."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
     "tema": "agua-e-biomas",
     "frente": "O que são rios voadores?",
     "verso": "Massas de vapor de água que saem da Amazônia e levam chuva ao centro-sul da América do Sul."
@@ -656,6 +1965,41 @@
     "tema": "agua-e-biomas",
     "frente": "Qual bioma é exclusivamente brasileiro?",
     "verso": "A Caatinga."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "agua-e-biomas",
+    "frente": "O que é bacia hidrográfica?",
+    "verso": "A área drenada por um rio principal e seus afluentes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "agua-e-biomas",
+    "frente": "O que são aquíferos?",
+    "verso": "Formações do subsolo que armazenam água, como o Guarani."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "agua-e-biomas",
+    "frente": "Quais são os seis biomas do Brasil?",
+    "verso": "Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "agua-e-biomas",
+    "frente": "Por que o Cerrado é chamado de \"berço das águas\"?",
+    "verso": "Porque nele nascem rios de várias grandes bacias brasileiras."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "agua-e-biomas",
+    "frente": "O que é mata ciliar?",
+    "verso": "A vegetação das margens dos rios, que evita erosão e assoreamento."
   },
   {
     "trilha": "enem",
@@ -674,6 +2018,34 @@
   {
     "trilha": "enem",
     "disciplina": "geografia",
+    "tema": "meio-ambiente-e-sustentabilidade",
+    "frente": "O que é assoreamento?",
+    "verso": "O acúmulo de sedimentos no leito do rio, que o deixa mais raso."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "meio-ambiente-e-sustentabilidade",
+    "frente": "O que é o Acordo de Paris?",
+    "verso": "O acordo de 2015 para limitar o aquecimento global bem abaixo de 2 °C, com esforço para 1,5 °C."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "meio-ambiente-e-sustentabilidade",
+    "frente": "O que é desertificação?",
+    "verso": "A degradação do solo em áreas secas, agravada por desmatamento e mau uso."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "meio-ambiente-e-sustentabilidade",
+    "frente": "O que é pegada ecológica?",
+    "verso": "A medida dos recursos naturais que uma pessoa ou população consome."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
     "tema": "populacao-e-migracoes",
     "frente": "O que é transição demográfica?",
     "verso": "A passagem de altas para baixas taxas de mortalidade e natalidade."
@@ -684,6 +2056,34 @@
     "tema": "populacao-e-migracoes",
     "frente": "O que é bônus demográfico?",
     "verso": "O período em que a população em idade de trabalhar supera a de dependentes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "populacao-e-migracoes",
+    "frente": "O que são refugiados?",
+    "verso": "Pessoas que deixam seu país por perseguição, guerra ou violação grave de direitos humanos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "populacao-e-migracoes",
+    "frente": "O que é êxodo rural?",
+    "verso": "A saída em massa de pessoas do campo para a cidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "populacao-e-migracoes",
+    "frente": "O que mostra uma pirâmide etária de base estreita?",
+    "verso": "Baixa natalidade e tendência de envelhecimento da população."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "populacao-e-migracoes",
+    "frente": "O que diz a teoria de Malthus?",
+    "verso": "Que a população cresce mais rápido que a produção de alimentos."
   },
   {
     "trilha": "enem",
@@ -702,6 +2102,34 @@
   {
     "trilha": "enem",
     "disciplina": "geografia",
+    "tema": "cidades-e-urbanizacao",
+    "frente": "O que é migração pendular?",
+    "verso": "O deslocamento diário entre a casa e o trabalho ou estudo em outra cidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "cidades-e-urbanizacao",
+    "frente": "O que é segregação socioespacial?",
+    "verso": "A separação dos grupos sociais na cidade conforme a renda."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "cidades-e-urbanizacao",
+    "frente": "O que é especulação imobiliária?",
+    "verso": "Manter imóveis ou terrenos parados à espera de valorização."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "cidades-e-urbanizacao",
+    "frente": "O que são cidades globais?",
+    "verso": "Centros que comandam fluxos mundiais de finanças, serviços e informação, como Nova York e Londres."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
     "tema": "campo-e-agropecuaria",
     "frente": "Quais são as diferenças entre agricultura familiar e agronegócio?",
     "verso": "A familiar usa mão de obra da família e abastece o mercado interno. O agronegócio é de grande escala e muito voltado à exportação."
@@ -712,6 +2140,27 @@
     "tema": "campo-e-agropecuaria",
     "frente": "O que foi a Revolução Verde?",
     "verso": "A modernização agrícola com sementes selecionadas, máquinas e insumos químicos, a partir dos anos 1960."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "campo-e-agropecuaria",
+    "frente": "O que é estrutura fundiária concentrada?",
+    "verso": "Poucos proprietários com muita terra e muitos com pouca ou nenhuma."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "campo-e-agropecuaria",
+    "frente": "O que é fronteira agrícola?",
+    "verso": "A área onde a agropecuária avança sobre a vegetação natural, como no Matopiba."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "campo-e-agropecuaria",
+    "frente": "O que é agroecologia?",
+    "verso": "Produção que respeita os ciclos naturais, com pouco ou nenhum agrotóxico."
   },
   {
     "trilha": "enem",
@@ -730,6 +2179,27 @@
   {
     "trilha": "enem",
     "disciplina": "geografia",
+    "tema": "industria-energia-e-transportes",
+    "frente": "O que é o toyotismo na indústria?",
+    "verso": "Produção flexível, conforme a demanda, com estoques mínimos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "industria-energia-e-transportes",
+    "frente": "Qual é o problema da dependência das rodovias no Brasil?",
+    "verso": "Frete caro, mais poluição e risco de paralisação, em comparação com ferrovias e hidrovias."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "industria-energia-e-transportes",
+    "frente": "Quais são as vantagens e os limites da energia eólica?",
+    "verso": "É renovável e não emite gases na geração. Depende do vento e pode afetar aves e paisagens."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
     "tema": "globalizacao-e-geopolitica",
     "frente": "O que é divisão internacional do trabalho?",
     "verso": "A especialização dos países em produzir certos bens, como matérias-primas ou tecnologia."
@@ -740,6 +2210,27 @@
     "tema": "globalizacao-e-geopolitica",
     "frente": "O que são blocos econômicos?",
     "verso": "Grupos de países que reduzem barreiras ao comércio entre si, como o Mercosul."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "globalizacao-e-geopolitica",
+    "frente": "O que são empresas transnacionais?",
+    "verso": "Empresas que atuam em vários países em busca de mercados, insumos e custos menores."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "globalizacao-e-geopolitica",
+    "frente": "O que é a Nova Rota da Seda?",
+    "verso": "O projeto chinês de investimentos em infraestrutura e comércio com vários continentes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "geografia",
+    "tema": "globalizacao-e-geopolitica",
+    "frente": "O que é o Conselho de Segurança da ONU?",
+    "verso": "O órgão que cuida da paz mundial. Tem 15 membros, cinco deles permanentes e com poder de veto."
   },
   {
     "trilha": "enem",
@@ -765,6 +2256,41 @@
   {
     "trilha": "enem",
     "disciplina": "filosofia",
+    "tema": "filosofia-antiga",
+    "frente": "O que buscavam os filósofos pré-socráticos?",
+    "verso": "A arché, o princípio de todas as coisas, por explicações racionais e não míticas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-antiga",
+    "frente": "O que quer dizer \"só sei que nada sei\"?",
+    "verso": "Que reconhecer a própria ignorância é o começo do conhecimento. A frase é atribuída a Sócrates."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-antiga",
+    "frente": "Quem eram os sofistas?",
+    "verso": "Professores que ensinavam retórica e defendiam que a verdade depende do ponto de vista."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-antiga",
+    "frente": "O que é o mundo das ideias de Platão?",
+    "verso": "O plano das formas perfeitas e eternas, de que o mundo sensível é cópia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-antiga",
+    "frente": "O que Aristóteles quis dizer com \"o homem é um animal político\"?",
+    "verso": "Que o ser humano só se realiza vivendo em comunidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
     "tema": "filosofia-medieval",
     "frente": "O que Tomás de Aquino buscou conciliar?",
     "verso": "A fé cristã e a razão, com base em Aristóteles."
@@ -775,6 +2301,34 @@
     "tema": "filosofia-medieval",
     "frente": "Para Agostinho, de onde vem o mal?",
     "verso": "Do mau uso do livre-arbítrio. O mal é ausência do bem."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-medieval",
+    "frente": "Qual é a diferença entre patrística e escolástica?",
+    "verso": "A patrística, de Agostinho, se apoia em Platão. A escolástica, de Tomás de Aquino, em Aristóteles."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-medieval",
+    "frente": "O que são as cinco vias de Tomás de Aquino?",
+    "verso": "Argumentos racionais para mostrar que Deus existe, como o do primeiro motor."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-medieval",
+    "frente": "O que Agostinho quis dizer com \"iluminação divina\"?",
+    "verso": "Que a mente conhece as verdades eternas com a ajuda da luz de Deus."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-medieval",
+    "frente": "O que discutia a questão dos universais?",
+    "verso": "Se conceitos gerais, como \"humanidade\", existem de fato ou são apenas nomes."
   },
   {
     "trilha": "enem",
@@ -800,6 +2354,41 @@
   {
     "trilha": "enem",
     "disciplina": "filosofia",
+    "tema": "filosofia-moderna-e-conhecimento",
+    "frente": "O que é a tábula rasa de Locke?",
+    "verso": "A mente como folha em branco, preenchida pela experiência."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-moderna-e-conhecimento",
+    "frente": "O que propunha Francis Bacon?",
+    "verso": "O método indutivo, baseado na observação e na experiência, para dominar a natureza."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-moderna-e-conhecimento",
+    "frente": "O que Hume disse sobre a causalidade?",
+    "verso": "Que ela vem do hábito: vemos um fato após o outro e esperamos que isso se repita."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-moderna-e-conhecimento",
+    "frente": "O que é a revolução copernicana de Kant?",
+    "verso": "A ideia de que o objeto se ajusta às estruturas de conhecimento do sujeito, e não o contrário."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-moderna-e-conhecimento",
+    "frente": "O que é a dúvida metódica de Descartes?",
+    "verso": "Duvidar de tudo até achar algo de que não se possa duvidar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
     "tema": "filosofia-politica",
     "frente": "O que Maquiavel separa em O Príncipe?",
     "verso": "A política da moral religiosa. O governante deve agir conforme a necessidade para manter o poder."
@@ -814,6 +2403,41 @@
   {
     "trilha": "enem",
     "disciplina": "filosofia",
+    "tema": "filosofia-politica",
+    "frente": "O que é o estado de natureza?",
+    "verso": "A situação imaginada sem Estado, usada pelos contratualistas para explicar o poder político."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-politica",
+    "frente": "Para Rousseau, de onde vem a desigualdade?",
+    "verso": "Da propriedade privada e da vida em sociedade, e não da natureza."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-politica",
+    "frente": "O que é desobediência civil?",
+    "verso": "Descumprir de forma pública e pacífica uma lei considerada injusta, como propôs Thoreau."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-politica",
+    "frente": "O que são virtù e fortuna em Maquiavel?",
+    "verso": "Virtù é a capacidade de agir do governante. Fortuna é o acaso."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-politica",
+    "frente": "O que defende John Stuart Mill sobre a liberdade?",
+    "verso": "Que o Estado só deve limitar alguém para evitar dano a outros."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
     "tema": "etica",
     "frente": "Qual é a diferença entre ética e moral?",
     "verso": "A moral é o conjunto de normas de um grupo. A ética é a reflexão sobre elas."
@@ -824,6 +2448,41 @@
     "tema": "etica",
     "frente": "O que é agir por dever em Kant?",
     "verso": "Fazer o certo porque é certo, e não por interesse ou medo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "etica",
+    "frente": "O que é felicidade para Aristóteles?",
+    "verso": "O fim último da vida, alcançado pela prática das virtudes com a razão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "etica",
+    "frente": "O que ensinava Epicuro?",
+    "verso": "Buscar prazeres simples e evitar a dor e o medo, para viver com tranquilidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "etica",
+    "frente": "O que ensinavam os estoicos?",
+    "verso": "Aceitar o que não depende de nós e controlar as paixões pela razão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "etica",
+    "frente": "O que é uma ética consequencialista?",
+    "verso": "A que julga a ação por seus resultados, como o utilitarismo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "etica",
+    "frente": "O que é o princípio responsabilidade de Hans Jonas?",
+    "verso": "Agir de modo que a vida humana continue possível no futuro, diante do poder da técnica."
   },
   {
     "trilha": "enem",
@@ -845,6 +2504,48 @@
     "tema": "filosofia-contemporanea",
     "frente": "Como Foucault entende o poder?",
     "verso": "Como relações espalhadas pela sociedade, em escolas, prisões e hospitais, e não só no Estado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-contemporanea",
+    "frente": "O que Nietzsche quis dizer com \"Deus está morto\"?",
+    "verso": "Que os valores absolutos da tradição cristã perderam força no mundo moderno."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-contemporanea",
+    "frente": "O que é razão instrumental para a Escola de Frankfurt?",
+    "verso": "A razão reduzida a meio de dominar e calcular, sem refletir sobre os fins."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-contemporanea",
+    "frente": "O que é ação comunicativa em Habermas?",
+    "verso": "A busca de entendimento pelo diálogo, sem coerção."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-contemporanea",
+    "frente": "O que Popper chama de falseabilidade?",
+    "verso": "A possibilidade de uma teoria ser refutada por testes. É o que a torna científica."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-contemporanea",
+    "frente": "O que é paradigma para Thomas Kuhn?",
+    "verso": "O modelo aceito pela comunidade científica, até que uma crise leve a uma revolução."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "filosofia",
+    "tema": "filosofia-contemporanea",
+    "frente": "O que é angústia para os existencialistas?",
+    "verso": "O sentimento diante da liberdade e da responsabilidade de escolher."
   },
   {
     "trilha": "enem",
@@ -870,6 +2571,41 @@
   {
     "trilha": "enem",
     "disciplina": "sociologia",
+    "tema": "classicos-da-sociologia",
+    "frente": "Qual é a diferença entre solidariedade mecânica e orgânica?",
+    "verso": "A mecânica vem da semelhança entre as pessoas. A orgânica, da dependência criada pela divisão do trabalho."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "classicos-da-sociologia",
+    "frente": "O que é anomia para Durkheim?",
+    "verso": "O enfraquecimento das normas, que deixa os indivíduos sem referência."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "classicos-da-sociologia",
+    "frente": "O que é tipo ideal para Weber?",
+    "verso": "Um modelo teórico que exagera traços da realidade para ajudar a compreendê-la."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "classicos-da-sociologia",
+    "frente": "O que é alienação para Marx?",
+    "verso": "A perda de controle do trabalhador sobre o que produz e sobre o próprio trabalho."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "classicos-da-sociologia",
+    "frente": "O que é o positivismo de Comte?",
+    "verso": "A ideia de que a ciência explica a sociedade e leva ao progresso e à ordem."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
     "tema": "trabalho-e-desigualdade",
     "frente": "O que é mais-valia?",
     "verso": "O valor que o trabalhador produz e não recebe, apropriado pelo capitalista."
@@ -891,6 +2627,41 @@
   {
     "trilha": "enem",
     "disciplina": "sociologia",
+    "tema": "trabalho-e-desigualdade",
+    "frente": "O que é mobilidade social?",
+    "verso": "A mudança de posição de uma pessoa ou grupo na estrutura social."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "trabalho-e-desigualdade",
+    "frente": "Qual é a diferença entre casta, estamento e classe?",
+    "verso": "A casta é fechada pelo nascimento. O estamento se baseia em honra e privilégio. A classe, na economia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "trabalho-e-desigualdade",
+    "frente": "O que é trabalho análogo à escravidão?",
+    "verso": "O que envolve trabalho forçado, jornada exaustiva, condição degradante ou servidão por dívida."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "trabalho-e-desigualdade",
+    "frente": "O que é precarização do trabalho?",
+    "verso": "A perda de direitos, estabilidade e proteção do trabalhador."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "trabalho-e-desigualdade",
+    "frente": "O que é o taylorismo?",
+    "verso": "O controle do tempo e dos movimentos, com separação entre quem planeja e quem executa."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
     "tema": "cultura-e-identidade",
     "frente": "O que é etnocentrismo?",
     "verso": "Julgar outras culturas pelos valores da própria."
@@ -901,6 +2672,41 @@
     "tema": "cultura-e-identidade",
     "frente": "O que é relativismo cultural?",
     "verso": "Entender cada cultura a partir de seus próprios valores."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cultura-e-identidade",
+    "frente": "O que é identidade cultural?",
+    "verso": "O sentimento de pertencer a um grupo por valores, língua, memória e costumes comuns."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cultura-e-identidade",
+    "frente": "O que é aculturação?",
+    "verso": "A mudança cultural causada pelo contato entre grupos, muitas vezes em relação desigual."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cultura-e-identidade",
+    "frente": "O que é socialização primária e secundária?",
+    "verso": "A primária ocorre na infância, em geral na família. A secundária, na escola, no trabalho e em outros grupos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cultura-e-identidade",
+    "frente": "O que é capital cultural para Bourdieu?",
+    "verso": "Conhecimentos, gostos e diplomas herdados ou adquiridos, que dão vantagem social."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cultura-e-identidade",
+    "frente": "O que é apropriação cultural?",
+    "verso": "O uso de elementos de um grupo discriminado sem reconhecimento ou respeito ao seu significado."
   },
   {
     "trilha": "enem",
@@ -919,6 +2725,41 @@
   {
     "trilha": "enem",
     "disciplina": "sociologia",
+    "tema": "raca-genero-e-minorias",
+    "frente": "O que é o mito da democracia racial?",
+    "verso": "A ideia falsa de que não há racismo no Brasil por causa da miscigenação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "raca-genero-e-minorias",
+    "frente": "Qual é a diferença entre sexo e gênero?",
+    "verso": "Sexo se refere ao corpo. Gênero, aos papéis e significados construídos pela sociedade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "raca-genero-e-minorias",
+    "frente": "O que é interseccionalidade?",
+    "verso": "A combinação de opressões, como as de raça, gênero e classe, na mesma pessoa."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "raca-genero-e-minorias",
+    "frente": "O que é dupla jornada?",
+    "verso": "O trabalho remunerado somado ao doméstico, que recai mais sobre as mulheres."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "raca-genero-e-minorias",
+    "frente": "O que é a Lei Maria da Penha?",
+    "verso": "A lei de 2006 que previne e combate a violência doméstica e familiar contra a mulher."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
     "tema": "cidadania-direitos-e-movimentos-sociais",
     "frente": "Quais são os três tipos de direitos de cidadania segundo Marshall?",
     "verso": "Civis, políticos e sociais."
@@ -929,6 +2770,41 @@
     "tema": "cidadania-direitos-e-movimentos-sociais",
     "frente": "O que são ações afirmativas?",
     "verso": "Políticas para corrigir desigualdades históricas, como as cotas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cidadania-direitos-e-movimentos-sociais",
+    "frente": "O que são movimentos sociais?",
+    "verso": "Ações coletivas organizadas para conquistar direitos ou mudar a sociedade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cidadania-direitos-e-movimentos-sociais",
+    "frente": "Qual é a diferença entre igualdade formal e material?",
+    "verso": "A formal é a igualdade perante a lei. A material busca condições reais iguais."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cidadania-direitos-e-movimentos-sociais",
+    "frente": "O que é democracia participativa?",
+    "verso": "A que permite ao cidadão decidir diretamente, como em plebiscitos e orçamentos participativos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cidadania-direitos-e-movimentos-sociais",
+    "frente": "O que garantem os direitos sociais?",
+    "verso": "Condições de vida digna, como educação, saúde, trabalho e moradia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "cidadania-direitos-e-movimentos-sociais",
+    "frente": "O que é minoria no sentido sociológico?",
+    "verso": "Grupo com menos poder e mais discriminação, mesmo que seja maioria em número."
   },
   {
     "trilha": "enem",
@@ -947,6 +2823,34 @@
   {
     "trilha": "enem",
     "disciplina": "sociologia",
+    "tema": "poder-politica-e-estado",
+    "frente": "O que Weber diz do Estado e da violência?",
+    "verso": "Que o Estado reivindica o monopólio do uso legítimo da força em um território."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "poder-politica-e-estado",
+    "frente": "O que é clientelismo?",
+    "verso": "A troca de favores e bens públicos por apoio político ou voto."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "poder-politica-e-estado",
+    "frente": "O que é Estado de bem-estar social?",
+    "verso": "O que garante serviços e proteção social, como saúde, educação e previdência."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "poder-politica-e-estado",
+    "frente": "O que defende o neoliberalismo?",
+    "verso": "Estado menor na economia, privatizações e livre mercado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
     "tema": "midia-consumo-e-tecnologia",
     "frente": "O que é indústria cultural?",
     "verso": "A produção de cultura como mercadoria padronizada. É conceito de Adorno e Horkheimer."
@@ -957,6 +2861,27 @@
     "tema": "midia-consumo-e-tecnologia",
     "frente": "O que são bolhas digitais?",
     "verso": "Ambientes em que os algoritmos mostram só conteúdo parecido com o que a pessoa já pensa."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "midia-consumo-e-tecnologia",
+    "frente": "O que é sociedade de consumo?",
+    "verso": "Aquela em que consumir define status e identidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "midia-consumo-e-tecnologia",
+    "frente": "O que é modernidade líquida para Bauman?",
+    "verso": "A época de relações, empregos e valores instáveis e passageiros."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "sociologia",
+    "tema": "midia-consumo-e-tecnologia",
+    "frente": "O que é exclusão digital?",
+    "verso": "A falta de acesso à internet, a equipamentos ou ao conhecimento para usá-los."
   },
   {
     "trilha": "enem",
@@ -982,6 +2907,34 @@
   {
     "trilha": "enem",
     "disciplina": "biologia",
+    "tema": "ecologia-cadeias-ciclos-e-relacoes",
+    "frente": "Qual é a diferença entre produtor, consumidor e decompositor?",
+    "verso": "O produtor faz o próprio alimento. O consumidor come outros seres. O decompositor recicla a matéria."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "ecologia-cadeias-ciclos-e-relacoes",
+    "frente": "Qual é a diferença entre habitat e nicho ecológico?",
+    "verso": "Habitat é onde a espécie vive. Nicho é o papel dela no ambiente."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "ecologia-cadeias-ciclos-e-relacoes",
+    "frente": "O que é sucessão ecológica?",
+    "verso": "A mudança gradual das comunidades de um lugar até uma comunidade estável."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "ecologia-cadeias-ciclos-e-relacoes",
+    "frente": "Como o carbono volta para a atmosfera?",
+    "verso": "Pela respiração, pela decomposição e pela queima de matéria orgânica e combustíveis."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
     "tema": "impactos-ambientais-e-conservacao",
     "frente": "O que é eutrofização?",
     "verso": "O excesso de nutrientes na água, que causa explosão de algas, falta de oxigênio e morte de peixes."
@@ -992,6 +2945,34 @@
     "tema": "impactos-ambientais-e-conservacao",
     "frente": "O que é bioacumulação ao longo da cadeia?",
     "verso": "O aumento da concentração de uma substância tóxica nos níveis tróficos mais altos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "impactos-ambientais-e-conservacao",
+    "frente": "O que é espécie invasora?",
+    "verso": "A que é levada a outro ambiente, se espalha e prejudica as nativas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "impactos-ambientais-e-conservacao",
+    "frente": "O que é biorremediação?",
+    "verso": "O uso de seres vivos, como bactérias e plantas, para limpar ambientes poluídos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "impactos-ambientais-e-conservacao",
+    "frente": "Para que servem os corredores ecológicos?",
+    "verso": "Para ligar fragmentos de mata e permitir a circulação de animais e a troca de genes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "impactos-ambientais-e-conservacao",
+    "frente": "O que é controle biológico?",
+    "verso": "O uso de um inimigo natural para reduzir uma praga, no lugar de agrotóxicos."
   },
   {
     "trilha": "enem",
@@ -1010,6 +2991,41 @@
   {
     "trilha": "enem",
     "disciplina": "biologia",
+    "tema": "celula-e-metabolismo",
+    "frente": "Qual é a diferença entre célula procarionte e eucarionte?",
+    "verso": "A procarionte não tem núcleo organizado. A eucarionte tem núcleo e organelas com membrana."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "celula-e-metabolismo",
+    "frente": "O que faz o ribossomo?",
+    "verso": "Produz proteínas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "celula-e-metabolismo",
+    "frente": "Qual é a diferença entre mitose e meiose?",
+    "verso": "A mitose gera duas células iguais. A meiose gera quatro, com metade dos cromossomos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "celula-e-metabolismo",
+    "frente": "O que diferencia transporte ativo de passivo?",
+    "verso": "O ativo gasta energia e vai contra o gradiente. O passivo não gasta."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "celula-e-metabolismo",
+    "frente": "O que é fermentação?",
+    "verso": "A obtenção de energia sem oxigênio, que gera álcool ou ácido lático."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
     "tema": "bioquimica-e-biologia-molecular",
     "frente": "Qual é a diferença entre transcrição e tradução?",
     "verso": "A transcrição faz RNA a partir do DNA. A tradução faz proteína a partir do RNA."
@@ -1020,6 +3036,34 @@
     "tema": "bioquimica-e-biologia-molecular",
     "frente": "Como a temperatura afeta as enzimas?",
     "verso": "A atividade sobe até um ponto ótimo. Calor demais desnatura a enzima."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "bioquimica-e-biologia-molecular",
+    "frente": "Quais bases nitrogenadas se pareiam no DNA?",
+    "verso": "Adenina com timina e citosina com guanina."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "bioquimica-e-biologia-molecular",
+    "frente": "O que é um códon?",
+    "verso": "Uma sequência de três bases do RNA mensageiro que corresponde a um aminoácido ou à parada."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "bioquimica-e-biologia-molecular",
+    "frente": "Qual é a função dos carboidratos e a dos lipídios?",
+    "verso": "Carboidratos são a fonte rápida de energia. Lipídios são reserva e formam membranas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "bioquimica-e-biologia-molecular",
+    "frente": "O que é desnaturação de proteína?",
+    "verso": "A perda da forma e da função, por calor ou mudança de pH, por exemplo."
   },
   {
     "trilha": "enem",
@@ -1038,6 +3082,34 @@
   {
     "trilha": "enem",
     "disciplina": "biologia",
+    "tema": "genetica",
+    "frente": "Qual é a diferença entre genótipo e fenótipo?",
+    "verso": "Genótipo é o conjunto de genes. Fenótipo é a característica que aparece, com influência do ambiente."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "genetica",
+    "frente": "Que tipo sanguíneo é doador universal de hemácias e qual é o receptor?",
+    "verso": "O negativo é o doador. AB positivo é o receptor."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "genetica",
+    "frente": "O que é codominância?",
+    "verso": "Os dois alelos se expressam ao mesmo tempo, como no sangue AB."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "genetica",
+    "frente": "Como duas pessoas sem uma doença recessiva têm um filho doente?",
+    "verso": "Quando ambas são portadoras (Aa). A chance é de 25% a cada filho."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
     "tema": "biotecnologia",
     "frente": "O que é um organismo transgênico?",
     "verso": "O que recebeu gene de outra espécie."
@@ -1048,6 +3120,34 @@
     "tema": "biotecnologia",
     "frente": "O que faz a técnica CRISPR?",
     "verso": "Corta e edita trechos específicos do DNA."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "biotecnologia",
+    "frente": "O que é clonagem reprodutiva?",
+    "verso": "A criação de um ser geneticamente igual a outro, como a ovelha Dolly."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "biotecnologia",
+    "frente": "Para que serve o teste de DNA por eletroforese?",
+    "verso": "Para comparar fragmentos de DNA, em paternidade e investigação criminal."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "biotecnologia",
+    "frente": "O que são células-tronco?",
+    "verso": "Células capazes de se dividir e de originar outros tipos de célula."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "biotecnologia",
+    "frente": "Como bactérias produzem insulina humana?",
+    "verso": "Recebem o gene humano da insulina e passam a fabricá-la."
   },
   {
     "trilha": "enem",
@@ -1066,6 +3166,34 @@
   {
     "trilha": "enem",
     "disciplina": "biologia",
+    "tema": "evolucao",
+    "frente": "Qual é a diferença entre órgãos homólogos e análogos?",
+    "verso": "Homólogos têm a mesma origem. Análogos têm a mesma função e origens diferentes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "evolucao",
+    "frente": "O que é especiação?",
+    "verso": "A formação de novas espécies, em geral após isolamento geográfico e reprodutivo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "evolucao",
+    "frente": "De onde vem a variação genética?",
+    "verso": "Das mutações e da recombinação na reprodução sexuada."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "evolucao",
+    "frente": "O que é evolução convergente?",
+    "verso": "Espécies distantes ficam parecidas por viverem em ambientes semelhantes, como golfinho e tubarão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
     "tema": "corpo-humano",
     "frente": "O que faz a insulina?",
     "verso": "Reduz a glicose no sangue, ajudando sua entrada nas células."
@@ -1076,6 +3204,41 @@
     "tema": "corpo-humano",
     "frente": "Onde ocorrem as trocas gasosas no pulmão?",
     "verso": "Nos alvéolos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "corpo-humano",
+    "frente": "Onde ocorre a maior parte da absorção dos nutrientes?",
+    "verso": "No intestino delgado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "corpo-humano",
+    "frente": "Qual é a função dos rins?",
+    "verso": "Filtrar o sangue, eliminar resíduos e controlar a água e os sais do corpo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "corpo-humano",
+    "frente": "Qual é a diferença entre artérias e veias?",
+    "verso": "Artérias levam sangue do coração. Veias o trazem de volta."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "corpo-humano",
+    "frente": "O que acontece na ovulação?",
+    "verso": "O ovário libera o ovócito, que pode ser fecundado na tuba uterina."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "corpo-humano",
+    "frente": "O que faz a hemoglobina?",
+    "verso": "Transporta oxigênio no sangue, dentro das hemácias."
   },
   {
     "trilha": "enem",
@@ -1101,6 +3264,41 @@
   {
     "trilha": "enem",
     "disciplina": "biologia",
+    "tema": "doencas-imunidade-e-saude-publica",
+    "frente": "Que doenças são causadas por protozoários?",
+    "verso": "Malária, doença de Chagas, leishmaniose, giardíase e amebíase, por exemplo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "doencas-imunidade-e-saude-publica",
+    "frente": "Como ocorre a transmissão da doença de Chagas pelo barbeiro?",
+    "verso": "Pelas fezes do inseto em contato com a pele ferida ou mucosas, ou por alimento contaminado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "doencas-imunidade-e-saude-publica",
+    "frente": "O que é resistência bacteriana?",
+    "verso": "A sobrevivência de bactérias ao antibiótico, favorecida pelo uso incorreto do remédio."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "doencas-imunidade-e-saude-publica",
+    "frente": "O que é imunidade coletiva?",
+    "verso": "A proteção indireta que surge quando muita gente está imunizada e a doença circula menos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "doencas-imunidade-e-saude-publica",
+    "frente": "Qual é a diferença entre endemia, epidemia e pandemia?",
+    "verso": "Endemia é constante em uma região. Epidemia é um aumento acima do esperado. Pandemia atinge vários continentes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
     "tema": "botanica",
     "frente": "Qual é a função do xilema e do floema?",
     "verso": "O xilema leva água e sais minerais. O floema leva açúcares."
@@ -1115,9 +3313,58 @@
   {
     "trilha": "enem",
     "disciplina": "biologia",
+    "tema": "botanica",
+    "frente": "Quais são os quatro grandes grupos de plantas?",
+    "verso": "Briófitas, pteridófitas, gimnospermas e angiospermas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "botanica",
+    "frente": "O que só as angiospermas têm?",
+    "verso": "Flores e frutos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "botanica",
+    "frente": "O que fazem os estômatos?",
+    "verso": "Controlam as trocas gasosas e a perda de água nas folhas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "botanica",
+    "frente": "O que é fototropismo?",
+    "verso": "O crescimento da planta orientado pela luz, causado pela auxina."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
     "tema": "zoologia",
     "frente": "O que diferencia insetos de aracnídeos?",
     "verso": "Insetos têm três pares de patas e antenas. Aracnídeos têm quatro pares de patas e não têm antenas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "zoologia",
+    "frente": "Quais são os cinco grupos clássicos de vertebrados?",
+    "verso": "Peixes, anfíbios, répteis, aves e mamíferos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "zoologia",
+    "frente": "O que são animais ectotérmicos e endotérmicos?",
+    "verso": "Ectotérmicos dependem do calor do ambiente. Endotérmicos produzem o próprio calor."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "biologia",
+    "tema": "zoologia",
+    "frente": "Por que os anfíbios dependem da água?",
+    "verso": "Porque têm pele fina e úmida, usada na respiração, e ovos sem casca."
   },
   {
     "trilha": "enem",
@@ -1136,6 +3383,41 @@
   {
     "trilha": "enem",
     "disciplina": "fisica",
+    "tema": "cinematica",
+    "frente": "O que é aceleração?",
+    "verso": "A variação da velocidade dividida pelo tempo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "cinematica",
+    "frente": "Qual é a função horária do movimento uniforme?",
+    "verso": "s = s₀ + v·t."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "cinematica",
+    "frente": "Qual é a equação de Torricelli?",
+    "verso": "v² = v₀² + 2·a·Δs. É útil quando o tempo não é dado."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "cinematica",
+    "frente": "Sem resistência do ar, corpos mais pesados caem mais rápido?",
+    "verso": "Não. Todos caem com a mesma aceleração, cerca de 10 m/s²."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "cinematica",
+    "frente": "No gráfico da velocidade pelo tempo, o que a área representa?",
+    "verso": "O deslocamento."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
     "tema": "dinamica-e-estatica",
     "frente": "O que diz a segunda lei de Newton?",
     "verso": "A força resultante é igual à massa vezes a aceleração."
@@ -1146,6 +3428,41 @@
     "tema": "dinamica-e-estatica",
     "frente": "O que diz a lei da inércia?",
     "verso": "Sem força resultante, o corpo continua parado ou em movimento retilíneo uniforme."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "dinamica-e-estatica",
+    "frente": "O que diz a terceira lei de Newton?",
+    "verso": "A toda ação corresponde uma reação de mesma intensidade, sentido oposto e em outro corpo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "dinamica-e-estatica",
+    "frente": "Qual é a diferença entre massa e peso?",
+    "verso": "Massa é a quantidade de matéria, em kg. Peso é a força da gravidade: P = m·g, em newtons."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "dinamica-e-estatica",
+    "frente": "Como se calcula a força de atrito?",
+    "verso": "Coeficiente de atrito vezes a força normal. No atrito estático, esse é o valor máximo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "dinamica-e-estatica",
+    "frente": "O que é torque ou momento de uma força?",
+    "verso": "Força vezes a distância perpendicular ao eixo. Por isso o cabo longo facilita girar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "dinamica-e-estatica",
+    "frente": "O que a polia móvel faz?",
+    "verso": "Reduz pela metade a força necessária e dobra o comprimento de corda puxado."
   },
   {
     "trilha": "enem",
@@ -1164,6 +3481,41 @@
   {
     "trilha": "enem",
     "disciplina": "fisica",
+    "tema": "energia-trabalho-e-quantidade-de-movimento",
+    "frente": "O que é trabalho de uma força constante?",
+    "verso": "τ = F·d·cos θ. É zero quando a força é perpendicular ao deslocamento."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "energia-trabalho-e-quantidade-de-movimento",
+    "frente": "O que diz a conservação da energia mecânica?",
+    "verso": "Sem atrito e outras perdas, a soma das energias cinética e potencial é constante."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "energia-trabalho-e-quantidade-de-movimento",
+    "frente": "O que é quantidade de movimento?",
+    "verso": "Massa vezes velocidade. Conserva-se em colisões sem força externa resultante."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "energia-trabalho-e-quantidade-de-movimento",
+    "frente": "Como o airbag protege o passageiro?",
+    "verso": "Aumenta o tempo de parada e assim diminui a força média."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "energia-trabalho-e-quantidade-de-movimento",
+    "frente": "O que é rendimento de uma máquina?",
+    "verso": "Energia útil dividida pela energia total recebida."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
     "tema": "hidrostatica",
     "frente": "O que diz o princípio de Arquimedes?",
     "verso": "O corpo no fluido recebe um empuxo igual ao peso do fluido deslocado."
@@ -1174,6 +3526,34 @@
     "tema": "hidrostatica",
     "frente": "Quando um corpo flutua?",
     "verso": "Quando sua densidade é menor que a do líquido."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "hidrostatica",
+    "frente": "Como se calcula a pressão?",
+    "verso": "Força dividida pela área. Área menor, pressão maior."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "hidrostatica",
+    "frente": "Como a pressão varia com a profundidade?",
+    "verso": "Aumenta: p = p₀ + d·g·h. A cada 10 m de água, sobe cerca de 1 atm."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "hidrostatica",
+    "frente": "O que diz o princípio de Pascal?",
+    "verso": "A pressão aplicada a um líquido fechado se transmite por igual. É a base da prensa hidráulica."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "hidrostatica",
+    "frente": "Por que um navio de aço flutua?",
+    "verso": "Porque tem muito ar por dentro, e sua densidade média é menor que a da água."
   },
   {
     "trilha": "enem",
@@ -1192,6 +3572,41 @@
   {
     "trilha": "enem",
     "disciplina": "fisica",
+    "tema": "termologia-e-termodinamica",
+    "frente": "Qual é a fórmula do calor sensível?",
+    "verso": "Q = m·c·ΔT."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "termologia-e-termodinamica",
+    "frente": "O que significa ter calor específico alto?",
+    "verso": "Precisar de muito calor para mudar de temperatura, como a água."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "termologia-e-termodinamica",
+    "frente": "Como passar de Celsius para Kelvin?",
+    "verso": "Some 273."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "termologia-e-termodinamica",
+    "frente": "O que diz a primeira lei da termodinâmica?",
+    "verso": "A variação da energia interna é o calor recebido menos o trabalho feito pelo gás."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "termologia-e-termodinamica",
+    "frente": "Por que nenhuma máquina térmica tem rendimento de 100%?",
+    "verso": "Porque sempre perde parte do calor para a fonte fria. É a segunda lei da termodinâmica."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
     "tema": "optica",
     "frente": "O que é refração?",
     "verso": "A mudança de velocidade da luz ao passar de um meio para outro, em geral com desvio."
@@ -1206,6 +3621,41 @@
   {
     "trilha": "enem",
     "disciplina": "fisica",
+    "tema": "optica",
+    "frente": "O que diz a lei da reflexão?",
+    "verso": "O ângulo de incidência é igual ao de reflexão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "optica",
+    "frente": "Que espelho amplia o campo de visão?",
+    "verso": "O convexo, usado em retrovisores e lojas. A imagem é menor."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "optica",
+    "frente": "O que é reflexão total?",
+    "verso": "A luz não sai do meio mais refringente, acima do ângulo limite. É a base da fibra óptica."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "optica",
+    "frente": "Que lente corrige a hipermetropia?",
+    "verso": "A convergente."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "optica",
+    "frente": "Por que o céu é azul?",
+    "verso": "Porque a atmosfera espalha mais a luz azul que a vermelha."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
     "tema": "ondulatoria-e-acustica",
     "frente": "Qual é a equação fundamental das ondas?",
     "verso": "Velocidade é igual a comprimento de onda vezes frequência."
@@ -1216,6 +3666,34 @@
     "tema": "ondulatoria-e-acustica",
     "frente": "O que é o efeito Doppler?",
     "verso": "A mudança da frequência percebida quando fonte e observador se aproximam ou se afastam."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "ondulatoria-e-acustica",
+    "frente": "O que é ressonância?",
+    "verso": "O aumento da amplitude quando a frequência externa é igual à natural do sistema."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "ondulatoria-e-acustica",
+    "frente": "O som se propaga no vácuo?",
+    "verso": "Não. É onda mecânica e precisa de um meio material."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "ondulatoria-e-acustica",
+    "frente": "Qual é a diferença entre difração e interferência?",
+    "verso": "Difração é contornar obstáculos. Interferência é a soma de ondas que se encontram."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "ondulatoria-e-acustica",
+    "frente": "O que diferencia altura, intensidade e timbre?",
+    "verso": "Altura é grave ou agudo. Intensidade é forte ou fraco. Timbre identifica a fonte."
   },
   {
     "trilha": "enem",
@@ -1241,6 +3719,34 @@
   {
     "trilha": "enem",
     "disciplina": "fisica",
+    "tema": "eletricidade-e-circuitos",
+    "frente": "Como se calcula a potência elétrica?",
+    "verso": "P = U·i. Também vale P = U²/R e P = R·i²."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "eletricidade-e-circuitos",
+    "frente": "Como se calcula a resistência equivalente em série?",
+    "verso": "Somando as resistências. A corrente é a mesma em todas."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "eletricidade-e-circuitos",
+    "frente": "Por que as tomadas de casa são ligadas em paralelo?",
+    "verso": "Para que cada aparelho receba a mesma tensão e funcione sem depender dos outros."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "eletricidade-e-circuitos",
+    "frente": "Para que servem o fusível e o disjuntor?",
+    "verso": "Para interromper a corrente quando ela fica alta demais."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
     "tema": "eletromagnetismo",
     "frente": "O que é indução eletromagnética?",
     "verso": "A geração de corrente por variação do fluxo magnético. É a base dos geradores."
@@ -1255,6 +3761,27 @@
   {
     "trilha": "enem",
     "disciplina": "fisica",
+    "tema": "eletromagnetismo",
+    "frente": "O que acontece ao dividir um ímã ao meio?",
+    "verso": "Formam-se dois ímãs, cada um com polos norte e sul."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "eletromagnetismo",
+    "frente": "O que cria uma corrente elétrica em volta do fio?",
+    "verso": "Um campo magnético."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "eletromagnetismo",
+    "frente": "Como funciona um motor elétrico?",
+    "verso": "A força magnética sobre fios com corrente faz o eixo girar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
     "tema": "fisica-moderna-e-fontes-de-energia",
     "frente": "O que é o efeito fotoelétrico?",
     "verso": "A emissão de elétrons por um metal iluminado com frequência suficiente."
@@ -1265,6 +3792,20 @@
     "tema": "fisica-moderna-e-fontes-de-energia",
     "frente": "Qual é a diferença entre fissão e fusão nuclear?",
     "verso": "A fissão divide núcleos pesados. A fusão une núcleos leves."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "fisica-moderna-e-fontes-de-energia",
+    "frente": "O que quer dizer E = m·c²?",
+    "verso": "Que massa e energia são equivalentes: pouca massa corresponde a muita energia."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "fisica",
+    "tema": "fisica-moderna-e-fontes-de-energia",
+    "frente": "Como a usina nuclear gera eletricidade?",
+    "verso": "O calor da fissão produz vapor, que gira a turbina ligada ao gerador."
   },
   {
     "trilha": "enem",
@@ -1283,6 +3824,34 @@
   {
     "trilha": "enem",
     "disciplina": "quimica",
+    "tema": "materia-misturas-e-separacao",
+    "frente": "Qual é a diferença entre substância pura e mistura?",
+    "verso": "A pura tem composição fixa. A mistura reúne duas ou mais substâncias."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "materia-misturas-e-separacao",
+    "frente": "Qual é a diferença entre fenômeno físico e químico?",
+    "verso": "O físico não forma novas substâncias. O químico forma."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "materia-misturas-e-separacao",
+    "frente": "Para que serve a destilação fracionada?",
+    "verso": "Para separar líquidos com pontos de ebulição diferentes, como os derivados do petróleo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "materia-misturas-e-separacao",
+    "frente": "Quais são as etapas do tratamento de água?",
+    "verso": "Coagulação e floculação, decantação, filtração, desinfecção com cloro e, em geral, fluoretação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
     "tema": "atomo-tabela-periodica-e-ligacoes",
     "frente": "O que é o número atômico?",
     "verso": "O número de prótons do átomo."
@@ -1293,6 +3862,41 @@
     "tema": "atomo-tabela-periodica-e-ligacoes",
     "frente": "Qual é a diferença entre ligação iônica e covalente?",
     "verso": "Na iônica, há transferência de elétrons. Na covalente, há compartilhamento."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "atomo-tabela-periodica-e-ligacoes",
+    "frente": "O que são isótopos?",
+    "verso": "Átomos com o mesmo número de prótons e diferente número de nêutrons."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "atomo-tabela-periodica-e-ligacoes",
+    "frente": "O que propôs o modelo atômico de Bohr?",
+    "verso": "Elétrons em níveis de energia definidos, que absorvem ou emitem energia ao mudar de nível."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "atomo-tabela-periodica-e-ligacoes",
+    "frente": "Como o raio atômico varia na tabela periódica?",
+    "verso": "Aumenta de cima para baixo e da direita para a esquerda."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "atomo-tabela-periodica-e-ligacoes",
+    "frente": "O que é ligação metálica?",
+    "verso": "Átomos de metal unidos por elétrons livres, o que explica a boa condução elétrica."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "atomo-tabela-periodica-e-ligacoes",
+    "frente": "O que é ligação de hidrogênio?",
+    "verso": "Uma atração forte entre moléculas com H ligado a F, O ou N, como na água."
   },
   {
     "trilha": "enem",
@@ -1311,6 +3915,34 @@
   {
     "trilha": "enem",
     "disciplina": "quimica",
+    "tema": "reacoes-e-estequiometria",
+    "frente": "Quantas partículas há em um mol?",
+    "verso": "Cerca de 6 x 10²³."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "reacoes-e-estequiometria",
+    "frente": "O que é massa molar?",
+    "verso": "A massa de um mol da substância, em g/mol."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "reacoes-e-estequiometria",
+    "frente": "O que é rendimento de uma reação?",
+    "verso": "A quantidade obtida dividida pela quantidade máxima prevista."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "reacoes-e-estequiometria",
+    "frente": "O que diz a lei de Proust?",
+    "verso": "A proporção em massa dos elementos de uma substância é sempre a mesma."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
     "tema": "solucoes-e-concentracao",
     "frente": "Como se calcula a concentração comum?",
     "verso": "Massa do soluto dividida pelo volume da solução, em g/L."
@@ -1321,6 +3953,41 @@
     "tema": "solucoes-e-concentracao",
     "frente": "O que acontece com a concentração ao diluir uma solução?",
     "verso": "Diminui, porque aumenta o volume com a mesma quantidade de soluto."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "solucoes-e-concentracao",
+    "frente": "O que é concentração em mol/L?",
+    "verso": "A quantidade de soluto, em mols, dividida pelo volume da solução, em litros."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "solucoes-e-concentracao",
+    "frente": "O que significa 1 ppm?",
+    "verso": "Uma parte por milhão, como 1 mg de soluto em 1 kg de solução."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "solucoes-e-concentracao",
+    "frente": "O que é uma solução saturada?",
+    "verso": "A que tem a quantidade máxima de soluto dissolvida naquela temperatura."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "solucoes-e-concentracao",
+    "frente": "O que diz a fórmula da diluição?",
+    "verso": "C₁·V₁ = C₂·V₂."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "solucoes-e-concentracao",
+    "frente": "Por que o sal abaixa o ponto de congelamento da água?",
+    "verso": "Porque as partículas dissolvidas dificultam a formação do gelo. É a crioscopia."
   },
   {
     "trilha": "enem",
@@ -1339,9 +4006,65 @@
   {
     "trilha": "enem",
     "disciplina": "quimica",
+    "tema": "acidos-bases-sais-e-oxidos",
+    "frente": "O que é um ácido e o que é uma base para Arrhenius?",
+    "verso": "O ácido libera H⁺ em água. A base libera OH⁻."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "acidos-bases-sais-e-oxidos",
+    "frente": "Quantas vezes o pH 3 é mais ácido que o pH 5?",
+    "verso": "100 vezes, porque cada unidade de pH equivale a 10 vezes."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "acidos-bases-sais-e-oxidos",
+    "frente": "O que é a cal usada para corrigir o solo ácido?",
+    "verso": "Em geral calcário (CaCO₃), que neutraliza a acidez. O processo se chama calagem."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "acidos-bases-sais-e-oxidos",
+    "frente": "O que é um óxido ácido?",
+    "verso": "O que reage com água e forma ácido, como CO₂ e SO₃."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
     "tema": "termoquimica",
     "frente": "Qual é a diferença entre reação exotérmica e endotérmica?",
     "verso": "A exotérmica libera calor. A endotérmica absorve."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "termoquimica",
+    "frente": "O que é entalpia de combustão?",
+    "verso": "O calor liberado na queima completa de um mol da substância."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "termoquimica",
+    "frente": "O que diz a lei de Hess?",
+    "verso": "A variação de entalpia depende só dos estados inicial e final, e não do caminho."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "termoquimica",
+    "frente": "A quebra de ligações libera ou absorve energia?",
+    "verso": "Absorve. A formação de ligações libera."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "termoquimica",
+    "frente": "Por que o suor refresca?",
+    "verso": "Porque a evaporação absorve calor do corpo. É um processo endotérmico."
   },
   {
     "trilha": "enem",
@@ -1360,6 +4083,34 @@
   {
     "trilha": "enem",
     "disciplina": "quimica",
+    "tema": "cinetica-e-equilibrio",
+    "frente": "Por que a comida dura mais na geladeira?",
+    "verso": "Porque a temperatura baixa diminui a velocidade das reações."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "cinetica-e-equilibrio",
+    "frente": "Por que o comprimido triturado reage mais rápido?",
+    "verso": "Porque a superfície de contato é maior."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "cinetica-e-equilibrio",
+    "frente": "O que é equilíbrio químico?",
+    "verso": "O estado em que as reações direta e inversa têm a mesma velocidade."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "cinetica-e-equilibrio",
+    "frente": "O que acontece com o equilíbrio se a pressão aumenta?",
+    "verso": "Desloca-se para o lado com menos mols de gás."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
     "tema": "eletroquimica",
     "frente": "O que ocorre no ânodo e no cátodo?",
     "verso": "Oxidação no ânodo e redução no cátodo."
@@ -1374,6 +4125,34 @@
   {
     "trilha": "enem",
     "disciplina": "quimica",
+    "tema": "eletroquimica",
+    "frente": "Qual é a diferença entre oxidação e redução?",
+    "verso": "Oxidar é perder elétrons. Reduzir é ganhar."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "eletroquimica",
+    "frente": "Qual é a diferença entre pilha e eletrólise?",
+    "verso": "A pilha gera corrente com reação espontânea. A eletrólise usa corrente para forçar uma reação."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "eletroquimica",
+    "frente": "O que é galvanização?",
+    "verso": "O revestimento do ferro com zinco para evitar a ferrugem."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "eletroquimica",
+    "frente": "Que produtos a eletrólise da água forma?",
+    "verso": "Hidrogênio e oxigênio."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
     "tema": "radioatividade",
     "frente": "O que é meia-vida?",
     "verso": "O tempo para metade dos núcleos radioativos de uma amostra se desintegrar."
@@ -1384,6 +4163,27 @@
     "tema": "radioatividade",
     "frente": "Quais são as emissões alfa, beta e gama?",
     "verso": "Alfa tem dois prótons e dois nêutrons. Beta é um elétron. Gama é radiação sem massa, a mais penetrante."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "radioatividade",
+    "frente": "Depois de três meias-vidas, quanto resta da amostra?",
+    "verso": "Um oitavo, ou 12,5%."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "radioatividade",
+    "frente": "Para que serve o carbono-14?",
+    "verso": "Para datar restos de seres vivos, como ossos e madeira."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "radioatividade",
+    "frente": "Cite dois usos pacíficos da radioatividade.",
+    "verso": "Tratamento de câncer e conservação de alimentos."
   },
   {
     "trilha": "enem",
@@ -1409,6 +4209,34 @@
   {
     "trilha": "enem",
     "disciplina": "quimica",
+    "tema": "quimica-organica",
+    "frente": "Que grupo identifica os ácidos carboxílicos?",
+    "verso": "A carboxila (COOH)."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "quimica-organica",
+    "frente": "O que é um hidrocarboneto?",
+    "verso": "Composto formado só por carbono e hidrogênio, como o metano."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "quimica-organica",
+    "frente": "Como se forma um éster?",
+    "verso": "Pela reação de um ácido carboxílico com um álcool, que também gera água."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "quimica-organica",
+    "frente": "O que é um polímero?",
+    "verso": "Uma molécula muito grande, formada pela repetição de unidades menores, os monômeros."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
     "tema": "quimica-ambiental",
     "frente": "Que gás é o maior responsável pelo aquecimento global causado pelo homem?",
     "verso": "O gás carbônico, liberado sobretudo na queima de combustíveis fósseis."
@@ -1419,6 +4247,27 @@
     "tema": "quimica-ambiental",
     "frente": "O que danifica a camada de ozônio?",
     "verso": "Os CFCs, gases antes usados em refrigeração e aerossóis."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "quimica-ambiental",
+    "frente": "O que é efeito estufa?",
+    "verso": "A retenção de calor por gases da atmosfera. É natural, mas foi intensificado pelo ser humano."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "quimica-ambiental",
+    "frente": "O que o catalisador do carro faz?",
+    "verso": "Transforma gases tóxicos, como CO e NO, em outros menos nocivos, como CO₂ e N₂."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "quimica",
+    "tema": "quimica-ambiental",
+    "frente": "Por que o etanol é considerado renovável?",
+    "verso": "Porque vem de plantas, que absorvem CO₂ ao crescer. Sua produção ainda gera emissões."
   },
   {
     "trilha": "enem",
@@ -1433,6 +4282,34 @@
     "tema": "razao-proporcao-e-escala",
     "frente": "Em um mapa 1:50.000, quanto valem 4 cm?",
     "verso": "200.000 cm, ou 2 km."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "razao-proporcao-e-escala",
+    "frente": "Como dividir um valor em partes proporcionais a 2, 3 e 5?",
+    "verso": "Divida o total por 10 e multiplique o resultado por 2, 3 e 5."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "razao-proporcao-e-escala",
+    "frente": "Se 6 operários fazem uma obra em 10 dias, em quantos dias 12 fazem?",
+    "verso": "5 dias. As grandezas são inversamente proporcionais."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "razao-proporcao-e-escala",
+    "frente": "O que é densidade demográfica?",
+    "verso": "População dividida pela área, em habitantes por km²."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "razao-proporcao-e-escala",
+    "frente": "Se a escala linear é 1:100, qual é a escala das áreas?",
+    "verso": "1:10.000, porque a razão é elevada ao quadrado."
   },
   {
     "trilha": "enem",
@@ -1458,6 +4335,34 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "porcentagem-e-matematica-financeira",
+    "frente": "Como calcular um desconto de 30% de uma só vez?",
+    "verso": "Multiplique por 0,70."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "porcentagem-e-matematica-financeira",
+    "frente": "Um preço sobe 20% e depois cai 20%. Volta ao valor inicial?",
+    "verso": "Não. Fica 4% menor, porque 1,2 x 0,8 = 0,96."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "porcentagem-e-matematica-financeira",
+    "frente": "Qual é a fórmula dos juros simples?",
+    "verso": "J = C·i·t."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "porcentagem-e-matematica-financeira",
+    "frente": "Um produto custa R$ 60 com 25% de desconto. Qual era o preço?",
+    "verso": "R$ 80, porque 60 dividido por 0,75 é 80."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "operacoes-numeros-e-unidades",
     "frente": "Quantos litros há em 1 m³?",
     "verso": "1.000 litros."
@@ -1472,9 +4377,72 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "operacoes-numeros-e-unidades",
+    "frente": "O que é notação científica?",
+    "verso": "Um número entre 1 e 10, sem chegar a 10, vezes uma potência de 10, como 3,2 x 10⁵."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "operacoes-numeros-e-unidades",
+    "frente": "Quantos cm³ há em 1 litro?",
+    "verso": "1.000 cm³. E 1 mL é igual a 1 cm³."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "operacoes-numeros-e-unidades",
+    "frente": "Qual é a ordem das operações em uma expressão?",
+    "verso": "Parênteses, potências e raízes, multiplicação e divisão, soma e subtração."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "operacoes-numeros-e-unidades",
+    "frente": "Quantos segundos há em 1 hora?",
+    "verso": "3.600."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "equacoes-sistemas-e-algebra",
     "frente": "Qual é a fórmula de Bhaskara?",
     "verso": "x = (-b ± √(b² - 4ac)) / 2a."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "equacoes-sistemas-e-algebra",
+    "frente": "O que indica o discriminante Δ na equação do 2º grau?",
+    "verso": "Δ > 0: duas raízes reais. Δ = 0: uma raiz real dupla. Δ < 0: nenhuma raiz real."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "equacoes-sistemas-e-algebra",
+    "frente": "Quais são a soma e o produto das raízes de ax² + bx + c = 0?",
+    "verso": "Soma: -b/a. Produto: c/a."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "equacoes-sistemas-e-algebra",
+    "frente": "Como se desenvolve (a + b)²?",
+    "verso": "a² + 2ab + b²."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "equacoes-sistemas-e-algebra",
+    "frente": "Como se fatora a² - b²?",
+    "verso": "(a + b)(a - b)."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "equacoes-sistemas-e-algebra",
+    "frente": "O que muda ao multiplicar uma inequação por número negativo?",
+    "verso": "O sinal da desigualdade se inverte."
   },
   {
     "trilha": "enem",
@@ -1493,6 +4461,34 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "funcoes-de-1-e-2-grau",
+    "frente": "Quando a parábola tem ponto de máximo?",
+    "verso": "Quando a < 0, com concavidade para baixo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "funcoes-de-1-e-2-grau",
+    "frente": "Como achar o coeficiente angular com dois pontos?",
+    "verso": "(y₂ - y₁) dividido por (x₂ - x₁)."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "funcoes-de-1-e-2-grau",
+    "frente": "Um táxi cobra R$ 5 mais R$ 3 por km. Qual é a função?",
+    "verso": "f(x) = 3x + 5."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "funcoes-de-1-e-2-grau",
+    "frente": "O que são os zeros de uma função?",
+    "verso": "Os valores de x em que f(x) = 0, onde o gráfico corta o eixo x."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "funcoes-exponenciais-logaritmicas-e-trigonometricas",
     "frente": "Qual é a propriedade do logaritmo do produto?",
     "verso": "log(a·b) = log a + log b."
@@ -1507,6 +4503,34 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "funcoes-exponenciais-logaritmicas-e-trigonometricas",
+    "frente": "Quando a função f(x) = aˣ é crescente?",
+    "verso": "Quando a > 1. Se 0 < a < 1, é decrescente."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "funcoes-exponenciais-logaritmicas-e-trigonometricas",
+    "frente": "O que quer dizer log₂ 8 = 3?",
+    "verso": "Que 2 elevado a 3 é 8."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "funcoes-exponenciais-logaritmicas-e-trigonometricas",
+    "frente": "Como passar o expoente para fora do logaritmo?",
+    "verso": "log aⁿ = n·log a."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "funcoes-exponenciais-logaritmicas-e-trigonometricas",
+    "frente": "Em y = a + b·sen(x), com b > 0, quais são o máximo e o mínimo?",
+    "verso": "Máximo: a + b. Mínimo: a - b."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "sequencias-e-progressoes",
     "frente": "Qual é o termo geral da PA e o da PG?",
     "verso": "PA: a₁ + (n - 1)·r. PG: a₁·q^(n - 1)."
@@ -1514,9 +4538,65 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "sequencias-e-progressoes",
+    "frente": "Qual é a fórmula da soma dos termos da PA?",
+    "verso": "(a₁ + aₙ)·n / 2."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "sequencias-e-progressoes",
+    "frente": "Qual é a soma da PG infinita com razão entre -1 e 1?",
+    "verso": "a₁ / (1 - q)."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "sequencias-e-progressoes",
+    "frente": "Qual é o 20º termo da PA 3, 7, 11, ...?",
+    "verso": "79, porque 3 + 19 x 4 = 79."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "sequencias-e-progressoes",
+    "frente": "Que progressão descreve o que dobra a cada período?",
+    "verso": "Uma PG de razão 2."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "leitura-de-graficos-e-tabelas",
     "frente": "O que observar primeiro em um gráfico?",
     "verso": "O título, a unidade e a escala dos eixos, porque um eixo cortado pode exagerar diferenças."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "leitura-de-graficos-e-tabelas",
+    "frente": "Quando usar gráfico de linhas, de colunas e de setores?",
+    "verso": "Linhas, para evolução no tempo. Colunas, para comparar. Setores, para partes de um todo."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "leitura-de-graficos-e-tabelas",
+    "frente": "Em um gráfico de setores, quantos graus valem 25%?",
+    "verso": "90 graus, porque 25% de 360 é 90."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "leitura-de-graficos-e-tabelas",
+    "frente": "O que indica um trecho horizontal em um gráfico?",
+    "verso": "Que a grandeza ficou constante."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "leitura-de-graficos-e-tabelas",
+    "frente": "Como calcular o aumento percentual lido em um gráfico?",
+    "verso": "(Valor final - valor inicial) dividido pelo inicial, vezes 100."
   },
   {
     "trilha": "enem",
@@ -1535,6 +4615,34 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "estatistica",
+    "frente": "Como se calcula a média ponderada?",
+    "verso": "Some cada valor vezes seu peso e divida pela soma dos pesos."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "estatistica",
+    "frente": "Como achar a mediana com quantidade par de dados?",
+    "verso": "Ordene e tire a média dos dois valores centrais."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "estatistica",
+    "frente": "O que um valor muito alto faz com a média e a mediana?",
+    "verso": "Puxa a média para cima e quase não muda a mediana."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "estatistica",
+    "frente": "O que é variância?",
+    "verso": "A média dos quadrados dos desvios. Sua raiz é o desvio padrão."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "contagem",
     "frente": "Quando usar combinação e quando usar arranjo?",
     "verso": "Combinação, quando a ordem não importa. Arranjo, quando importa."
@@ -1549,9 +4657,65 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "contagem",
+    "frente": "Qual é a fórmula da combinação de n elementos tomados p a p?",
+    "verso": "n! / (p!·(n - p)!)."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "contagem",
+    "frente": "Quantas duplas dá para formar com 10 pessoas?",
+    "verso": "45, porque 10 x 9 dividido por 2 é 45."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "contagem",
+    "frente": "Quantos anagramas tem a palavra ARARA?",
+    "verso": "10, porque 5! dividido por 3!·2! é 10."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "contagem",
+    "frente": "Quantas senhas de 4 algarismos existem, com repetição?",
+    "verso": "10.000, ou 10⁴."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "probabilidade",
     "frente": "Como se calcula a probabilidade de dois eventos independentes ocorrerem juntos?",
     "verso": "Multiplicando as probabilidades."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "probabilidade",
+    "frente": "Como se calcula a probabilidade de um evento?",
+    "verso": "Casos favoráveis divididos pelos possíveis, se todos têm a mesma chance."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "probabilidade",
+    "frente": "Como calcular a chance de \"pelo menos um\"?",
+    "verso": "1 menos a probabilidade de nenhum."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "probabilidade",
+    "frente": "O que é probabilidade condicional?",
+    "verso": "A chance de um evento sabendo que outro ocorreu. Os casos possíveis passam a ser só os desse outro."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "probabilidade",
+    "frente": "Como se calcula a probabilidade de A ou B?",
+    "verso": "P(A) + P(B) - P(A e B)."
   },
   {
     "trilha": "enem",
@@ -1577,6 +4741,27 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "geometria-plana",
+    "frente": "Quais são as áreas do triângulo e do trapézio?",
+    "verso": "Triângulo: base x altura / 2. Trapézio: (base maior + base menor) x altura / 2."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "geometria-plana",
+    "frente": "Qual é a soma dos ângulos internos de um polígono de n lados?",
+    "verso": "(n - 2) x 180 graus."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "geometria-plana",
+    "frente": "Quais são seno, cosseno e tangente no triângulo retângulo?",
+    "verso": "Seno: oposto/hipotenusa. Cosseno: adjacente/hipotenusa. Tangente: oposto/adjacente."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "geometria-espacial",
     "frente": "Como se calcula o volume de prisma e cilindro?",
     "verso": "Área da base vezes altura."
@@ -1591,6 +4776,27 @@
   {
     "trilha": "enem",
     "disciplina": "matematica",
+    "tema": "geometria-espacial",
+    "frente": "Qual é o volume da esfera?",
+    "verso": "4πr³/3."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "geometria-espacial",
+    "frente": "Se as arestas de um cubo dobram, o que acontece com o volume?",
+    "verso": "Fica oito vezes maior."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "geometria-espacial",
+    "frente": "O que diz a relação de Euler para poliedros convexos?",
+    "verso": "Vértices - arestas + faces = 2."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
     "tema": "geometria-analitica",
     "frente": "Como se calcula a distância entre dois pontos no plano?",
     "verso": "√((x₂ - x₁)² + (y₂ - y₁)²)."
@@ -1601,5 +4807,19 @@
     "tema": "geometria-analitica",
     "frente": "Quando duas retas são perpendiculares?",
     "verso": "Quando o produto dos coeficientes angulares é -1."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "geometria-analitica",
+    "frente": "Qual é a equação da circunferência de centro (a, b) e raio r?",
+    "verso": "(x - a)² + (y - b)² = r²."
+  },
+  {
+    "trilha": "enem",
+    "disciplina": "matematica",
+    "tema": "geometria-analitica",
+    "frente": "Como se acha o ponto médio de um segmento?",
+    "verso": "Tire a média dos x e a média dos y das extremidades."
   }
 ]
