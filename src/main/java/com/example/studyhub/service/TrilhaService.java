@@ -244,7 +244,7 @@ public class TrilhaService {
                 aulaRepository.findById(chaveAula(slug, chave)).orElse(null),
                 carregarQuestoes(ids, usuario), resultados,
                 posicao + 1 < ordem.size() ? ordem.get(posicao + 1).tema().slug() : null,
-                flashcardService.contar(slug, disciplinaSlug, temaSlug, usuario));
+                flashcardService.contar(slug, disciplinaSlug, temaSlug));
     }
 
     public List<Questao> questoesParaRevisar(String slug, Usuario usuario) {
