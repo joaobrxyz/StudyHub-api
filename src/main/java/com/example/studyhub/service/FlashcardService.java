@@ -22,10 +22,12 @@ import org.springframework.web.server.ResponseStatusException;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
+import java.util.Set;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -122,6 +124,14 @@ public class FlashcardService {
                 .map(r -> catalogo.todos().get(r.getFlashcardId()))
                 .filter(Objects::nonNull) // Cartão retirado do catálogo
                 .collect(Collectors.toMap(Flashcard::trilha, c -> 1, Integer::sum));
+    }
+
+    /** Primeiro cartão de cada disciplina; se faltar, completa com os seguintes. */
+    List<FlashcardDTO> amostra(String trilha, int quantidade) {
+        List<Flashcard> cartoes = filtrar(trilha, null, null);
+        Set<String> disciplinas = new HashSet<>();
+        return Stream.concat(cartoes.stream().filter(c -> disciplinas.add(c.disciplina())), cartoes.stream())
+                .distinct().limit(quantidade).map(this::converter).toList();
     }
 
     int contar(String trilha, String disciplina, String tema) {

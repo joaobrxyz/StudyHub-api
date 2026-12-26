@@ -1,6 +1,7 @@
 package com.example.studyhub.controller;
 
 import com.example.studyhub.dto.AulaTrilhaDTO;
+import com.example.studyhub.dto.DemonstracaoDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.PlanoDoDiaDTO;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
@@ -53,6 +54,12 @@ public class TrilhaController {
     @GetMapping("/plano-do-dia")
     public ResponseEntity<List<PlanoDoDiaDTO>> planoDoDia() {
         return ResponseEntity.ok(trilhaService.planoDoDia(usuarioService.verificarAutenticacao()));
+    }
+
+    // Pública: é o que o visitante experimenta antes de criar a conta
+    @GetMapping("/{slug}/demonstracao")
+    public ResponseEntity<DemonstracaoDTO> demonstracao(@PathVariable String slug) {
+        return ResponseEntity.ok(trilhaService.demonstracao(slug));
     }
 
     @GetMapping("/{slug}")

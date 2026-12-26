@@ -1,6 +1,7 @@
 package com.example.studyhub.service;
 
 import com.example.studyhub.dto.AulaTrilhaDTO;
+import com.example.studyhub.dto.DemonstracaoDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO.TemaResumo;
 import com.example.studyhub.dto.PlanoDoDiaDTO;
@@ -56,6 +57,7 @@ public class TrilhaService {
 
     static final int QUESTOES_POR_TEMA = 10;
     private static final int TEMAS_NO_PLANO_DO_DIA = 6;
+    private static final int ITENS_NA_DEMONSTRACAO = 5;
 
     @Autowired
     private MongoTemplate mongoTemplate;
@@ -148,6 +150,24 @@ public class TrilhaService {
     private boolean concluidoHoje(List<String> ids, Map<String, HistoricoQuestoes> historico, LocalDate hoje) {
         return ids.stream().map(historico::get).anyMatch(h -> h.getTentativas() == 1
                 && h.getUltimaResolucao() != null && hoje.equals(TrilhaCalendario.dia(h.getUltimaResolucao())));
+    }
+
+    /**
+     * Uma questão e um cartão de cada uma das disciplinas que mais caem. São sempre os mesmos,
+     * para a rota pública não servir para baixar o acervo.
+     */
+    public DemonstracaoDTO demonstracao(String slug) {
+        Map<Chave, List<String>> baterias = baterias(buscarTrilha(slug));
+        Map<Disciplina, String> porDisciplina = new LinkedHashMap<>();
+        pendentes(baterias, Map.of()).forEach(c -> porDisciplina.putIfAbsent(c.disciplina(), baterias.get(c).get(0)));
+
+        // Trilha com poucas disciplinas repete algumas, com questões de outros temas
+        List<String> ids = Stream.concat(porDisciplina.values().stream(),
+                        pendentes(baterias, Map.of()).stream().map(c -> baterias.get(c).get(0)))
+                .distinct().limit(ITENS_NA_DEMONSTRACAO).toList();
+        List<Questao> questoes = carregarQuestoes(ids);
+        ocultarResolucao(questoes);
+        return new DemonstracaoDTO(questoes, flashcardService.amostra(slug, ITENS_NA_DEMONSTRACAO));
     }
 
     public TrilhaDTO resumo(String slug, Usuario usuario) {
@@ -427,17 +447,23 @@ public class TrilhaService {
     }
 
     private List<Questao> carregarQuestoes(List<String> ids, Usuario usuario) {
+        List<Questao> questoes = carregarQuestoes(ids);
+        if (!usuario.isPremium()) ocultarResolucao(questoes);
+        return questoes;
+    }
+
+    private List<Questao> carregarQuestoes(List<String> ids) {
         Map<String, Questao> porId = questaoRepository.findAllById(ids).stream()
                 .collect(Collectors.toMap(Questao::getId, q -> q));
-        List<Questao> questoes = ids.stream().map(porId::get).filter(q -> q != null).toList();
-        if (!usuario.isPremium()) {
-            // A resolução é Premium: não sai do servidor para quem não assina.
-            questoes.forEach(q -> {
-                q.setResolucaoTexto(null);
-                q.setResolucaoVideoId(null);
-            });
-        }
-        return questoes;
+        return ids.stream().map(porId::get).filter(Objects::nonNull).toList();
+    }
+
+    // A resolução é Premium: não sai do servidor para quem não assina
+    private void ocultarResolucao(List<Questao> questoes) {
+        questoes.forEach(q -> {
+            q.setResolucaoTexto(null);
+            q.setResolucaoVideoId(null);
+        });
     }
 
     private boolean acertou(HistoricoQuestoes historico) {
