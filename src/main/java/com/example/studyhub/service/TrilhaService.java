@@ -81,7 +81,7 @@ public class TrilhaService {
     // Guarda só os ids por tema: classificar o acervo a cada acesso seria caro na instância atual.
     // "acervo" tem todas as questões de cada disciplina; "ids", só as que entram nos temas.
     private record Baterias(Map<Chave, List<String>> ids, Map<Disciplina, List<String>> acervo,
-                            Set<String> comImagem) {}
+                            Set<String> comImagem, Set<String> comResolucao) {}
 
     private record Chave(Disciplina disciplina, Tema tema) {}
 
@@ -156,7 +156,8 @@ public class TrilhaService {
 
     /**
      * Questões e cartões de disciplinas variadas, para a página de quem não tem conta. São sempre os
-     * mesmos, para a rota pública não servir para baixar o acervo.
+     * mesmos, para a rota pública não servir para baixar o acervo. Por isso a resolução, que é Premium,
+     * pode ir junto.
      */
     public DemonstracaoDTO demonstracao(String slug) {
         Baterias baterias = carregarBaterias(buscarTrilha(slug));
@@ -165,18 +166,18 @@ public class TrilhaService {
 
         // Uma questão por disciplina; trilha com poucas disciplinas completa com outros temas
         List<String> ids = Stream.concat(
-                        disciplinas.stream().flatMap(d -> semImagem(baterias, temas, d).limit(1)),
-                        disciplinas.stream().flatMap(d -> semImagem(baterias, temas, d)))
+                        disciplinas.stream().flatMap(d -> paraVisitantes(baterias, temas, d).limit(1)),
+                        disciplinas.stream().flatMap(d -> paraVisitantes(baterias, temas, d)))
                 .distinct().limit(ITENS_NA_DEMONSTRACAO).toList();
-        List<Questao> questoes = carregarQuestoes(ids);
-        ocultarResolucao(questoes);
-        return new DemonstracaoDTO(questoes, flashcardService.amostra(
+        return new DemonstracaoDTO(carregarQuestoes(ids), flashcardService.amostra(
                 slug, variar(buscarTrilha(slug).disciplinas()), ITENS_NA_DEMONSTRACAO));
     }
 
-    private Stream<String> semImagem(Baterias baterias, List<Chave> temas, Disciplina disciplina) {
+    /** Questões sem imagem da disciplina, primeiro as que têm resolução. */
+    private Stream<String> paraVisitantes(Baterias baterias, List<Chave> temas, Disciplina disciplina) {
         return temas.stream().filter(c -> c.disciplina() == disciplina)
-                .flatMap(c -> baterias.ids().get(c).stream()).filter(id -> !baterias.comImagem().contains(id));
+                .flatMap(c -> baterias.ids().get(c).stream()).filter(id -> !baterias.comImagem().contains(id))
+                .sorted(Comparator.comparing(id -> !baterias.comResolucao().contains(id)));
     }
 
     /** Uma disciplina de cada grupo primeiro, como as áreas do ENEM; depois as outras, na mesma ordem. */
@@ -407,7 +408,13 @@ public class TrilhaService {
         Set<String> comImagem = questoes.stream()
                 .filter(q -> q.getEnunciado() != null && q.getEnunciado().contains("!["))
                 .map(Questao::getId).collect(Collectors.toSet());
-        return new Baterias(ordenadas, acervo, comImagem);
+        // Só os ids: trazer o texto das resoluções pesaria na memória
+        Query resolvidas = new Query(Criteria.where("instituicao").in(trilha.instituicoes())
+                .and("resolucaoTexto").nin(null, ""));
+        resolvidas.fields().include("id");
+        Set<String> comResolucao = mongoTemplate.find(resolvidas, Questao.class).stream()
+                .map(Questao::getId).collect(Collectors.toSet());
+        return new Baterias(ordenadas, acervo, comImagem, comResolucao);
     }
 
     private Map<Chave, List<String>> baterias(Trilha trilha) {
