@@ -1,7 +1,5 @@
 package com.example.studyhub.service;
 
-import java.util.Optional;
-
 import com.example.studyhub.dto.UpdateUserDTO;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -12,6 +10,7 @@ import org.springframework.stereotype.Service;
 
 import com.example.studyhub.model.Usuario;
 import com.example.studyhub.repository.UsuarioRepository;
+import com.example.studyhub.security.UsuarioAutenticado;
 import org.springframework.web.server.ResponseStatusException;
 
 @Service
@@ -29,21 +28,9 @@ public class UsuarioService {
             throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Acesso não autorizado. É necessário estar logado.");
         }
 
-        // 2. BUSCA O USUÁRIO NO BANCO DE DADOS
-        String usuarioEmail = authentication.getName();
-
-        // Declara a variável Usuario fora do bloco IF para que possa ser retornada.
-        Optional<Usuario> usuarioOpt = buscarPorEmail(usuarioEmail);
-
-        // 3. VERIFICA SE O USUÁRIO EXISTE (401/404)
-        if (usuarioOpt.isEmpty()){
-            // Se o token é válido, mas o usuário não está no DB (foi deletado),
-            // isso indica uma sessão inválida.
-            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Sessão inválida. Usuário não encontrado.");
-        }
-
-        // Retorna o usuário encontrado
-        return usuarioOpt.get();
+        // 2. O filtro do JWT já leu o usuário do banco nesta requisição
+        if (authentication.getPrincipal() instanceof UsuarioAutenticado autenticado) return autenticado.getUsuario();
+        throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Sessão inválida. Usuário não encontrado.");
     }
 
     public Usuario verificarPermissaoAdmin() {
@@ -69,16 +56,9 @@ public class UsuarioService {
     /** Resolução é recurso Premium. O admin também vê, para revisar o conteúdo. */
     public boolean podeVerResolucao() {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
-        if (authentication == null || authentication instanceof AnonymousAuthenticationToken) return false;
-
-        return buscarPorEmail(authentication.getName())
-                .map(u -> u.isPremium() || "ADMIN".equalsIgnoreCase(u.getRole()))
-                .orElse(false);
-    }
-
-    // Buscar usuário por e-mail
-    public Optional<Usuario> buscarPorEmail(String email) {
-        return repository.findByEmail(email);
+        return authentication != null && authentication.getPrincipal() instanceof UsuarioAutenticado autenticado
+                && (autenticado.getUsuario().isPremium()
+                || "ADMIN".equalsIgnoreCase(autenticado.getUsuario().getRole()));
     }
 
     public void deletarUsuario(String id) {
