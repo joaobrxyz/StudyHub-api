@@ -1696,7 +1696,7 @@
     "disciplina": "direito-tributario",
     "tema": "suspensao-extincao-e-exclusao-do-credito",
     "frente": "O que suspende a exigibilidade do crédito tributário?",
-    "verso": "Moratória, depósito integral, reclamações e recursos administrativos, liminar ou tutela antecipada e parcelamento.",
+    "verso": "Moratória, depósito integral, impugnações e recursos administrativos, liminar ou tutela provisória e parcelamento. A LC 236/2026 incluiu outras, como transação, mediação e seguro-garantia aceito na execução.",
     "fonte": "CTN, art. 151"
   },
   {
@@ -1959,8 +1959,8 @@
     "disciplina": "direito-ambiental",
     "tema": "licenciamento-ambiental",
     "frente": "Quais são as três licenças do licenciamento trifásico?",
-    "verso": "Licença prévia, de instalação e de operação.",
-    "fonte": "Resolução Conama 237/1997, art. 8º"
+    "verso": "Licença prévia, de instalação e de operação. A Lei 15.190/2025 também prevê outras, como a licença única e a por adesão e compromisso.",
+    "fonte": "Lei 15.190/2025"
   },
   {
     "trilha": "oab",
@@ -2712,6 +2712,14 @@
     "frente": "O que é o IRDR?",
     "verso": "O incidente que fixa tese quando há processos repetidos sobre a mesma questão de direito e risco à isonomia.",
     "fonte": "CPC, art. 976"
+  },
+  {
+    "trilha": "oab",
+    "disciplina": "processo-civil",
+    "tema": "recursos-e-precedentes",
+    "frente": "O que o recurso especial precisa demonstrar, além dos requisitos gerais?",
+    "verso": "A relevância da questão de direito federal infraconstitucional. Sem ela, o STJ não conhece do recurso.",
+    "fonte": "CPC, art. 1.035-A, incluído pela Lei 15.484/2026"
   },
   {
     "trilha": "oab",
