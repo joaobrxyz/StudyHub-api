@@ -22,12 +22,10 @@ import org.springframework.web.server.ResponseStatusException;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
-import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
-import java.util.Set;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -126,11 +124,11 @@ public class FlashcardService {
                 .collect(Collectors.toMap(Flashcard::trilha, c -> 1, Integer::sum));
     }
 
-    /** Primeiro cartão de cada disciplina; se faltar, completa com os seguintes. */
-    List<FlashcardDTO> amostra(String trilha, int quantidade) {
-        List<Flashcard> cartoes = filtrar(trilha, null, null);
-        Set<String> disciplinas = new HashSet<>();
-        return Stream.concat(cartoes.stream().filter(c -> disciplinas.add(c.disciplina())), cartoes.stream())
+    /** Primeiro cartão de cada disciplina, na ordem dada; se faltar, completa com os seguintes. */
+    List<FlashcardDTO> amostra(String trilha, List<Disciplina> disciplinas, int quantidade) {
+        return Stream.concat(
+                        disciplinas.stream().flatMap(d -> filtrar(trilha, d.slug(), null).stream().limit(1)),
+                        filtrar(trilha, null, null).stream())
                 .distinct().limit(quantidade).map(this::converter).toList();
     }
 
