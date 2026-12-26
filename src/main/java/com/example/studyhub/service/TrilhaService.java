@@ -30,13 +30,11 @@ import org.springframework.data.mongodb.core.MongoTemplate;
 import org.springframework.data.mongodb.core.query.Criteria;
 import org.springframework.data.mongodb.core.query.Query;
 import org.springframework.http.HttpStatus;
+import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
-import java.time.Duration;
-import java.time.Instant;
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -49,6 +47,7 @@ import java.util.Objects;
 import java.util.Random;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.TimeUnit;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -57,7 +56,6 @@ public class TrilhaService {
 
     static final int QUESTOES_POR_TEMA = 10;
     private static final int TEMAS_NO_PLANO_DO_DIA = 6;
-    private static final Duration VALIDADE_CACHE = Duration.ofHours(1);
 
     @Autowired
     private MongoTemplate mongoTemplate;
@@ -79,7 +77,7 @@ public class TrilhaService {
 
     // Guarda só os ids por tema: classificar o acervo a cada acesso seria caro na instância atual.
     // "acervo" tem todas as questões de cada disciplina; "ids", só as que entram nos temas.
-    private record Baterias(Map<Chave, List<String>> ids, Map<Disciplina, List<String>> acervo, Instant expiraEm) {}
+    private record Baterias(Map<Chave, List<String>> ids, Map<Disciplina, List<String>> acervo) {}
 
     private record Chave(Disciplina disciplina, Tema tema) {}
 
@@ -97,36 +95,29 @@ public class TrilhaService {
     }
 
     /**
-     * Plano de hoje nas trilhas com prova marcada, da mais próxima para a mais distante. Sem nenhuma,
-     * usa a trilha em que o aluno respondeu por último; quem nunca respondeu recebe a lista vazia.
+     * Plano de hoje nas trilhas em que o aluno marcou a data da prova, da mais próxima para a mais
+     * distante. Sem data futura marcada, a lista vem vazia.
      */
     public List<PlanoDoDiaDTO> planoDoDia(Usuario usuario) {
         LocalDate hoje = TrilhaCalendario.hoje();
-        List<PlanoDoDiaDTO> comProva = new ArrayList<>();
-        PlanoDoDiaDTO recente = null;
-        LocalDateTime ultimaResposta = null;
-        Map<String, Integer> cartoes = flashcardService.paraHojePorTrilha(usuario);
+        // Uma consulta só: a maioria dos alunos tem plano em uma trilha, e as outras nem são lidas
+        Map<String, LocalDate> provas = planoRepository.findAllById(TrilhaCatalogo.todas().stream()
+                        .map(t -> PlanoTrilha.chave(usuario.getId(), t.slug())).toList()).stream()
+                .filter(p -> p.getDataProva() != null && p.getDataProva().isAfter(hoje))
+                .collect(Collectors.toMap(PlanoTrilha::getId, PlanoTrilha::getDataProva));
+        if (provas.isEmpty()) return List.of();
 
+        Map<String, Integer> cartoes = flashcardService.paraHojePorTrilha(usuario);
+        List<PlanoDoDiaDTO> planos = new ArrayList<>();
         for (Trilha trilha : TrilhaCatalogo.todas()) {
+            LocalDate prova = provas.get(PlanoTrilha.chave(usuario.getId(), trilha.slug()));
+            if (prova == null) continue;
             Map<Chave, List<String>> baterias = baterias(trilha);
             if (baterias.isEmpty()) continue;
-            Map<String, HistoricoQuestoes> historico = historico(usuario, baterias.values());
-            LocalDate prova = dataProva(trilha.slug(), usuario);
-
-            if (prova != null && prova.isAfter(hoje)) {
-                comProva.add(planoDoDia(trilha, baterias, historico, cartoes, hoje, prova));
-                continue;
-            }
-            LocalDateTime ultima = historico.values().stream().map(HistoricoQuestoes::getUltimaResolucao)
-                    .filter(Objects::nonNull).max(Comparator.naturalOrder()).orElse(null);
-            if (ultima != null && (ultimaResposta == null || ultima.isAfter(ultimaResposta))) {
-                ultimaResposta = ultima;
-                recente = planoDoDia(trilha, baterias, historico, cartoes, hoje, null);
-            }
+            planos.add(planoDoDia(trilha, baterias, historico(usuario, baterias.values()), cartoes, hoje, prova));
         }
-        if (comProva.isEmpty()) return recente == null ? List.of() : List.of(recente);
-        comProva.sort(Comparator.comparing(PlanoDoDiaDTO::dataProva));
-        return comProva;
+        planos.sort(Comparator.comparing(PlanoDoDiaDTO::dataProva));
+        return planos;
     }
 
     private PlanoDoDiaDTO planoDoDia(Trilha trilha, Map<Chave, List<String>> baterias,
@@ -148,7 +139,7 @@ public class TrilhaService {
                 .toList();
 
         return new PlanoDoDiaDTO(trilha.slug(), prova,
-                prova == null ? null : (int) ChronoUnit.DAYS.between(hoje, prova),
+                (int) ChronoUnit.DAYS.between(hoje, prova),
                 meta, feitos.size(), idsParaRevisar(historico.values(), hoje).size(),
                 cartoes.getOrDefault(trilha.slug(), 0), temas);
     }
@@ -333,14 +324,22 @@ public class TrilhaService {
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Tema não encontrado."));
     }
 
-    /**
-     * Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora.
-     * É synchronized para dois acessos simultâneos não lerem o acervo inteiro ao mesmo tempo.
-     */
-    private synchronized Baterias carregarBaterias(Trilha trilha) {
-        Baterias atual = cache.get(trilha.slug());
-        if (atual != null && atual.expiraEm().isAfter(Instant.now())) return atual;
+    /** Prepara as trilhas quando a API inicia e a cada hora, para nenhum aluno esperar a leitura do acervo. */
+    @Scheduled(initialDelay = 5, fixedDelay = 3600, timeUnit = TimeUnit.SECONDS)
+    void atualizarCache() {
+        for (Trilha trilha : TrilhaCatalogo.todas()) {
+            if (cache.containsKey(trilha.slug())) cache.put(trilha.slug(), lerAcervo(trilha));
+            else carregarBaterias(trilha);
+        }
+    }
 
+    // computeIfAbsent faz dois acessos simultâneos à mesma trilha esperarem uma leitura só
+    private Baterias carregarBaterias(Trilha trilha) {
+        return cache.computeIfAbsent(trilha.slug(), slug -> lerAcervo(trilha));
+    }
+
+    /** Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora. */
+    private Baterias lerAcervo(Trilha trilha) {
         Query query = new Query(Criteria.where("instituicao").in(trilha.instituicoes()));
         query.fields().include("disciplina", "topicos", "enunciado", "ano");
 
@@ -369,9 +368,7 @@ public class TrilhaService {
                     .filter(encontradas::containsKey)
                     .forEach(c -> ordenadas.put(c, encontradas.get(c)));
         }
-        Baterias novas = new Baterias(ordenadas, acervo, Instant.now().plus(VALIDADE_CACHE));
-        cache.put(trilha.slug(), novas);
-        return novas;
+        return new Baterias(ordenadas, acervo);
     }
 
     private Map<Chave, List<String>> baterias(Trilha trilha) {
