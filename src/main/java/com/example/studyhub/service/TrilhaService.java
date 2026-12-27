@@ -313,6 +313,8 @@ public class TrilhaService {
         List<Questao> questoes = new ArrayList<>();
         List<ProvaDTO.Item> itens = new ArrayList<>();
         for (Questao questao : carregarQuestoes(simulado.getQuestoes(), usuario)) {
+            // Simulado gerado antes de a banca anular a questão
+            if (questao.isAnulada()) continue;
             // Questão de fora da trilha só aparece se o aluno a incluiu na mão; ela não conta para a prova.
             TrilhaCatalogo.identificarDisciplina(
                     trilha, questao.getDisciplina(), questao.getTopicos()).ifPresent(disciplina -> {
@@ -377,7 +379,7 @@ public class TrilhaService {
 
     /** Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora. */
     private Baterias lerAcervo(Trilha trilha) {
-        Query query = new Query(Criteria.where("instituicao").in(trilha.instituicoes()));
+        Query query = new Query(Criteria.where("instituicao").in(trilha.instituicoes()).and("anulada").ne(true));
         query.fields().include("disciplina", "topicos", "enunciado", "ano");
 
         // Provas mais recentes primeiro; o id desempata para a bateria não mudar entre acessos.

@@ -46,6 +46,9 @@ public class SimuladoService {
     private TrilhaService trilhaService;
 
     @Autowired
+    private QuestoesAnuladas questoesAnuladas;
+
+    @Autowired
     private MongoTemplate mongoTemplate;
 
     public Simulado gerarSimuladoAutomatico(GerarSimuladoDTO dto, Usuario usuario) {
@@ -57,6 +60,7 @@ public class SimuladoService {
         // --- 2. MONTAGEM DOS FILTROS (CRITERIA) ---
         if (dto.quantidade() > 0) {
             List<Criteria> criteriosAnd = new ArrayList<>();
+            criteriosAnd.add(Criteria.where("anulada").ne(true));
 
             // Filtro: Disciplina/Tópicos
             if (dto.disciplinas() != null && !dto.disciplinas().isEmpty()) {
@@ -110,10 +114,7 @@ public class SimuladoService {
             }
 
             // --- 4. EXECUÇÃO DA AGREGAÇÃO (SORTEIO) ---
-            Criteria matchCriteria = new Criteria();
-            if (!criteriosAnd.isEmpty()) {
-                matchCriteria.andOperator(criteriosAnd);
-            }
+            Criteria matchCriteria = new Criteria().andOperator(criteriosAnd);
 
             Aggregation aggregation = Aggregation.newAggregation(
                     Aggregation.match(matchCriteria),
@@ -320,6 +321,7 @@ public class SimuladoService {
         List<String> idsErrados = tentativaAnterior.getDetalhesRespostas().stream()
                 .filter(resposta -> !resposta.isCorreta())
                 .map(RespostaDetalhe::getQuestaoId)
+                .filter(id -> !questoesAnuladas.ids().contains(id))
                 .collect(Collectors.toList());
 
         if (idsErrados.isEmpty()) {
