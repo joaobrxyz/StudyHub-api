@@ -105,7 +105,7 @@ public class SimuladoService {
                 }
 
                 if (Boolean.TRUE.equals(dto.comResolucao())) {
-                    criteriosAnd.add(Criteria.where("resolucao").exists(true).ne(""));
+                    criteriosAnd.add(Criteria.where("resolucaoTexto").exists(true).ne(""));
                 }
 
                 if (Boolean.TRUE.equals(dto.comVideo())) {
