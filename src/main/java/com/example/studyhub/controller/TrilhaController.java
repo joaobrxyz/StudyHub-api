@@ -94,7 +94,7 @@ public class TrilhaController {
         return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("id", simulado.getId()));
     }
 
-    /** Prova real de um ano, como a amarela do 1º dia do ENEM 2026. */
+    /** Prova real, como a amarela do 1º dia do ENEM 2026. Na OAB, "ano" é o número do exame. */
     @PostMapping("/{slug}/prova-real")
     public ResponseEntity<Map<String, String>> gerarProvaReal(@PathVariable String slug,
                                                               @RequestParam int ano,
