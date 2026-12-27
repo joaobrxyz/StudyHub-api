@@ -59,6 +59,9 @@ public class QuestaoController {
             @RequestParam(required = false, defaultValue = "false") Boolean comResolucao,
             @RequestParam(required = false, defaultValue = "false") Boolean comVideo,
 
+            // Usado na publicação do site, para montar a página de cada questão
+            @RequestParam(required = false, defaultValue = "false") Boolean comAnalise,
+
             @PageableDefault(size = 20, sort = {"enunciado"}) Pageable paginacao
     ) {
         // Verificar se algum filtro premium foi acionado
@@ -102,6 +105,7 @@ public class QuestaoController {
                 usuarioId,
                 paginacao
         );
+        if (comAnalise) resultado.getContent().forEach(Questao::abrirAnalise);
         ocultarResolucoes(resultado.getContent());
         return ResponseEntity.ok(resultado);
     }
@@ -109,13 +113,22 @@ public class QuestaoController {
     // Buscar questão por ID
     @GetMapping("/{id}")
     public Questao buscarPorId(@PathVariable String id) {
-        var questao = questaoService.buscarPorId(id);
-        if (questao != null) {
-            ocultarResolucoes(List.of(questao));
-            return questao;
-        } else {
+        return paginaDaQuestao(questaoService.buscarPorId(id));
+    }
+
+    // Buscar questão pelo endereço: /questoes/enem/2026/questao-30-prova-azul
+    @GetMapping("/{instituicao}/{ano}/{nome}")
+    public Questao buscarPorSlug(@PathVariable String instituicao, @PathVariable String ano, @PathVariable String nome) {
+        return paginaDaQuestao(questaoService.buscarPorSlug(instituicao + "/" + ano + "/" + nome));
+    }
+
+    private Questao paginaDaQuestao(Questao questao) {
+        if (questao == null) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Questão não encontrada.");
         }
+        questao.abrirAnalise();
+        ocultarResolucoes(List.of(questao));
+        return questao;
     }
 
     // Deletar questão por ID

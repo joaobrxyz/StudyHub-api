@@ -1,17 +1,26 @@
 package com.example.studyhub.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import org.springframework.data.annotation.Id;
+import org.springframework.data.annotation.Transient;
 import org.springframework.data.mongodb.core.mapping.Document;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
 
 import java.util.List;
+import java.util.Map;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
 @Document(collection = "questoes")
 public class Questao {
+
+    // Precisa haver outra seção depois: sem ela, o trecho poderia ser a resolução inteira
+    private static final Pattern ANALISE = Pattern.compile(
+            "\\A\\s*#+[ \\t]*Análise[^\\n]*\\n(.+?)\\n#+[ \\t]", Pattern.DOTALL | Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
 
     @Id
     private String id;
@@ -39,6 +48,17 @@ public class Questao {
     private String resolucaoTexto;
     private String resolucaoVideoId;
     private boolean anulada;
+
+    /** Endereço da questão depois de /questoes/, como "enem/2026/questao-30-prova-azul". */
+    private String slug;
+
+    /** Número da questão em cada cor de prova. */
+    private Map<String, Integer> numeros;
+
+    /** Parte da resolução que fica aberta na página da questão. Não vai para o banco. */
+    @Transient
+    @JsonProperty(access = JsonProperty.Access.READ_ONLY)
+    private String analise;
 
     public Questao() {}
 
@@ -156,5 +176,33 @@ public class Questao {
 
     public void setEdicao(String edicao) {
         this.edicao = edicao;
+    }
+
+    public String getSlug() {
+        return slug;
+    }
+
+    public void setSlug(String slug) {
+        this.slug = slug;
+    }
+
+    public Map<String, Integer> getNumeros() {
+        return numeros;
+    }
+
+    public void setNumeros(Map<String, Integer> numeros) {
+        this.numeros = numeros;
+    }
+
+    public String getAnalise() {
+        return analise;
+    }
+
+    /** Copia a "Análise da Questão" da resolução. Só para questões com endereço próprio. */
+    public void abrirAnalise() {
+        analise = null;
+        if (slug == null || resolucaoTexto == null) return;
+        Matcher m = ANALISE.matcher(resolucaoTexto.replace("\r\n", "\n"));
+        if (m.find()) analise = m.group(1).trim();
     }
 }
