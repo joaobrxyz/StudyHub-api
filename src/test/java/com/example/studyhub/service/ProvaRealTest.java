@@ -66,4 +66,33 @@ class ProvaRealTest {
                 new ProvaReal("ENEM", 2026, "amarela", 1, "espanhol").nome());
         assertEquals("ENEM 2009, prova azul, 2º dia", new ProvaReal("ENEM", 2009, "azul", 2, "ingles").nome());
     }
+
+    @Test
+    void montaAProvaDaOab() {
+        Questao q = questao("o", "x", Map.of("branca", 30, "verde", 33));
+        Questao sem = questao("u", "x", Map.of("unica", 80));
+        ProvaReal verde = new ProvaReal("oab", 46, "verde", 1, "espanhol");
+        assertEquals("oab/46-exame/", verde.endereco());
+        assertEquals("prova", verde.formato());
+        assertEquals("46º Exame da OAB, prova verde", verde.nome());
+        assertEquals(List.of("o"), verde.questoes(List.of(sem, q)));
+        assertEquals("10º Exame da OAB", new ProvaReal("oab", 10, "unica", 1, null).nome());
+        assertEquals("enem/2026/", new ProvaReal("ENEM", 2026, "azul", 1, null).endereco());
+        assertEquals(300, TrilhaProva.buscar("oab", "prova").orElseThrow().minutos());
+    }
+
+    @Test
+    void reconheceAsMateriasDasProvasDaOab() {
+        var trilha = TrilhaCatalogo.buscar("oab").orElseThrow();
+        List<String> fora = java.util.stream.Stream.of("Ética Profissional", "Filosofia do Direito", "Direito Constitucional",
+                "Direitos Humanos", "Direito Eleitoral", "Direito Internacional", "Direito Tributário", "Direito Financeiro",
+                "Direito Administrativo", "Direito Ambiental", "Direito Civil", "Estatuto da Criança e do Adolescente",
+                "Direito do Consumidor", "Direito Empresarial", "Direito Processual Civil", "Direito Penal",
+                "Direito Processual Penal", "Direito Previdenciário", "Direito do Trabalho", "Direito Processual do Trabalho",
+                "Estatuto da OAB e Ética Profissional", "Direito da Criança e do Adolescente", "Direito Digital",
+                "Processo Civil", "Processo Penal", "Processo do Trabalho", "Direito Urbanístico",
+                "Ética Profissional e Estatuto da OAB", "ECA", "Direito Internacional Privado")
+                .filter(d -> TrilhaCatalogo.identificarDisciplina(trilha, d, List.of()).isEmpty()).toList();
+        assertEquals(List.of(), fora);
+    }
 }

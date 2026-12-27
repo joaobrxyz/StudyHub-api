@@ -222,7 +222,7 @@ final class TrilhaOab {
 
             Disciplina.de("Direito Administrativo", 5, "Lei 14.133/2021 (licitações)",
                     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
-                    List.of("administrativo"),
+                    List.of("administrativo", "urbanistico"),
                     Tema.de("Princípios e poderes administrativos", "CF, art. 37",
                             "principios", "poderes administrativos", "poder de policia", "poder disciplinar",
                             "poder hierarquico", "poder regulamentar"),
@@ -273,7 +273,7 @@ final class TrilhaOab {
 
             Disciplina.de("Direito Civil", 6, "Código Civil",
                     "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
-                    List.of("direito civil", "civil"),
+                    List.of("direito civil", "civil", "direito digital"),
                     Tema.de("Pessoas e direitos da personalidade", "CC, arts. 1º a 78",
                             "pessoa natural", "pessoas naturais", "pessoa juridica", "pessoas juridicas",
                             "personalidade", "capacidade", "curatela", "tomada de decisao apoiada", "domicilio",

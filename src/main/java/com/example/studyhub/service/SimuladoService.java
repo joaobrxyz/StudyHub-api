@@ -24,7 +24,6 @@ import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Locale;
 import java.util.Optional;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
@@ -177,10 +176,9 @@ public class SimuladoService {
 
     /** Prova real de um ano, na ordem da cor escolhida. Usa o mesmo limite mensal dos sorteados. */
     public Simulado gerarProvaReal(String trilha, int ano, String cor, int dia, String idioma, Usuario usuario) {
-        ProvaReal prova = new ProvaReal(trilha.toUpperCase(Locale.ROOT), ano, cor, dia, idioma);
+        ProvaReal prova = new ProvaReal(trilha, ano, cor, dia, idioma);
         trilhaService.buscarProva(trilha, prova.formato());
-        List<String> questoes = prova.questoes(
-                questaoRepository.findByInstituicaoAndAno(prova.instituicao(), String.valueOf(ano)));
+        List<String> questoes = prova.questoes(questaoRepository.findBySlugStartingWith(prova.endereco()));
         if (questoes.isEmpty()) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Prova não encontrada.");
         }
