@@ -38,6 +38,7 @@ public class Questao {
     private List<String> topicos;
     private String resolucaoTexto;
     private String resolucaoVideoId;
+    private boolean anulada;
 
     public Questao() {}
 
@@ -138,6 +139,15 @@ public class Questao {
 
     public void setResolucaoVideoId(String resolucaoVideoId) {
         this.resolucaoVideoId = resolucaoVideoId;
+    }
+
+    /** Anulada pela banca: continua no acervo, mas não vale acerto nem erro. */
+    public boolean isAnulada() {
+        return anulada;
+    }
+
+    public void setAnulada(boolean anulada) {
+        this.anulada = anulada;
     }
 
     public String getEdicao() {

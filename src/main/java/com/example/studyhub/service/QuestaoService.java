@@ -40,6 +40,9 @@ public class QuestaoService {
     @Autowired
     private HistoricoQuestoesService historicoService;
 
+    @Autowired
+    private QuestoesAnuladas questoesAnuladas;
+
     public List<Questao> criarQuestoes(List<Questao> questoes) {
         return repository.saveAll(questoes);
     }
@@ -214,7 +217,9 @@ public class QuestaoService {
             Questao questaoAtualizada = objectMapper.updateValue(questaoExistente, updates);
 
             // 4. Salvar e retornar
-            return repository.save(questaoAtualizada);
+            Questao salva = repository.save(questaoAtualizada);
+            if (updates.containsKey("anulada")) questoesAnuladas.recarregar();
+            return salva;
 
         } catch (JsonMappingException e) {
             // Captura erros de mapeamento (Ex: tipo de dado errado, campo desconhecido)

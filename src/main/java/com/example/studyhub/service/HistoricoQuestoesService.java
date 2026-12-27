@@ -33,7 +33,16 @@ public class HistoricoQuestoesService {
     @Autowired
     private HistoricoRepository historicoRepository;
 
+    @Autowired
+    private QuestoesAnuladas questoesAnuladas;
+
+    // Respostas a questões anuladas, mesmo as antigas, ficam fora de todas as contas
+    private Criteria respostasValidas(String usuarioId) {
+        return Criteria.where("usuarioId").is(usuarioId).and("questaoId").nin(questoesAnuladas.ids());
+    }
+
     public void registrarTentativa(String usuarioId, String questaoId, boolean acertou, List<String> topicos) {
+        if (questoesAnuladas.ids().contains(questaoId)) return;
 
         // 1. Critério: Procura pelo User + Questão
         Query query = new Query(Criteria.where("usuarioId").is(usuarioId).and("questaoId").is(questaoId));
@@ -69,13 +78,13 @@ public class HistoricoQuestoesService {
     }
 
     public long contarQuestoesResolvidas(String usuarioId) {
-        Query query = new Query(Criteria.where("usuarioId").is(usuarioId));
+        Query query = new Query(respostasValidas(usuarioId));
         return mongoTemplate.count(query, HistoricoQuestoes.class);
     }
 
     public EstatisticasGeraisDTO buscarEstatisticasGerais(String usuarioId) {
         Aggregation agg = Aggregation.newAggregation(
-                Aggregation.match(Criteria.where("usuarioId").is(usuarioId)),
+                Aggregation.match(respostasValidas(usuarioId)),
                 Aggregation.group().sum("tentativas").as("totalTentativas").sum("acertos").as("totalAcertos")
         );
 
@@ -94,7 +103,7 @@ public class HistoricoQuestoesService {
     public List<DesempenhoMateriaDTO> buscarDesempenhoPorMateria(String usuarioId) {
         Aggregation agg = Aggregation.newAggregation(
                 // 1. Filtra pelo usuário
-                Aggregation.match(Criteria.where("usuarioId").is(usuarioId)),
+                Aggregation.match(respostasValidas(usuarioId)),
 
                 // 2. Extrai a matéria
                 Aggregation.project("acertos", "erros")
@@ -144,12 +153,16 @@ public class HistoricoQuestoesService {
         // Extrai os IDs das questões
         return registrosDeErro.stream()
                 .map(HistoricoQuestoes::getQuestaoId)
+                .filter(id -> !questoesAnuladas.ids().contains(id))
                 .distinct()
                 .collect(Collectors.toList());
     }
 
-    public void registrarTentativasEmLote(String usuarioId, List<RegistrarTentativaDTO> dtos) {
-        if (dtos == null || dtos.isEmpty()) return;
+    public void registrarTentativasEmLote(String usuarioId, List<RegistrarTentativaDTO> enviadas) {
+        if (enviadas == null) return;
+        List<RegistrarTentativaDTO> dtos = enviadas.stream()
+                .filter(dto -> !questoesAnuladas.ids().contains(dto.questaoId())).toList();
+        if (dtos.isEmpty()) return;
 
         // Itera sobre o lote para aplicar os incrementos individuais de cada questão
         for (RegistrarTentativaDTO dto : dtos) {
