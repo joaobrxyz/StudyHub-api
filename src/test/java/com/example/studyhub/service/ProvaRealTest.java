@@ -1,0 +1,69 @@
+package com.example.studyhub.service;
+
+import com.example.studyhub.model.Questao;
+import org.junit.jupiter.api.Test;
+
+import java.util.List;
+import java.util.Map;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+class ProvaRealTest {
+
+    private static Questao questao(String id, String slug, Map<String, Integer> numeros) {
+        Questao q = new Questao();
+        q.setId(id);
+        q.setSlug("enem/2026/" + slug);
+        q.setNumeros(numeros);
+        return q;
+    }
+
+    private static final List<Questao> QUESTOES = List.of(
+            questao("a", "questao-6-prova-azul", Map.of("azul", 6, "amarela", 19)),
+            questao("b", "questao-7-prova-azul", Map.of("azul", 7, "amarela", 8)),
+            questao("en", "questao-1-ingles-prova-azul", Map.of("azul", 1, "amarela", 4)),
+            questao("es", "questao-1-espanhol-prova-azul", Map.of("azul", 1, "amarela", 2)),
+            questao("c", "questao-91-prova-azul", Map.of("azul", 91, "cinza", 95)));
+
+    private static List<String> ids(String cor, int dia, String idioma) {
+        return new ProvaReal("ENEM", 2026, cor, dia, idioma).questoes(QUESTOES);
+    }
+
+    @Test
+    void segueAOrdemDaCorEALinguaEscolhida() {
+        assertEquals(List.of("en", "a", "b"), ids("azul", 1, "ingles"));
+        assertEquals(List.of("es", "b", "a"), ids("amarela", 1, "espanhol"));
+        assertEquals(List.of("en", "b", "a"), ids("amarela", 1, null));
+    }
+
+    @Test
+    void separaOsDias() {
+        assertEquals(List.of("c"), ids("cinza", 2, null));
+        assertEquals(List.of(), ids("cinza", 1, null));
+        assertEquals(List.of(), ids("roxa", 1, null));
+    }
+
+    @Test
+    void deixaDeForaAsAnuladas() {
+        Questao anulada = questao("x", "questao-8-prova-azul", Map.of("azul", 8));
+        anulada.setAnulada(true);
+        assertEquals(List.of(), new ProvaReal("ENEM", 2026, "azul", 1, null).questoes(List.of(anulada)));
+    }
+
+    @Test
+    void usaOTempoDeCadaAno() {
+        assertEquals("dia-1-espanhol", new ProvaReal("ENEM", 2026, "azul", 1, "espanhol").formato());
+        assertEquals("dia-2", new ProvaReal("ENEM", 2018, "azul", 2, null).formato());
+        assertEquals("sem-redacao-4h30", new ProvaReal("ENEM", 2017, "azul", 2, null).formato());
+        assertEquals("sem-redacao-4h30", new ProvaReal("ENEM", 2016, "azul", 1, null).formato());
+        assertEquals("dia-1-ingles", new ProvaReal("ENEM", 2016, "azul", 2, null).formato());
+        assertEquals(270, TrilhaProva.buscar("enem", "sem-redacao-4h30").orElseThrow().minutosPara(90));
+    }
+
+    @Test
+    void daNomeAProva() {
+        assertEquals("ENEM 2026, prova amarela, 1º dia (espanhol)",
+                new ProvaReal("ENEM", 2026, "amarela", 1, "espanhol").nome());
+        assertEquals("ENEM 2009, prova azul, 2º dia", new ProvaReal("ENEM", 2009, "azul", 2, "ingles").nome());
+    }
+}
