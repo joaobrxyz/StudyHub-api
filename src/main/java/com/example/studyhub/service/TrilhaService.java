@@ -325,8 +325,9 @@ public class TrilhaService {
             });
         }
         return new ProvaDTO(simulado.getId(), simulado.getNome(), simulado.getDificuldade(),
-                prova.minutosPara(questoes.size()),
-                prova.acertosPara(questoes.size()), questoes, itens);
+                // Na prova real, uma questão anulada não encurta o tempo
+                simulado.getCor() != null ? prova.minutos() : prova.minutosPara(questoes.size()),
+                prova.acertosPara(questoes.size()), simulado.getCor(), questoes, itens);
     }
 
     public void salvarPlano(String slug, Usuario usuario, LocalDate dataProva) {

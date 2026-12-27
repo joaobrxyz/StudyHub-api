@@ -94,6 +94,18 @@ public class TrilhaController {
         return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("id", simulado.getId()));
     }
 
+    /** Prova real de um ano, como a amarela do 1º dia do ENEM 2026. */
+    @PostMapping("/{slug}/prova-real")
+    public ResponseEntity<Map<String, String>> gerarProvaReal(@PathVariable String slug,
+                                                              @RequestParam int ano,
+                                                              @RequestParam String cor,
+                                                              @RequestParam int dia,
+                                                              @RequestParam(required = false) String idioma) {
+        Simulado simulado = simuladoService.gerarProvaReal(
+                slug, ano, cor, dia, idioma, usuarioService.verificarAutenticacao());
+        return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("id", simulado.getId()));
+    }
+
     @GetMapping("/{slug}/simulado/{id}")
     public ResponseEntity<ProvaDTO> buscarProva(@PathVariable String slug, @PathVariable String id) {
         Usuario usuario = usuarioService.verificarAutenticacao();

@@ -24,6 +24,7 @@ import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.Optional;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
@@ -168,6 +169,28 @@ public class SimuladoService {
                 calcularNivelAutomatico(questoes));
         simulado.setTrilha(trilha);
         simulado.setProva(prova.slug());
+        Simulado salvo = repository.save(simulado);
+
+        descontarLimiteMensal(usuario);
+        return salvo;
+    }
+
+    /** Prova real de um ano, na ordem da cor escolhida. Usa o mesmo limite mensal dos sorteados. */
+    public Simulado gerarProvaReal(String trilha, int ano, String cor, int dia, String idioma, Usuario usuario) {
+        ProvaReal prova = new ProvaReal(trilha.toUpperCase(Locale.ROOT), ano, cor, dia, idioma);
+        trilhaService.buscarProva(trilha, prova.formato());
+        List<String> questoes = prova.questoes(
+                questaoRepository.findByInstituicaoAndAno(prova.instituicao(), String.valueOf(ano)));
+        if (questoes.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Prova não encontrada.");
+        }
+        verificarLimiteMensal(usuario);
+
+        Simulado simulado = new Simulado(prova.nome(), "Prova completa, na ordem original.", usuario.getId(),
+                questoes, false, calcularNivelAutomatico(questoes));
+        simulado.setTrilha(trilha);
+        simulado.setProva(prova.formato());
+        simulado.setCor(cor);
         Simulado salvo = repository.save(simulado);
 
         descontarLimiteMensal(usuario);

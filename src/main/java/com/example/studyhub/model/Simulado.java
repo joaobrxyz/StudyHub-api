@@ -36,6 +36,9 @@ public class Simulado {
     private String trilha;
     private String prova;
 
+    // Cor da prova real ("amarela"), para mostrar o número de cada questão nela. Null nos sorteados.
+    private String cor;
+
     public Simulado() {
         this.data = LocalDateTime.now(); // Define a data de criação automaticamente
     }
@@ -84,6 +87,9 @@ public class Simulado {
 
     public String getProva() { return prova; }
     public void setProva(String prova) { this.prova = prova; }
+
+    public String getCor() { return cor; }
+    public void setCor(String cor) { this.cor = cor; }
 
     public Dificuldade getDificuldade() {
         return dificuldade;

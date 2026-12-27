@@ -50,7 +50,10 @@ final class TrilhaProva {
                     enemPrimeiroDia("dia-1-espanhol", "Simulado ENEM, 1º dia (espanhol)", "espanhol"),
                     new Prova("dia-2", "Simulado ENEM, 2º dia", 300, null, List.of(
                             Bloco.de(15, "biologia"), Bloco.de(15, "fisica"), Bloco.de(15, "quimica"),
-                            Bloco.de(45, "matematica")))),
+                            Bloco.de(45, "matematica"))),
+                    // Só para as provas reais até 2017. O sorteio usa os formatos de cima.
+                    new Prova("sem-redacao-4h30", "Prova sem redação", 270, null, List.of(
+                            Bloco.de(90, "matematica")))),
             "concursos", List.of(new Prova("geral", "Simulado Concursos", 180, null, List.of(
                     Bloco.de(12, "raciocinio-logico"), Bloco.de(10, "lingua-portuguesa"),
                     Bloco.de(8, "direito-administrativo"), Bloco.de(6, "direito-constitucional"),
