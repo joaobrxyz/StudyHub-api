@@ -156,6 +156,10 @@ public class QuestaoService {
         return repository.findById(id).orElse(null);
     }
 
+    public Questao buscarPorSlug(String slug) {
+        return repository.findFirstBySlug(slug).orElse(null);
+    }
+
     public ResponseEntity<String> deletarPorId(String id) {
         if (repository.existsById(id)) {
             repository.deleteById(id);
