@@ -206,7 +206,7 @@ public class Questao {
     /**
      * Copia a "Análise da Questão" da resolução. Só para questões com endereço próprio.
      * Se a análise explica cada alternativa, ela é quase a resolução inteira, que é Premium:
-     * abre só a explicação da alternativa do gabarito.
+     * abre só a explicação da alternativa do gabarito, e nada se a questão foi anulada.
      */
     public void abrirAnalise() {
         analise = null;
@@ -220,7 +220,7 @@ public class Questao {
         boolean porAlternativa = false;
         while (m.find()) {
             porAlternativa = true;
-            if (String.valueOf(m.group(2).charAt(0) - 'A').equals(resposta)) return m.group(1).trim();
+            if (String.valueOf(m.group(2).charAt(0) - 'A').equals(resposta) && !anulada) return m.group(1).trim();
         }
         return porAlternativa ? null : texto;
     }

@@ -42,8 +42,9 @@ class QuestaoAnaliseTest {
     private static final String POR_ALTERNATIVA = "### Análise da Questão\n\n* **A (Incorreta)**: Errada.\n\n"
             + "* **B (Correta)**: Certa.\nContinua.\n\n* **C (Incorreta)**: Outra.\n\n### Fundamento Legal\n\nArt. 1º.";
 
-    private static String analiseComResposta(String resposta) {
+    private static String analiseComResposta(String resposta, boolean anulada) {
         Questao q = new Questao();
+        q.setAnulada(anulada);
         q.setSlug("oab/47-exame/questao-1-prova-branca");
         q.setResposta(resposta);
         q.setResolucaoTexto(POR_ALTERNATIVA);
@@ -53,12 +54,13 @@ class QuestaoAnaliseTest {
 
     @Test
     void naOabAbreSoAAlternativaDoGabarito() {
-        assertEquals("**B (Correta)**: Certa.\nContinua.", analiseComResposta("1"));
-        assertEquals("**C (Incorreta)**: Outra.", analiseComResposta("2"));
+        assertEquals("**B (Correta)**: Certa.\nContinua.", analiseComResposta("1", false));
+        assertEquals("**C (Incorreta)**: Outra.", analiseComResposta("2", false));
     }
 
     @Test
     void naOabAnuladaNaoAbreAnalise() {
-        assertNull(analiseComResposta("-1"));
+        assertNull(analiseComResposta("1", true));
+        assertNull(analiseComResposta("-1", true));
     }
 }
