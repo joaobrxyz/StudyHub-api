@@ -7,13 +7,80 @@ import com.example.studyhub.service.TrilhaCatalogo.Trilha;
 import java.util.Arrays;
 import java.util.List;
 
-/** Trilha de Engenharia de Software. Cada tema é uma unidade da disciplina no banco. */
+/**
+ * Trilha de Engenharia de Software. Cada tema é uma unidade da disciplina no banco. As matérias da base do curso têm
+ * questões escritas para o site, com a instituição "Autoral StudyHub".
+ */
 final class TrilhaSoftware {
 
     private TrilhaSoftware() {}
 
     static final Trilha TRILHA = new Trilha("engenharia-de-software", "Engenharia de Software",
-            Arrays.asList(null, "", "ENIAC"), false, List.of(
+            Arrays.asList(null, "", "ENIAC", "Autoral StudyHub"), false, List.of(
+            Disciplina.de("Algoritmos e Estrutura de Dados", "Base do curso", "",
+                    List.of(
+                            "algoritmos e estrutura de dados"),
+                    Tema.de("Complexidade de algoritmos", "",
+                            "complexidade de algoritmos"),
+                    Tema.de("Listas, pilhas e filas", "",
+                            "listas, pilhas e filas"),
+                    Tema.de("Algoritmos de busca", "",
+                            "algoritmos de busca"),
+                    Tema.de("Algoritmos de ordenação", "",
+                            "algoritmos de ordenacao"),
+                    Tema.de("Árvores", "",
+                            "arvores"),
+                    Tema.de("Tabelas hash e grafos", "",
+                            "tabelas hash e grafos")),
+
+            Disciplina.de("Banco de Dados com SQL", "Base do curso", "",
+                    List.of(
+                            "banco de dados com sql"),
+                    Tema.de("Modelagem e normalização", "",
+                            "modelagem e normalizacao"),
+                    Tema.de("Consultas com SELECT", "",
+                            "consultas com select"),
+                    Tema.de("Junções", "",
+                            "juncoes"),
+                    Tema.de("Agregação e agrupamento", "",
+                            "agregacao e agrupamento"),
+                    Tema.de("Alteração de dados e restrições", "",
+                            "alteracao de dados e restricoes"),
+                    Tema.de("Transações e índices", "",
+                            "transacoes e indices")),
+
+            Disciplina.de("Programação Orientada a Objetos com Java", "Base do curso", "",
+                    List.of(
+                            "programacao orientada a objetos com java"),
+                    Tema.de("Classes, objetos e construtores", "",
+                            "classes, objetos e construtores"),
+                    Tema.de("Encapsulamento e modificadores", "",
+                            "encapsulamento e modificadores"),
+                    Tema.de("Herança", "",
+                            "heranca"),
+                    Tema.de("Polimorfismo", "",
+                            "polimorfismo"),
+                    Tema.de("Interfaces e classes abstratas", "",
+                            "interfaces e classes abstratas"),
+                    Tema.de("Exceções e coleções", "",
+                            "excecoes e colecoes")),
+
+            Disciplina.de("Linguagem Python", "Base do curso", "",
+                    List.of(
+                            "linguagem python"),
+                    Tema.de("Tipos e operadores", "",
+                            "tipos e operadores"),
+                    Tema.de("Condicionais e repetição", "",
+                            "condicionais e repeticao"),
+                    Tema.de("Listas, tuplas e fatiamento", "",
+                            "listas, tuplas e fatiamento"),
+                    Tema.de("Dicionários e conjuntos", "",
+                            "dicionarios e conjuntos"),
+                    Tema.de("Funções e escopo", "",
+                            "funcoes e escopo"),
+                    Tema.de("Exceções, arquivos e módulos", "",
+                            "excecoes, arquivos e modulos")),
+
             Disciplina.de("Arquitetura de Software", "Engenharia de software", "",
                     List.of(
                             "arquitetura de software"),
