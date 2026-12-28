@@ -47,7 +47,6 @@ class TrilhaProvaTest {
     @Test
     void todaTrilhaTemSimuladoComDisciplinasQueExistem() {
         for (Trilha trilha : TrilhaCatalogo.todas()) {
-            if ("direito".equals(trilha.slug())) continue; // As matérias são do semestre, sem prova única
             Prova prova = TrilhaProva.buscar(trilha.slug(), null).orElseThrow();
             for (Bloco bloco : prova.blocos()) {
                 for (String d : bloco.disciplinas()) assertTrue(trilha.disciplina(d).isPresent(), d);
@@ -56,5 +55,13 @@ class TrilhaProvaTest {
         for (Bloco bloco : TrilhaProva.buscar("enem", "dia-2").orElseThrow().blocos()) {
             assertTrue(TrilhaCatalogo.buscar("enem").orElseThrow().disciplina(bloco.disciplinas().get(0)).isPresent());
         }
+    }
+
+    @Test
+    void simuladoDoCursoDivideAsQuestoes() {
+        assertEquals(List.of(4, 3, 3), TrilhaProva.dividir(List.of("a", "b", "c"), 10).stream().map(Bloco::quantidade).toList());
+        assertEquals(2, TrilhaProva.dividir(List.of("a", "b", "c"), 2).size());
+        assertEquals(75, TrilhaProva.buscar("direito", TrilhaProva.DO_CURSO).orElseThrow().minutosPara(20));
+        assertEquals(30, TrilhaProva.buscar("engenharia-de-software", TrilhaProva.DO_CURSO).orElseThrow().minutosPara(10));
     }
 }

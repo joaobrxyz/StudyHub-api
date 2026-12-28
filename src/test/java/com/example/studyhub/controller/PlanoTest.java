@@ -286,6 +286,38 @@ class PlanoTest {
         comConta("/trilhas/oab").andExpect(jsonPath("$.temasConcluidos").value(1));
     }
 
+    @Test
+    void simuladoDoCursoUsaAsMateriasELimiteDoMes() throws Exception {
+        gerar("oab", "materias=direito-civil&questoes=10", 400);
+        gerar("direito", "materias=nada&questoes=10", 400);
+        gerar("direito", "materias=direito-civil&questoes=100", 400);
+        gerar("direito", "materias=direito-civil,etica-profissional&questoes=10", 201);
+        Simulado simulado = simulados.findAll().get(0);
+        comConta("/trilhas/direito/simulado/" + simulado.getId()).andExpect(jsonPath("$.questoes.length()").value(2))
+                .andExpect(jsonPath("$.duracaoMinutos").value(8)).andExpect(jsonPath("$.acertosParaPassar").isEmpty());
+        gerar("direito", "materias=direito-civil&questoes=5", 201);
+        gerar("direito", "materias=direito-civil&questoes=5", 429);
+    }
+
+    @Test
+    void revisaoFicaNasMateriasDoSemestre() throws Exception {
+        String civil = questoes.findAll().stream().filter(q -> q.getDisciplina().equals("Direito Civil")).findFirst().orElseThrow().getId();
+        responder(civil, false, 2);
+        HistoricoQuestoes erro = historico.findAll().get(0);
+        erro.setErros(1);
+        historico.save(erro);
+        comConta("/trilhas/direito").andExpect(jsonPath("$.revisoesPendentes").value(1));
+        salvarSemestre("/trilhas/direito/semestre", "{\"materias\":[\"etica-profissional\"]}", 204);
+        comConta("/trilhas/direito").andExpect(jsonPath("$.revisoesPendentes").value(0));
+        // A revisão continua só do Premium
+        mvc.perform(get("/trilhas/direito/revisao").header("Authorization", "Bearer " + token)).andExpect(status().isForbidden());
+    }
+
+    private void gerar(String trilha, String busca, int esperado) throws Exception {
+        mvc.perform(post("/trilhas/" + trilha + "/simulado-do-curso?" + busca).header("Authorization", "Bearer " + token))
+                .andExpect(status().is(esperado));
+    }
+
     private void salvarSemestre(String rota, String corpo, int esperado) throws Exception {
         mvc.perform(put(rota).header("Authorization", "Bearer " + token)
                 .contentType(MediaType.APPLICATION_JSON).content(corpo)).andExpect(status().is(esperado));
