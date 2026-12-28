@@ -1,0 +1,106 @@
+package com.example.studyhub.controller;
+
+import com.example.studyhub.model.Questao;
+import com.example.studyhub.model.Usuario;
+import com.example.studyhub.repository.QuestaoRepository;
+import com.example.studyhub.repository.UsuarioRepository;
+import com.example.studyhub.service.JwtService;
+import com.example.studyhub.service.TrilhaCalendario;
+import com.example.studyhub.service.TrilhaService;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.http.MediaType;
+import org.springframework.test.util.ReflectionTestUtils;
+import org.springframework.test.web.servlet.MockMvc;
+import org.springframework.test.web.servlet.ResultActions;
+
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Map;
+
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+/** Sobe a API inteira. Apaga o banco, então só roda no banco de teste do GitHub. */
+@SpringBootTest
+@AutoConfigureMockMvc
+@EnabledIfEnvironmentVariable(named = "MONGODB_URI", matches = "mongodb://localhost:27017/studyhub-teste")
+class PlanoTest {
+
+    @Autowired private MockMvc mvc;
+    @Autowired private UsuarioRepository usuarios;
+    @Autowired private QuestaoRepository questoes;
+    @Autowired private TrilhaService trilhas;
+    @Autowired private JwtService jwt;
+
+    private final LocalDate hoje = TrilhaCalendario.hoje();
+    private final LocalDate prova = hoje.plusDays(60);
+    private final int amanha = hoje.plusDays(1).getDayOfWeek().getValue();
+    private String token;
+
+    @BeforeEach
+    void preparar() {
+        usuarios.deleteAll();
+        questoes.deleteAll();
+        for (String disciplina : List.of("Ética Profissional", "Direito Civil")) {
+            Questao q = new Questao();
+            q.setInstituicao("OAB");
+            q.setDisciplina(disciplina);
+            q.setEnunciado("Enunciado");
+            questoes.save(q);
+        }
+        ((Map<?, ?>) ReflectionTestUtils.getField(trilhas, "cache")).clear();
+        token = jwt.generateToken(usuarios.save(new Usuario("Ana", "ana@teste.com", "x")).getEmail());
+    }
+
+    @Test
+    void visitanteVeASemanaSemEntrar() throws Exception {
+        previa("dataProva=" + prova + "&dias=" + amanha).andExpect(status().isOk())
+                .andExpect(jsonPath("$.totalTemas").value(2))
+                .andExpect(jsonPath("$.semana.length()").value(7))
+                .andExpect(jsonPath("$.semana[0].livre").value(true))
+                .andExpect(jsonPath("$.semana[1].data").value(hoje.plusDays(1).toString()))
+                .andExpect(jsonPath("$.semana[1].temas.length()").value(1));
+        previa("dataProva=" + hoje.plusDays(1)).andExpect(jsonPath("$.semana.length()").value(1))
+                .andExpect(jsonPath("$.semana[0].totalTemas").value(2));
+    }
+
+    @Test
+    void recusaDataPassadaEDiaQueNaoExiste() throws Exception {
+        previa("dataProva=" + hoje).andExpect(status().isBadRequest());
+        previa("dataProva=9999-01-01").andExpect(status().isBadRequest());
+        previa("dataProva=" + prova + "&dias=8").andExpect(status().isBadRequest());
+    }
+
+    @Test
+    void emDiaLivreOPlanoDizQuandoEOProximo() throws Exception {
+        salvar("{\"dataProva\":\"" + prova + "\",\"dias\":[" + amanha + "]}");
+        comConta("/trilhas/oab").andExpect(jsonPath("$.dias[0]").value(amanha));
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].metaTemas").value(0))
+                .andExpect(jsonPath("$[0].proximoDia").value(hoje.plusDays(1).toString()));
+
+        // Sem os dias, como o site antigo envia, vale todo dia
+        salvar("{\"dataProva\":\"" + prova + "\"}");
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].metaTemas").value(1))
+                .andExpect(jsonPath("$[0].proximoDia").isEmpty());
+    }
+
+    private ResultActions previa(String busca) throws Exception {
+        return mvc.perform(get("/trilhas/oab/previa-do-plano?" + busca));
+    }
+
+    private void salvar(String corpo) throws Exception {
+        mvc.perform(put("/trilhas/oab/plano").header("Authorization", "Bearer " + token)
+                .contentType(MediaType.APPLICATION_JSON).content(corpo)).andExpect(status().isNoContent());
+    }
+
+    private ResultActions comConta(String rota) throws Exception {
+        return mvc.perform(get(rota).header("Authorization", "Bearer " + token)).andExpect(status().isOk());
+    }
+}
