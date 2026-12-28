@@ -1,6 +1,342 @@
 [
   {
     "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "complexidade-de-algoritmos",
+    "frente": "O que mede a notação O grande?",
+    "verso": "Como o custo do algoritmo cresce, no máximo, quando a entrada aumenta."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "complexidade-de-algoritmos",
+    "frente": "Qual cresce menos: O(log n) ou O(n)?",
+    "verso": "O(log n). Para 1 milhão de itens, são cerca de 20 passos contra 1 milhão."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "listas-pilhas-e-filas",
+    "frente": "Qual é a regra de saída da pilha e a da fila?",
+    "verso": "Pilha: o último a entrar sai primeiro (LIFO). Fila: o primeiro a entrar sai primeiro (FIFO)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "listas-pilhas-e-filas",
+    "frente": "Quando a lista encadeada ganha do vetor?",
+    "verso": "Ao inserir ou remover no início, porque não precisa mover os outros elementos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "algoritmos-de-busca",
+    "frente": "O que a busca binária exige?",
+    "verso": "Que os dados estejam ordenados e com acesso direto pela posição."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "algoritmos-de-busca",
+    "frente": "Qual é a complexidade da busca sequencial e a da binária?",
+    "verso": "Sequencial: O(n). Binária: O(log n)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "algoritmos-de-ordenacao",
+    "frente": "Qual é o pior caso do quick sort e o do merge sort?",
+    "verso": "Quick sort: O(n²). Merge sort: O(n log n)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "algoritmos-de-ordenacao",
+    "frente": "O que é uma ordenação estável?",
+    "verso": "A que mantém a ordem original entre elementos com a mesma chave."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "arvores",
+    "frente": "Qual percurso de uma árvore binária de busca sai em ordem crescente?",
+    "verso": "O percurso em ordem: esquerda, raiz e direita."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "arvores",
+    "frente": "Por que balancear uma árvore de busca?",
+    "verso": "Para manter a altura pequena e a busca em O(log n), em vez de O(n)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "tabelas-hash-e-grafos",
+    "frente": "O que é uma colisão em uma tabela hash?",
+    "verso": "Quando duas chaves diferentes caem na mesma posição."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "tabelas-hash-e-grafos",
+    "frente": "Qual busca acha o menor caminho em um grafo sem pesos?",
+    "verso": "A busca em largura (BFS)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "modelagem-e-normalizacao",
+    "frente": "Como representar uma relação muitos para muitos?",
+    "verso": "Com uma tabela associativa que guarda as chaves das duas tabelas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "modelagem-e-normalizacao",
+    "frente": "O que a primeira forma normal exige?",
+    "verso": "Um único valor por coluna em cada linha, sem listas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "consultas-com-select",
+    "frente": "Como testar se uma coluna está sem valor?",
+    "verso": "Com IS NULL. A comparação = NULL nunca é verdadeira."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "consultas-com-select",
+    "frente": "No LIKE, o que significam % e _?",
+    "verso": "%: qualquer sequência de caracteres. _: exatamente um caractere."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "juncoes",
+    "frente": "Qual é a diferença entre INNER JOIN e LEFT JOIN?",
+    "verso": "INNER JOIN traz só o que combina. LEFT JOIN traz também as linhas da esquerda sem par, com NULL."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "juncoes",
+    "frente": "Como achar clientes sem nenhum pedido?",
+    "verso": "LEFT JOIN com pedido e filtro WHERE pedido.id IS NULL."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "agregacao-e-agrupamento",
+    "frente": "WHERE ou HAVING: qual filtra grupos?",
+    "verso": "HAVING, depois do GROUP BY. O WHERE filtra as linhas antes."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "agregacao-e-agrupamento",
+    "frente": "Qual é a diferença entre COUNT(*) e COUNT(coluna)?",
+    "verso": "COUNT(*) conta todas as linhas. COUNT(coluna) ignora os NULL."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "alteracao-de-dados-e-restricoes",
+    "frente": "O que acontece em um DELETE sem WHERE?",
+    "verso": "Apaga todas as linhas da tabela, mas mantém a estrutura."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "alteracao-de-dados-e-restricoes",
+    "frente": "O que faz o ON DELETE CASCADE?",
+    "verso": "Ao apagar uma linha, apaga também as que dependem dela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "transacoes-e-indices",
+    "frente": "O que significa ACID?",
+    "verso": "Atomicidade, consistência, isolamento e durabilidade."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "transacoes-e-indices",
+    "frente": "Qual é o custo de um índice?",
+    "verso": "Mais espaço e mais trabalho a cada inserção, alteração e exclusão."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "classes-objetos-e-construtores",
+    "frente": "O que é um atributo static?",
+    "verso": "Um atributo da classe, compartilhado por todos os objetos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "classes-objetos-e-construtores",
+    "frente": "Quanto vale um atributo int que não recebeu valor?",
+    "verso": "Zero. Já uma variável local sem valor causa erro de compilação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "encapsulamento-e-modificadores",
+    "frente": "Quem acessa um membro protected?",
+    "verso": "A própria classe, as do mesmo pacote e as subclasses."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "encapsulamento-e-modificadores",
+    "frente": "O que o final impede em uma variável?",
+    "verso": "Uma segunda atribuição de valor."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "heranca",
+    "frente": "Qual construtor roda primeiro: o da superclasse ou o da subclasse?",
+    "verso": "O da superclasse."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "heranca",
+    "frente": "Java tem herança múltipla de classes?",
+    "verso": "Não. Uma classe estende só uma, mas pode implementar várias interfaces."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "polimorfismo",
+    "frente": "Em uma sobrescrita, o que decide qual método roda?",
+    "verso": "O objeto criado, e não o tipo da variável."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "polimorfismo",
+    "frente": "O que muda entre métodos em uma sobrecarga?",
+    "verso": "Os parâmetros. O nome é o mesmo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "interfaces-e-classes-abstratas",
+    "frente": "Dá para criar um objeto de uma classe abstrata com new?",
+    "verso": "Não. É preciso criar um objeto de uma subclasse concreta."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "interfaces-e-classes-abstratas",
+    "frente": "O que uma classe concreta deve fazer ao implementar uma interface?",
+    "verso": "Implementar todos os métodos abstratos dela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "excecoes-e-colecoes",
+    "frente": "Qual exceção o compilador obriga a tratar?",
+    "verso": "A verificada (checked), como IOException."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "excecoes-e-colecoes",
+    "frente": "ArrayList ou HashSet: qual aceita repetidos?",
+    "verso": "ArrayList. O HashSet guarda cada valor uma vez só."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "tipos-e-operadores",
+    "frente": "Qual é a diferença entre / e // em Python?",
+    "verso": "/ devolve um número com ponto. // devolve a divisão inteira, arredondada para baixo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "tipos-e-operadores",
+    "frente": "Quanto dá \"5\" + \"5\" em Python?",
+    "verso": "\"55\", porque são textos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "condicionais-e-repeticao",
+    "frente": "Quais números range(2, 8, 2) gera?",
+    "verso": "2, 4 e 6. O fim não entra."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "condicionais-e-repeticao",
+    "frente": "Qual é a diferença entre break e continue?",
+    "verso": "break encerra o laço. continue pula só a volta atual."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "listas-tuplas-e-fatiamento",
+    "frente": "O que b = a faz quando a é uma lista?",
+    "verso": "Dá outro nome à mesma lista. Para copiar, use a.copy()."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "listas-tuplas-e-fatiamento",
+    "frente": "Lista ou tupla: qual pode ser alterada?",
+    "verso": "A lista. A tupla é imutável."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "dicionarios-e-conjuntos",
+    "frente": "O que d.get(\"x\", 0) devolve se a chave não existir?",
+    "verso": "0, sem causar erro."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "dicionarios-e-conjuntos",
+    "frente": "Por que uma lista não pode ser chave de dicionário?",
+    "verso": "Porque é mutável e não tem hash."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "funcoes-e-escopo",
+    "frente": "O que uma função sem return devolve?",
+    "verso": "None."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "funcoes-e-escopo",
+    "frente": "Por que evitar lista=[] como valor padrão?",
+    "verso": "Porque a mesma lista é usada em todas as chamadas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "excecoes-arquivos-e-modulos",
+    "frente": "Quando o finally roda?",
+    "verso": "Sempre, com ou sem erro."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "excecoes-arquivos-e-modulos",
+    "frente": "Por que abrir arquivos com with?",
+    "verso": "Porque o arquivo é fechado sozinho, mesmo se houver erro."
+  },
+  {
+    "trilha": "engenharia-de-software",
     "disciplina": "arquitetura-de-software",
     "tema": "introducao-a-arquitetura-de-sistemas",
     "frente": "O que é arquitetura de software?",
