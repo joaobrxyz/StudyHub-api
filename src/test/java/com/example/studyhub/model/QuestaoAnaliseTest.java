@@ -38,4 +38,27 @@ class QuestaoAnaliseTest {
         assertNull(analise(null, "### Análise da Questão\n\nTexto.\n\n### Passo a Passo\n\n1. Segredo"));
         assertNull(analise("s", null));
     }
+
+    private static final String POR_ALTERNATIVA = "### Análise da Questão\n\n* **A (Incorreta)**: Errada.\n\n"
+            + "* **B (Correta)**: Certa.\nContinua.\n\n* **C (Incorreta)**: Outra.\n\n### Fundamento Legal\n\nArt. 1º.";
+
+    private static String analiseComResposta(String resposta) {
+        Questao q = new Questao();
+        q.setSlug("oab/47-exame/questao-1-prova-branca");
+        q.setResposta(resposta);
+        q.setResolucaoTexto(POR_ALTERNATIVA);
+        q.abrirAnalise();
+        return q.getAnalise();
+    }
+
+    @Test
+    void naOabAbreSoAAlternativaDoGabarito() {
+        assertEquals("**B (Correta)**: Certa.\nContinua.", analiseComResposta("1"));
+        assertEquals("**C (Incorreta)**: Outra.", analiseComResposta("2"));
+    }
+
+    @Test
+    void naOabAnuladaNaoAbreAnalise() {
+        assertNull(analiseComResposta("-1"));
+    }
 }

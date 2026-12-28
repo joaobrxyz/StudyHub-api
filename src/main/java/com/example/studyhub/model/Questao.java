@@ -22,6 +22,11 @@ public class Questao {
     private static final Pattern ANALISE = Pattern.compile(
             "\\A\\s*#+[ \\t]*Análise[^\\n]*\\n(.+?)\\n#+[ \\t]", Pattern.DOTALL | Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
 
+    // Análise por alternativa, como nas provas da OAB: "* **A (Correta)**: explicação"
+    private static final Pattern ALTERNATIVA = Pattern.compile(
+            "^[ \\t]*[*-][ \\t]+(\\*\\*([A-E])[ \\t]*\\(.*?)(?=^[ \\t]*[*-][ \\t]+\\*\\*[A-E][ \\t]*\\(|\\z)",
+            Pattern.DOTALL | Pattern.MULTILINE);
+
     @Id
     private String id;
 
@@ -198,11 +203,25 @@ public class Questao {
         return analise;
     }
 
-    /** Copia a "Análise da Questão" da resolução. Só para questões com endereço próprio. */
+    /**
+     * Copia a "Análise da Questão" da resolução. Só para questões com endereço próprio.
+     * Se a análise explica cada alternativa, ela é quase a resolução inteira, que é Premium:
+     * abre só a explicação da alternativa do gabarito.
+     */
     public void abrirAnalise() {
         analise = null;
         if (slug == null || resolucaoTexto == null) return;
         Matcher m = ANALISE.matcher(resolucaoTexto.replace("\r\n", "\n"));
-        if (m.find()) analise = m.group(1).trim();
+        if (m.find()) analise = soDoGabarito(m.group(1).trim());
+    }
+
+    private String soDoGabarito(String texto) {
+        Matcher m = ALTERNATIVA.matcher(texto);
+        boolean porAlternativa = false;
+        while (m.find()) {
+            porAlternativa = true;
+            if (String.valueOf(m.group(2).charAt(0) - 'A').equals(resposta)) return m.group(1).trim();
+        }
+        return porAlternativa ? null : texto;
     }
 }
