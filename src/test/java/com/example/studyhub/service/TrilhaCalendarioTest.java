@@ -8,6 +8,8 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.SortedSet;
+import java.util.TreeSet;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -136,5 +138,32 @@ class TrilhaCalendarioTest {
         assertEquals(List.of(hoje.plusDays(1), hoje.plusDays(3), hoje.plusDays(4)),
                 TrilhaCalendario.distribuir(3, hoje, hoje.plusDays(67), TODOS, folgas));
         assertEquals(1, TrilhaCalendario.diasPerdidos(hoje.minusDays(3), hoje, TODOS, Set.of(hoje.minusDays(1))));
+    }
+
+    @Test
+    void cadaProvaTemOSeuPrazo() {
+        // Dois temas para uma prova na quarta e um para outra bem depois: o prazo de perto manda no ritmo
+        SortedSet<LocalDate> estudo = new TreeSet<>(hoje.datesUntil(hoje.plusDays(10)).toList());
+        assertEquals(List.of(hoje, hoje, hoje.plusDays(1)),
+                TrilhaCalendario.distribuirPorPrazo(List.of(hoje, hoje, hoje.plusDays(9)), estudo, TODOS));
+        assertEquals(List.of(hoje, hoje.plusDays(1), hoje.plusDays(2)),
+                TrilhaCalendario.distribuirPorPrazo(List.of(hoje.plusDays(4), hoje.plusDays(4), hoje.plusDays(9)), estudo, TODOS));
+        assertEquals(List.of(), TrilhaCalendario.distribuirPorPrazo(List.of(), new TreeSet<>(), TODOS));
+    }
+
+    @Test
+    void aVesperaDaProvaFicaLivreQuandoDa() {
+        assertEquals(List.of(hoje, hoje.plusDays(1)), TrilhaCalendario.diasAntesDaProva(hoje, hoje.plusDays(3), TODOS, Set.of()));
+        assertEquals(List.of(hoje), TrilhaCalendario.diasAntesDaProva(hoje, hoje.plusDays(1), TODOS, Set.of()));
+        // Só estuda na sexta e a prova é na terça: usa os dias que existem
+        assertEquals(List.of(hoje, hoje.plusDays(1)),
+                TrilhaCalendario.diasAntesDaProva(hoje, hoje.plusDays(2), umPorDia(DayOfWeek.FRIDAY), Set.of()));
+    }
+
+    @Test
+    void semDataValeOFimDoSemestre() {
+        assertEquals(LocalDate.of(2027, 6, 30), TrilhaCalendario.fimDoSemestre(LocalDate.of(2027, 2, 1)));
+        assertEquals(LocalDate.of(2027, 12, 15), TrilhaCalendario.fimDoSemestre(LocalDate.of(2027, 6, 10)));
+        assertEquals(LocalDate.of(2027, 6, 30), TrilhaCalendario.fimDoSemestre(LocalDate.of(2026, 12, 28)));
     }
 }

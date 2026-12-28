@@ -3,8 +3,13 @@ package com.example.studyhub.dto;
 import java.time.LocalDate;
 import java.util.List;
 
-/** Plano dia a dia: as últimas semanas, com o que foi concluído, e depois de hoje até a véspera da prova. */
-public record AgendaDTO(LocalDate hoje, LocalDate dataProva, List<Dia> dias) {
+/**
+ * Plano dia a dia: as últimas semanas, com o que foi concluído, e depois de hoje até a véspera da prova. "provas" só
+ * vem no curso superior, em que cada matéria tem a sua data; nele, "dataProva" é o fim do plano.
+ */
+public record AgendaDTO(LocalDate hoje, LocalDate dataProva, List<Dia> dias, List<Prova> provas) {
+
+    public record Prova(LocalDate data, String materia) {}
 
     /**
      * LIVRE é um dia da semana sem estudo; FOLGA é um dia que o aluno tirou; REVISAO é um dia sem tema novo.

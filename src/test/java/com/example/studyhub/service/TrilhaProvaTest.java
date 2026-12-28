@@ -47,6 +47,7 @@ class TrilhaProvaTest {
     @Test
     void todaTrilhaTemSimuladoComDisciplinasQueExistem() {
         for (Trilha trilha : TrilhaCatalogo.todas()) {
+            if ("direito".equals(trilha.slug())) continue; // As matérias são do semestre, sem prova única
             Prova prova = TrilhaProva.buscar(trilha.slug(), null).orElseThrow();
             for (Bloco bloco : prova.blocos()) {
                 for (String d : bloco.disciplinas()) assertTrue(trilha.disciplina(d).isPresent(), d);

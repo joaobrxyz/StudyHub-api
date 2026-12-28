@@ -27,6 +27,9 @@ public class PlanoTrilha {
     private Map<String, Nivel> niveis = Map.of(); // Por matéria; sem registro, vale MEDIO
     private Set<String> pulados = new HashSet<>(); // Temas que o aluno já sabe, como "historia/antiguidade"
 
+    private List<String> materias; // Curso superior: as deste semestre. Null nas trilhas com uma prova só
+    private Map<String, LocalDate> provas = Map.of(); // Prova de cada matéria do semestre; sem registro, não tem data
+
     private Set<LocalDate> folgas = new HashSet<>(); // Dias que o aluno tirou do plano, como uma viagem
     // Dia que o aluno escolheu para um tema ou para um simulado, como "simulado/2027-01-03"
     private Map<String, LocalDate> movidos = new HashMap<>();
@@ -55,6 +58,10 @@ public class PlanoTrilha {
     public void setMinutos(List<Integer> minutos) { this.minutos = minutos; }
     public Map<String, Nivel> getNiveis() { return niveis; }
     public void setNiveis(Map<String, Nivel> niveis) { this.niveis = niveis == null ? Map.of() : niveis; }
+    public List<String> getMaterias() { return materias; }
+    public void setMaterias(List<String> materias) { this.materias = materias; }
+    public Map<String, LocalDate> getProvas() { return provas; }
+    public void setProvas(Map<String, LocalDate> provas) { this.provas = provas == null ? Map.of() : provas; }
     public Set<String> getPulados() { return pulados; }
     public void setPulados(Set<String> pulados) { this.pulados = pulados == null ? new HashSet<>() : pulados; }
     public Set<LocalDate> getFolgas() { return folgas; }

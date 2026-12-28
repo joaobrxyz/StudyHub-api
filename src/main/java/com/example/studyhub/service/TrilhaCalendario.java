@@ -9,6 +9,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.SortedSet;
+import java.util.stream.Stream;
 
 /** Regras de data da trilha: quando revisar um erro e quando estudar cada tema. */
 public final class TrilhaCalendario {
@@ -108,6 +110,45 @@ public final class TrilhaCalendario {
             cabem -= noDia;
         }
         return datas;
+    }
+
+    /**
+     * Dias em que dá para estudar uma matéria do semestre: até dois dias antes da prova, com a véspera livre para
+     * revisar. Se a rotina do aluno não deixa nenhum, usa a véspera e, por fim, qualquer dia.
+     */
+    static List<LocalDate> diasAntesDaProva(LocalDate hoje, LocalDate prova, Map<DayOfWeek, Integer> ritmo,
+                                            Set<LocalDate> folgas) {
+        List<LocalDate> todos = hoje.datesUntil(prova).toList();
+        List<LocalDate> deEstudo = todos.stream()
+                .filter(d -> ritmo.containsKey(d.getDayOfWeek()) && !folgas.contains(d)).toList();
+        List<LocalDate> semVespera = deEstudo.stream().filter(d -> d.isBefore(prova.minusDays(1))).toList();
+        return !semVespera.isEmpty() ? semVespera : !deEstudo.isEmpty() ? deEstudo : todos;
+    }
+
+    /**
+     * Dia de cada tema quando cada um tem o seu prazo. "prazos" vem em ordem e só tem dias de "estudo". Cada dia
+     * recebe o que cabe ou, se for preciso mais para cumprir algum prazo, a parte dele no que falta.
+     */
+    static List<LocalDate> distribuirPorPrazo(List<LocalDate> prazos, SortedSet<LocalDate> estudo,
+                                              Map<DayOfWeek, Integer> ritmo) {
+        List<LocalDate> datas = new ArrayList<>();
+        for (LocalDate dia : estudo) {
+            int noDia = ritmo.getOrDefault(dia.getDayOfWeek(), 1);
+            int parte = noDia;
+            for (int i = datas.size(); i < prazos.size(); i++) {
+                int ateOPrazo = i - datas.size() + 1;
+                int cabem = quantosCabem(List.copyOf(estudo.subSet(dia, prazos.get(i).plusDays(1))), ritmo);
+                parte = Math.max(parte, (ateOPrazo * noDia + cabem - 1) / cabem);
+            }
+            for (int i = Math.min(parte, prazos.size() - datas.size()); i > 0; i--) datas.add(dia);
+        }
+        return datas;
+    }
+
+    /** Fim do semestre letivo, para a matéria que ainda não tem data de prova. */
+    static LocalDate fimDoSemestre(LocalDate hoje) {
+        return Stream.of(LocalDate.of(hoje.getYear(), 6, 30), LocalDate.of(hoje.getYear(), 12, 15),
+                LocalDate.of(hoje.getYear() + 1, 6, 30)).filter(d -> d.isAfter(hoje.plusDays(30))).findFirst().orElseThrow();
     }
 
     /** Quantos temas cabem nestes dias, sem apertar nenhum. */

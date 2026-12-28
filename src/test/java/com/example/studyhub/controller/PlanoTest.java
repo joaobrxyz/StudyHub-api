@@ -253,6 +253,44 @@ class PlanoTest {
         previa("dataProva=" + hoje.plusDays(1)).andExpect(jsonPath("$.semana[0].tipo").value("ESTUDO"));
     }
 
+    @Test
+    void cursoSuperiorTemProvaPorMateria() throws Exception {
+        String rota = "/trilhas/direito/semestre";
+        salvarSemestre(rota, "{\"materias\":[]}", 400);
+        salvarSemestre(rota, "{\"materias\":[\"nada\"]}", 400);
+        salvarSemestre("/trilhas/oab/semestre", "{\"materias\":[\"direito-civil\"]}", 400);
+        comConta("/trilhas/direito").andExpect(jsonPath("$.semestre").isEmpty());
+
+        // Civil tem prova em 3 dias e Ética não tem data
+        salvarSemestre(rota, "{\"materias\":[\"direito-civil\",\"etica-profissional\"],\"provas\":{\"direito-civil\":\""
+                + hoje.plusDays(3) + "\"}}", 204);
+        comConta("/trilhas/direito").andExpect(jsonPath("$.semestre.materias.length()").value(2))
+                .andExpect(jsonPath("$.semestre.provas.direito-civil").value(hoje.plusDays(3).toString()));
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].semestre").value(true))
+                .andExpect(jsonPath("$[0].proximaProva.materia").value("Direito Civil"))
+                .andExpect(jsonPath("$[0].temas[0].disciplina").value("direito-civil"));
+        comConta("/trilhas/direito/agenda").andExpect(jsonPath("$.provas.length()").value(1))
+                .andExpect(jsonPath("$.dias[36].temas[0].disciplina").value("etica-profissional"));
+
+        // Só as matérias escolhidas entram, e a que já teve prova sai do plano
+        salvarSemestre(rota, "{\"materias\":[\"direito-civil\",\"etica-profissional\"],\"provas\":{\"direito-civil\":\""
+                + hoje.minusDays(1) + "\"}}", 204);
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].metaTemas").value(1))
+                .andExpect(jsonPath("$[0].proximaProva").isEmpty())
+                .andExpect(jsonPath("$[0].temas[0].disciplina").value("etica-profissional"));
+        salvarSemestre(rota, "{\"materias\":[\"direito-civil\"],\"provas\":{\"direito-civil\":\"" + hoje + "\"}}", 400);
+
+        // A resposta dada na OAB vale no curso
+        responder(questoes.findAll().stream().filter(q -> q.getDisciplina().startsWith("Ética")).findFirst().orElseThrow().getId(), true, 2);
+        comConta("/trilhas/direito").andExpect(jsonPath("$.temasConcluidos").value(1));
+        comConta("/trilhas/oab").andExpect(jsonPath("$.temasConcluidos").value(1));
+    }
+
+    private void salvarSemestre(String rota, String corpo, int esperado) throws Exception {
+        mvc.perform(put(rota).header("Authorization", "Bearer " + token)
+                .contentType(MediaType.APPLICATION_JSON).content(corpo)).andExpect(status().is(esperado));
+    }
+
     private void comecouHa30Dias(LocalDate prova) throws Exception {
         salvar("{\"dataProva\":\"" + prova + "\"}");
         PlanoTrilha plano = planos.findAll().get(0);
