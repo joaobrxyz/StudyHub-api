@@ -107,6 +107,10 @@ public class AuthService {
 
         Usuario usuario = usuarioOptional.get();
 
+        // Pedidos seguidos não mandam outro e-mail: o limite diário de envios é um só para o site
+        LocalDateTime prazoAtual = usuario.getTokenExpiryDate();
+        if (prazoAtual != null && prazoAtual.isAfter(LocalDateTime.now().plusMinutes(58))) return;
+
         // Gera Token e Define Expiração (60 minutos)
         String token = UUID.randomUUID().toString();
         LocalDateTime expiryDate = LocalDateTime.now().plusMinutes(60);
