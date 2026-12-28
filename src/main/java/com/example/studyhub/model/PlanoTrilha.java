@@ -4,6 +4,7 @@ import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.LocalDate;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
@@ -24,6 +25,9 @@ public class PlanoTrilha {
     private List<Integer> minutos; // De segunda a domingo; null quando o aluno não informou o tempo
     private Map<String, Nivel> niveis = Map.of(); // Por matéria; sem registro, vale MEDIO
     private Set<String> pulados = new HashSet<>(); // Temas que o aluno já sabe, como "historia/antiguidade"
+
+    private Set<LocalDate> folgas = new HashSet<>(); // Dias que o aluno tirou do plano, como uma viagem
+    private Map<String, LocalDate> movidos = new HashMap<>(); // Dia que o aluno escolheu para um tema
 
     public PlanoTrilha() {}
 
@@ -49,4 +53,8 @@ public class PlanoTrilha {
     public void setNiveis(Map<String, Nivel> niveis) { this.niveis = niveis == null ? Map.of() : niveis; }
     public Set<String> getPulados() { return pulados; }
     public void setPulados(Set<String> pulados) { this.pulados = pulados == null ? new HashSet<>() : pulados; }
+    public Set<LocalDate> getFolgas() { return folgas; }
+    public void setFolgas(Set<LocalDate> folgas) { this.folgas = folgas == null ? new HashSet<>() : folgas; }
+    public Map<String, LocalDate> getMovidos() { return movidos; }
+    public void setMovidos(Map<String, LocalDate> movidos) { this.movidos = movidos == null ? new HashMap<>() : movidos; }
 }
