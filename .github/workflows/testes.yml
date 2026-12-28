@@ -17,8 +17,6 @@ jobs:
     env:
       # Valores de mentira, só para a API subir no teste
       MONGODB_URI: mongodb://localhost:27017/studyhub-teste
-      STUDYHUB_MAIL_USERNAME: teste
-      STUDYHUB_MAIL_PASSWORD: teste
       STUDYHUB_MERCADOPAGO_TOKEN: teste
     steps:
       - uses: actions/checkout@v4
