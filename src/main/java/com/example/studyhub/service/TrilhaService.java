@@ -460,16 +460,15 @@ public class TrilhaService {
     }
 
     /**
-     * Tira do plano o que o aluno pulou e põe na frente as matérias em que ele vai mal. Quando a prova tem peso
-     * por matéria, como a OAB, o nível muda o peso; quando não tem, muda a frequência com que ela aparece.
+     * Tira do plano o que o aluno pulou. Se ele disse como vai em alguma matéria, mistura todas: quanto maior o
+     * peso na prova e a dificuldade do aluno, mais cedo e mais vezes a matéria aparece.
      */
     private static List<Chave> noPlano(List<Chave> pendentes, PlanoTrilha plano) {
         Stream<Chave> temas = pendentes.stream()
                 .filter(c -> nivel(plano, c) != Nivel.PULAR && !plano.getPulados().contains(chavePulado(c)));
         if (plano.getNiveis().values().stream().allMatch(n -> n == Nivel.PULAR)) return temas.toList();
-        return temas.sorted(Comparator
-                .comparingDouble((Chave c) -> -c.disciplina().questoesNaProva() * prioridade(plano, c))
-                .thenComparingDouble(c -> (posicaoNaDisciplina(c) + 1.0) / prioridade(plano, c))).toList();
+        return temas.sorted(Comparator.comparingDouble(c -> (posicaoNaDisciplina(c) + 1.0)
+                / (Math.max(1, c.disciplina().questoesNaProva()) * prioridade(plano, c)))).toList();
     }
 
     private static Nivel nivel(PlanoTrilha plano, Chave chave) {
