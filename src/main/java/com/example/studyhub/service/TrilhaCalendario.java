@@ -16,8 +16,10 @@ public final class TrilhaCalendario {
     /** Dias finais antes da prova que ficam livres para revisão. */
     static final int DIAS_DE_REVISAO = 7;
 
+    private static final int DIAS_DE_REVISAO_NO_PLANO_CURTO = 3;
     private static final int MINUTOS_POR_TEMA = 45;
     private static final int ACERTO_PARA_SEGUIR = 60;
+    private static final int ACERTO_NA_RETA_FINAL = 80;
     private static final int DIAS_ATE_REFORCAR = 3;
 
     // O servidor roda em UTC: sem isto, o dia do aluno viraria às 21h.
@@ -51,11 +53,26 @@ public final class TrilhaCalendario {
     }
 
     /**
+     * Primeiro dia sem tema novo, só para revisar. O plano que já começa com a prova perto tem uma reta final
+     * menor, para sobrar tempo para os temas. "inicio" é null nos planos antigos.
+     */
+    public static LocalDate retaFinal(LocalDate inicio, LocalDate prova) {
+        long total = inicio == null ? Long.MAX_VALUE : ChronoUnit.DAYS.between(inicio, prova);
+        return prova.minusDays(total > DIAS_DE_REVISAO * 2 ? DIAS_DE_REVISAO
+                : Math.min(DIAS_DE_REVISAO_NO_PLANO_CURTO, total / 2));
+    }
+
+    /**
      * O tema concluído com menos de 60% de acertos volta 3 dias depois. "ultima" é a resposta mais antiga do
      * tema: quem parou no meio ao refazer continua com ele no plano.
      */
     public static boolean deveReforcar(int acertos, int total, LocalDate ultima, LocalDate hoje) {
         return acertos * 100 < total * ACERTO_PARA_SEGUIR && !ultima.plusDays(DIAS_ATE_REFORCAR).isAfter(hoje);
+    }
+
+    /** Na reta final não dá para esperar: volta todo tema abaixo de 80%, já no dia seguinte. */
+    public static boolean deveReforcarNaRetaFinal(int acertos, int total, LocalDate ultima, LocalDate hoje) {
+        return acertos * 100 < total * ACERTO_NA_RETA_FINAL && ultima.isBefore(hoje);
     }
 
     /**
@@ -76,12 +93,12 @@ public final class TrilhaCalendario {
 
     /**
      * Dia de cada tema pendente. "ritmo" diz quantos temas cabem em cada dia da semana; os dias livres e
-     * as folgas ficam de fora. Se o que cabe não basta para terminar, o que falta é dividido na mesma proporção.
+     * as folgas ficam de fora, e "fim" é o primeiro dia sem tema novo. Se o que cabe não basta para terminar, o que falta é dividido na mesma proporção.
      */
-    public static List<LocalDate> distribuir(int temasPendentes, LocalDate hoje, LocalDate prova,
+    public static List<LocalDate> distribuir(int temasPendentes, LocalDate hoje, LocalDate fim,
                                              Map<DayOfWeek, Integer> ritmo, Set<LocalDate> folgas) {
         List<LocalDate> datas = new ArrayList<>();
-        List<LocalDate> estudo = diasDeEstudo(hoje, prova, ritmo, folgas);
+        List<LocalDate> estudo = diasDeEstudo(hoje, fim, ritmo, folgas);
         int cabem = quantosCabem(estudo, ritmo);
         for (LocalDate dia : estudo) {
             int faltam = temasPendentes - datas.size();
@@ -99,15 +116,12 @@ public final class TrilhaCalendario {
     }
 
     /**
-     * Dias em que o aluno estuda temas novos. Se nenhum dos dias escolhidos cai antes da prova, usa todos:
+     * Dias em que o aluno estuda temas novos. Se nenhum dos dias escolhidos cai antes do fim, usa todos:
      * melhor um plano fora da rotina do que nenhum.
      */
-    static List<LocalDate> diasDeEstudo(LocalDate hoje, LocalDate prova, Map<DayOfWeek, Integer> ritmo,
+    static List<LocalDate> diasDeEstudo(LocalDate hoje, LocalDate fim, Map<DayOfWeek, Integer> ritmo,
                                         Set<LocalDate> folgas) {
-        long ateAProva = ChronoUnit.DAYS.between(hoje, prova);
-        if (ateAProva < 1) return List.of();
-        // Com a prova muito perto não sobra semana de revisão: usa todos os dias até a véspera.
-        LocalDate fim = ateAProva > DIAS_DE_REVISAO * 2 ? prova.minusDays(DIAS_DE_REVISAO) : prova;
+        if (!hoje.isBefore(fim)) return List.of();
         List<LocalDate> escolhidos = hoje.datesUntil(fim)
                 .filter(d -> ritmo.containsKey(d.getDayOfWeek()) && !folgas.contains(d)).toList();
         return escolhidos.isEmpty() ? hoje.datesUntil(fim).toList() : escolhidos;

@@ -45,13 +45,31 @@ class TrilhaCalendarioTest {
     }
 
     @Test
-    void cronogramaDeixaUmaSemanaLivreAntesDaProva() {
-        List<LocalDate> datas = TrilhaCalendario.distribuir(12, hoje, hoje.plusDays(67), TODOS, Set.of());
+    void cronogramaVaiAteARetaFinal() {
+        LocalDate prova = hoje.plusDays(67);
+        assertEquals(prova.minusDays(7), TrilhaCalendario.retaFinal(hoje, prova));
+        List<LocalDate> datas = TrilhaCalendario.distribuir(12, hoje, prova.minusDays(7), TODOS, Set.of());
         assertEquals(12, datas.size());
         assertEquals(hoje, datas.get(0));
         assertEquals(hoje.plusDays(11), datas.get(11));
-        List<LocalDate> cheio = TrilhaCalendario.distribuir(120, hoje, hoje.plusDays(67), TODOS, Set.of());
-        assertEquals(hoje.plusDays(59), cheio.get(119));
+        assertEquals(hoje.plusDays(59), TrilhaCalendario.distribuir(120, hoje, prova.minusDays(7), TODOS, Set.of()).get(119));
+    }
+
+    @Test
+    void planoCurtoTemRetaFinalMenor() {
+        LocalDate prova = hoje.plusDays(13);
+        assertEquals(prova.minusDays(3), TrilhaCalendario.retaFinal(hoje, prova));
+        assertEquals(prova.minusDays(7), TrilhaCalendario.retaFinal(hoje.minusDays(20), prova));
+        assertEquals(prova.minusDays(7), TrilhaCalendario.retaFinal(null, prova));
+        assertEquals(hoje.plusDays(1), TrilhaCalendario.retaFinal(hoje, hoje.plusDays(1)));
+        assertEquals(hoje.plusDays(1), TrilhaCalendario.retaFinal(hoje, hoje.plusDays(2)));
+    }
+
+    @Test
+    void naRetaFinalOTemaVoltaMaisCedo() {
+        assertTrue(TrilhaCalendario.deveReforcarNaRetaFinal(7, 10, hoje.minusDays(1), hoje));
+        assertFalse(TrilhaCalendario.deveReforcarNaRetaFinal(7, 10, hoje, hoje));
+        assertFalse(TrilhaCalendario.deveReforcarNaRetaFinal(8, 10, hoje.minusDays(9), hoje));
     }
 
     @Test

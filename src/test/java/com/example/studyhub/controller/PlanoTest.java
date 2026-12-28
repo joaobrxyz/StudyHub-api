@@ -3,10 +3,14 @@ package com.example.studyhub.controller;
 import com.example.studyhub.model.HistoricoQuestoes;
 import com.example.studyhub.model.PlanoTrilha;
 import com.example.studyhub.model.Questao;
+import com.example.studyhub.model.Simulado;
+import com.example.studyhub.model.TentativaSimulado;
 import com.example.studyhub.model.Usuario;
 import com.example.studyhub.repository.HistoricoRepository;
 import com.example.studyhub.repository.PlanoTrilhaRepository;
 import com.example.studyhub.repository.QuestaoRepository;
+import com.example.studyhub.repository.SimuladoRepository;
+import com.example.studyhub.repository.TentativaSimuladoRepository;
 import com.example.studyhub.repository.UsuarioRepository;
 import com.example.studyhub.service.JwtService;
 import com.example.studyhub.service.TrilhaCalendario;
@@ -44,6 +48,8 @@ class PlanoTest {
     @Autowired private QuestaoRepository questoes;
     @Autowired private PlanoTrilhaRepository planos;
     @Autowired private HistoricoRepository historico;
+    @Autowired private SimuladoRepository simulados;
+    @Autowired private TentativaSimuladoRepository tentativas;
     @Autowired private TrilhaService trilhas;
     @Autowired private JwtService jwt;
 
@@ -58,6 +64,8 @@ class PlanoTest {
         questoes.deleteAll();
         planos.deleteAll();
         historico.deleteAll();
+        simulados.deleteAll();
+        tentativas.deleteAll();
         for (String disciplina : List.of("Ética Profissional", "Direito Civil")) {
             Questao q = new Questao();
             q.setInstituicao("OAB - FGV");
@@ -139,7 +147,7 @@ class PlanoTest {
     void temaComPoucosAcertosVoltaEOsDiasPerdidosAparecem() throws Exception {
         salvar("{\"dataProva\":\"" + prova + "\"}");
         comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].faltas").value(0))
-                .andExpect(jsonPath("$[0].reforco").isEmpty());
+                .andExpect(jsonPath("$[0].reforcos.length()").value(0));
 
         // Plano de 5 dias atrás, com Civil errada há 4: três dias passaram em branco e o tema volta
         PlanoTrilha plano = planos.findAll().get(0);
@@ -149,12 +157,12 @@ class PlanoTest {
                 .findFirst().orElseThrow().getId();
         responder(civil, false, 4);
         comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].faltas").value(3))
-                .andExpect(jsonPath("$[0].reforco.tituloDisciplina").value("Direito Civil"))
-                .andExpect(jsonPath("$[0].reforco.acertos").value(0));
+                .andExpect(jsonPath("$[0].reforcos[0].tituloDisciplina").value("Direito Civil"))
+                .andExpect(jsonPath("$[0].reforcos[0].acertos").value(0));
 
         responder(civil, true, 0);
         comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].faltas").value(0))
-                .andExpect(jsonPath("$[0].reforco").isEmpty());
+                .andExpect(jsonPath("$[0].reforcos.length()").value(0));
     }
 
     @Test
@@ -205,6 +213,62 @@ class PlanoTest {
         agenda().andExpect(jsonPath("$.dias[35].temas.length()").value(1))
                 .andExpect(jsonPath("$.dias[35].temas[0].feito").value(true))
                 .andExpect(jsonPath("$.dias[36].temas[0].disciplina").value("direito-civil"));
+    }
+
+    @Test
+    void oDiaDeSimuladoNaoTemTemaNovo() throws Exception {
+        salvar("{\"dataProva\":\"" + prova + "\"}");
+        // O primeiro simulado tem o alvo 52 dias antes da prova: 7 dias da reta final mais três vezes 15
+        String rota = "/agenda/simulados/" + prova.minusDays(52) + "/dia";
+        mudar(rota, "{\"data\":\"" + hoje + "\"}", 204);
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].tipo").value("SIMULADO"))
+                .andExpect(jsonPath("$[0].metaTemas").value(0)).andExpect(jsonPath("$[0].proximoDia").isEmpty())
+                .andExpect(jsonPath("$[0].simulado.feito").value(false));
+        agenda().andExpect(jsonPath("$.dias[35].tipo").value("SIMULADO"))
+                .andExpect(jsonPath("$.dias[35].simulado.movido").value(true))
+                .andExpect(jsonPath("$.dias[36].temas[0].disciplina").value("etica-profissional"));
+        mudar("/agenda/simulados/" + prova + "/dia", "{\"data\":\"" + hoje + "\"}", 404);
+
+        // Simulado de outra trilha não conta; o desta marca como feito
+        entregarSimulado("enem");
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].simulado.feito").value(false));
+        entregarSimulado("oab");
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].simulado.feito").value(true))
+                .andExpect(jsonPath("$[0].metaTemas").value(0));
+        mudar(rota, "{\"data\":null}", 404);
+    }
+
+    @Test
+    void naRetaFinalNaoEntraTemaNovo() throws Exception {
+        comecouHa30Dias(hoje.plusDays(5));
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].metaTemas").value(0))
+                .andExpect(jsonPath("$[0].temasDeFora").value(2)).andExpect(jsonPath("$[0].proximoDia").isEmpty());
+        comConta("/trilhas/oab").andExpect(jsonPath("$.proximos.length()").value(2));
+        agenda().andExpect(jsonPath("$.dias[39].tipo").value("VESPERA"));
+        comecouHa30Dias(hoje.plusDays(1));
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].tipo").value("VESPERA"));
+
+        // Quem pede o plano na véspera ainda recebe os temas
+        previa("dataProva=" + hoje.plusDays(1)).andExpect(jsonPath("$.semana[0].tipo").value("ESTUDO"));
+    }
+
+    private void comecouHa30Dias(LocalDate prova) throws Exception {
+        salvar("{\"dataProva\":\"" + prova + "\"}");
+        PlanoTrilha plano = planos.findAll().get(0);
+        plano.setInicio(hoje.minusDays(30));
+        planos.save(plano);
+    }
+
+    private void entregarSimulado(String trilha) {
+        String usuario = usuarios.findAll().get(0).getId();
+        Simulado simulado = new Simulado();
+        simulado.setIdUser(usuario);
+        simulado.setTrilha(trilha);
+        TentativaSimulado tentativa = new TentativaSimulado();
+        tentativa.setUsuarioId(usuario);
+        tentativa.setSimuladoId(simulados.save(simulado).getId());
+        tentativa.setDataFim(LocalDateTime.now());
+        tentativas.save(tentativa);
     }
 
     private ResultActions agenda() throws Exception {

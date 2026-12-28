@@ -8,6 +8,7 @@ import com.example.studyhub.dto.DisciplinaTrilhaDTO.TemaResumo;
 import com.example.studyhub.dto.FolgaDTO;
 import com.example.studyhub.dto.MateriaDTO;
 import com.example.studyhub.dto.PlanoDoDiaDTO;
+import com.example.studyhub.dto.PlanoDoDiaDTO.Ajuste;
 import com.example.studyhub.dto.PlanoDoDiaDTO.Reforco;
 import com.example.studyhub.dto.PlanoDoDiaDTO.TemaDoDia;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
@@ -32,6 +33,8 @@ import com.example.studyhub.repository.QuestaoRepository;
 import com.example.studyhub.service.TrilhaCatalogo.Disciplina;
 import com.example.studyhub.service.TrilhaCatalogo.Tema;
 import com.example.studyhub.service.TrilhaCatalogo.Trilha;
+import com.example.studyhub.service.SimuladosDoPlano.Marcado;
+import com.example.studyhub.service.SimuladosDoPlano.Situacao;
 import com.example.studyhub.service.TrilhaProva.Prova;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.mongodb.core.MongoTemplate;
@@ -77,6 +80,8 @@ public class TrilhaService {
     private static final int DIAS_JA_ESTUDADOS = 35;
     private static final int MAXIMO_DE_FOLGAS = 60;
     private static final int TEMAS_POR_DIA_NA_PREVIA = 4;
+    private static final int REFORCOS_NA_RETA_FINAL = 3;
+    private static final int DIAS_COM_AVISO_DE_AJUSTE = 3;
 
     @Autowired
     private MongoTemplate mongoTemplate;
@@ -96,12 +101,38 @@ public class TrilhaService {
     @Autowired
     private FlashcardService flashcardService;
 
+    @Autowired
+    private SimuladosDoPlano simuladosDoPlano;
+
     // Guarda só os ids por tema: classificar o acervo a cada acesso seria caro na instância atual.
     // "acervo" tem todas as questões de cada disciplina; "ids", só as que entram nos temas.
     private record Baterias(Map<Chave, List<String>> ids, Map<Disciplina, List<String>> acervo,
                             Set<String> comImagem, Set<String> comResolucao) {}
 
     private record Chave(Disciplina disciplina, Tema tema) {}
+
+    /** O plano com o que é calculado uma vez por pedido. "reta" é o primeiro dia sem tema novo. */
+    private record Montagem(PlanoTrilha plano, Map<DayOfWeek, Integer> ritmo, LocalDate reta, Situacao simulados) {
+
+        /** Folgas e dias de simulado, em que não entra tema novo. */
+        Set<LocalDate> semTema() {
+            return Stream.concat(plano.getFolgas().stream(), simulados.marcados().stream()
+                    .filter(m -> m.ocupa(m.dia())).map(Marcado::dia)).collect(Collectors.toSet());
+        }
+
+        boolean naReta(LocalDate dia) {
+            return reta != null && !dia.isBefore(reta);
+        }
+
+        AgendaDTO.Tipo tipo(LocalDate dia, boolean temTema) {
+            if (temTema) return AgendaDTO.Tipo.ESTUDO;
+            if (plano.getFolgas().contains(dia)) return AgendaDTO.Tipo.FOLGA;
+            if (simulados.em(dia).isPresent()) return AgendaDTO.Tipo.SIMULADO;
+            if (dia.equals(plano.getDataProva().minusDays(1))) return AgendaDTO.Tipo.VESPERA;
+            if (!ritmo.containsKey(dia.getDayOfWeek())) return AgendaDTO.Tipo.LIVRE;
+            return naReta(dia) ? AgendaDTO.Tipo.RETA_FINAL : AgendaDTO.Tipo.REVISAO;
+        }
+    }
 
     private final Map<String, Baterias> cache = new ConcurrentHashMap<>();
 
@@ -136,7 +167,8 @@ public class TrilhaService {
             if (prova == null) continue;
             Map<Chave, List<String>> baterias = baterias(trilha);
             if (baterias.isEmpty()) continue;
-            planos.add(planoDoDia(trilha, baterias, historico(usuario, baterias.values()), cartoes, hoje, prova));
+            planos.add(planoDoDia(trilha, baterias, historico(usuario, baterias.values()), cartoes, hoje,
+                    montar(trilha, prova, usuario)));
         }
         planos.sort(Comparator.comparing(PlanoDoDiaDTO::dataProva));
         return planos;
@@ -144,12 +176,12 @@ public class TrilhaService {
 
     private PlanoDoDiaDTO planoDoDia(Trilha trilha, Map<Chave, List<String>> baterias,
                                      Map<String, HistoricoQuestoes> historico, Map<String, Integer> cartoes,
-                                     LocalDate hoje, PlanoTrilha plano) {
+                                     LocalDate hoje, Montagem montagem) {
+        PlanoTrilha plano = montagem.plano();
         LocalDate prova = plano.getDataProva();
-        Map<DayOfWeek, Integer> ritmo = ritmo(plano);
-        List<Chave> pendentes = noPlano(pendentes(baterias, historico), plano);
+        List<Chave> pendentes = noPlano(pendentes(baterias, historico), montagem);
         List<Chave> feitos = concluidosHoje(baterias, historico, hoje);
-        SortedMap<LocalDate, List<Chave>> agenda = agenda(pendentes, feitos.size(), plano, hoje);
+        SortedMap<LocalDate, List<Chave>> agenda = agenda(pendentes, feitos.size(), montagem, hoje);
         List<Chave> paraHoje = agenda.getOrDefault(hoje, List.of());
         int meta = feitos.size() + paraHoje.size();
         // Com a meta cumprida, hoje continua sendo dia de estudo
@@ -163,22 +195,55 @@ public class TrilhaService {
                         feitos.contains(c)))
                 .toList();
 
+        AgendaDTO.Tipo tipo = montagem.tipo(hoje, meta > 0);
+        List<Marcado> marcados = montagem.simulados().marcados();
+        AgendaDTO.Simulado simulado = montagem.simulados().em(hoje)
+                .or(() -> marcados.stream().filter(m -> m.atrasado(hoje)).reduce((a, b) -> b))
+                .map(TrilhaService::paraDTO).orElse(null);
+
         return new PlanoDoDiaDTO(trilha.slug(), prova,
                 (int) ChronoUnit.DAYS.between(hoje, prova),
                 meta, feitos.size(), idsParaRevisar(historico.values(), hoje).size(),
                 cartoes.getOrDefault(trilha.slug(), 0),
-                hoje.equals(proximoDia) ? null : proximoDia, temas,
-                hoje.equals(proximoDia) ? faltas(plano, historico.values(), hoje, ritmo) : 0,
-                proximoDia == null || hoje.equals(proximoDia) ? reforco(baterias, historico, plano, hoje) : null);
+                hoje.equals(proximoDia) || tipo == AgendaDTO.Tipo.SIMULADO ? null : proximoDia, temas,
+                hoje.equals(proximoDia) ? faltas(plano, historico.values(), hoje, montagem.ritmo()) : 0,
+                tipo == AgendaDTO.Tipo.SIMULADO || tipo == AgendaDTO.Tipo.VESPERA || !hoje.equals(proximoDia) && proximoDia != null
+                        ? List.of() : reforcos(baterias, historico, montagem, hoje),
+                tipo, simulado,
+                montagem.naReta(hoje) ? pendentes.size() - agenda.values().stream().mapToInt(List::size).sum() : 0,
+                ajuste(pendentes, montagem, hoje));
+    }
+
+    /** O que o último simulado mudou. Aparece por alguns dias, enquanto ainda há tema para reordenar. */
+    private static Ajuste ajuste(List<Chave> pendentes, Montagem montagem, LocalDate hoje) {
+        LocalDate ultimo = montagem.simulados().ultimo();
+        if (ultimo == null || ultimo.plusDays(DIAS_COM_AVISO_DE_AJUSTE).isBefore(hoje) || montagem.naReta(hoje)) return null;
+        Map<String, Double> pesos = montagem.simulados().pesos();
+        List<Disciplina> materias = pendentes.stream().map(Chave::disciplina).distinct().toList();
+        List<String> antes = materias.stream().filter(d -> pesos.getOrDefault(d.slug(), 1.0) > 1).map(Disciplina::titulo).toList();
+        List<String> depois = materias.stream().filter(d -> pesos.getOrDefault(d.slug(), 1.0) < 1).map(Disciplina::titulo).toList();
+        return antes.isEmpty() && depois.isEmpty() ? null : new Ajuste(antes, depois);
+    }
+
+    private static AgendaDTO.Simulado paraDTO(Marcado m) {
+        return new AgendaDTO.Simulado(m.alvo(), m.dia(), m.parte(), m.retaFinal(), m.feitoEm() != null, m.movido());
+    }
+
+    private Montagem montar(Trilha trilha, PlanoTrilha plano, Usuario usuario) {
+        Map<DayOfWeek, Integer> ritmo = ritmo(plano);
+        return new Montagem(plano, ritmo,
+                plano.getDataProva() == null ? null : TrilhaCalendario.retaFinal(plano.getInicio(), plano.getDataProva()),
+                simuladosDoPlano.carregar(usuario, trilha.slug(), plano, ritmo, carregarBaterias(trilha).acervo()));
     }
 
     /**
-     * O que estudar em cada dia, de hoje até a véspera da prova. Primeiro entram os temas que o aluno pôs em um
+     * O que estudar em cada dia, de hoje até a reta final. Primeiro entram os temas que o aluno pôs em um
      * dia; os outros completam o que cabe em cada um, na ordem do plano. O tema movido que ficou para trás
      * passa à frente dos outros.
      */
-    private SortedMap<LocalDate, List<Chave>> agenda(List<Chave> pendentes, int feitosHoje, PlanoTrilha plano,
+    private SortedMap<LocalDate, List<Chave>> agenda(List<Chave> pendentes, int feitosHoje, Montagem montagem,
                                                      LocalDate hoje) {
+        PlanoTrilha plano = montagem.plano();
         SortedMap<LocalDate, List<Chave>> agenda = new TreeMap<>();
         LocalDate prova = plano.getDataProva();
         if (prova == null || !prova.isAfter(hoje)) return agenda;
@@ -195,7 +260,7 @@ public class TrilhaService {
 
         // Conta os feitos hoje como se ainda faltassem, para a meta não mudar ao longo do dia
         Map<LocalDate, Long> vagas = TrilhaCalendario.distribuir(
-                        pendentes.size() + feitosHoje, hoje, prova, ritmo(plano), plano.getFolgas()).stream()
+                        pendentes.size() + feitosHoje, hoje, montagem.reta(), montagem.ritmo(), montagem.semTema()).stream()
                 .collect(Collectors.groupingBy(d -> d, TreeMap::new, Collectors.counting()));
         Iterator<Chave> proximo = livres.iterator();
         vagas.forEach((dia, total) -> {
@@ -220,9 +285,9 @@ public class TrilhaService {
         List<Chave> semTerminar = pendentes(baterias, historico);
         Map<LocalDate, List<Chave>> feitos = baterias.keySet().stream().filter(c -> !semTerminar.contains(c))
                 .collect(Collectors.groupingBy(c -> diaDaUltimaResposta(baterias.get(c), historico)));
-        SortedMap<LocalDate, List<Chave>> agenda = agenda(noPlano(semTerminar, plano),
-                concluidosHoje(baterias, historico, hoje).size(), plano, hoje);
-        Map<DayOfWeek, Integer> ritmo = ritmo(plano);
+        Montagem montagem = montar(trilha, plano, usuario);
+        SortedMap<LocalDate, List<Chave>> agenda = agenda(noPlano(semTerminar, montagem),
+                concluidosHoje(baterias, historico, hoje).size(), montagem, hoje);
 
         List<AgendaDTO.Dia> dias = hoje.minusDays(DIAS_JA_ESTUDADOS).datesUntil(prova).map(dia -> {
             List<AgendaDTO.Tema> temas = Stream.of(feitos, agenda)
@@ -230,23 +295,33 @@ public class TrilhaService {
                             c.disciplina().slug(), c.disciplina().titulo(), c.tema().slug(), c.tema().titulo(),
                             baterias.get(c).size(), respondidas(baterias.get(c), historico), m == feitos,
                             m == agenda && dia.equals(plano.getMovidos().get(nomeDoTema(c)))))).toList();
-            AgendaDTO.Tipo tipo = !temas.isEmpty() ? AgendaDTO.Tipo.ESTUDO
-                    : plano.getFolgas().contains(dia) ? AgendaDTO.Tipo.FOLGA
-                    : !ritmo.containsKey(dia.getDayOfWeek()) ? AgendaDTO.Tipo.LIVRE : AgendaDTO.Tipo.REVISAO;
-            return new AgendaDTO.Dia(dia, tipo, temas);
+            return new AgendaDTO.Dia(dia, montagem.tipo(dia, !temas.isEmpty()), temas,
+                    montagem.simulados().em(dia).map(TrilhaService::paraDTO).orElse(null));
         }).toList();
         return new AgendaDTO(hoje, prova, dias);
     }
 
     public void moverTema(String slug, String disciplinaSlug, String temaSlug, Usuario usuario, LocalDate dia) {
-        String tema = nomeDoTema(buscarTema(buscarTrilha(slug), disciplinaSlug, temaSlug));
+        mudarDeDia(nomeDoTema(buscarTema(buscarTrilha(slug), disciplinaSlug, temaSlug)), planoComData(slug, usuario), dia);
+    }
+
+    /** "alvo" é a identificação do simulado, que vem na agenda. */
+    public void moverSimulado(String slug, LocalDate alvo, Usuario usuario, LocalDate dia) {
         PlanoTrilha plano = planoComData(slug, usuario);
+        if (montar(buscarTrilha(slug), plano, usuario).simulados().marcados().stream()
+                .noneMatch(m -> m.alvo().equals(alvo) && m.feitoEm() == null)) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Este simulado não está no plano.");
+        }
+        mudarDeDia(SimuladosDoPlano.chave(alvo), plano, dia);
+    }
+
+    private void mudarDeDia(String item, PlanoTrilha plano, LocalDate dia) {
         if (dia == null) {
-            plano.getMovidos().remove(tema);
+            plano.getMovidos().remove(item);
         } else {
             conferirDia(dia, plano);
-            plano.getMovidos().put(tema, dia);
-            // Quem põe um tema em uma folga quer estudar nesse dia
+            plano.getMovidos().put(item, dia);
+            // Quem põe algo em uma folga quer estudar nesse dia
             plano.getFolgas().remove(dia);
         }
         planoRepository.save(plano);
@@ -304,20 +379,32 @@ public class TrilhaService {
         return TrilhaCalendario.diasPerdidos(ultima, hoje, ritmo, plano.getFolgas());
     }
 
-    /** O tema concluído com pior resultado que já é hora de refazer. Um por dia, para não tomar o lugar dos novos. */
-    private Reforco reforco(Map<Chave, List<String>> baterias, Map<String, HistoricoQuestoes> historico,
-                            PlanoTrilha plano, LocalDate hoje) {
-        return noPlano(List.copyOf(baterias.keySet()), plano).stream()
+    /**
+     * Temas concluídos que já é hora de refazer, do pior resultado para o melhor. Um por dia, para não tomar o
+     * lugar dos novos; na reta final, quando não há novos, até três.
+     */
+    private List<Reforco> reforcos(Map<Chave, List<String>> baterias, Map<String, HistoricoQuestoes> historico,
+                                   Montagem montagem, LocalDate hoje) {
+        boolean reta = montagem.naReta(hoje);
+        int limite = !reta ? 1 : montagem.plano().getMinutos() == null ? REFORCOS_NA_RETA_FINAL
+                : Math.min(REFORCOS_NA_RETA_FINAL, montagem.ritmo().getOrDefault(hoje.getDayOfWeek(), 0));
+        return noPlano(List.copyOf(baterias.keySet()), montagem).stream()
                 .filter(c -> baterias.get(c).stream().allMatch(id ->
                         historico.containsKey(id) && historico.get(id).getUltimaResolucao() != null))
-                .filter(c -> TrilhaCalendario.deveReforcar(acertos(baterias.get(c), historico), baterias.get(c).size(),
-                        baterias.get(c).stream().map(id -> TrilhaCalendario.dia(historico.get(id).getUltimaResolucao()))
-                                .min(Comparator.naturalOrder()).orElseThrow(), hoje))
-                .min(Comparator.comparingDouble(c ->
+                .filter(c -> {
+                    int acertos = acertos(baterias.get(c), historico), total = baterias.get(c).size();
+                    LocalDate ultima = baterias.get(c).stream()
+                            .map(id -> TrilhaCalendario.dia(historico.get(id).getUltimaResolucao()))
+                            .min(Comparator.naturalOrder()).orElseThrow();
+                    return reta ? TrilhaCalendario.deveReforcarNaRetaFinal(acertos, total, ultima, hoje)
+                            : TrilhaCalendario.deveReforcar(acertos, total, ultima, hoje);
+                })
+                .sorted(Comparator.comparingDouble(c ->
                         (double) acertos(baterias.get(c), historico) / baterias.get(c).size()))
+                .limit(limite)
                 .map(c -> new Reforco(c.disciplina().slug(), c.disciplina().titulo(), c.tema().slug(), c.tema().titulo(),
                         acertos(baterias.get(c), historico), baterias.get(c).size()))
-                .orElse(null);
+                .toList();
     }
 
     // Só a primeira resposta conta: rever hoje um tema antigo não o torna concluído hoje.
@@ -374,12 +461,14 @@ public class TrilhaService {
         LocalDate hoje = TrilhaCalendario.hoje();
         PlanoTrilha plano = plano(slug, usuario);
         LocalDate dataProva = plano.getDataProva();
-        List<Chave> aEstudar = noPlano(pendentes, plano);
-        Map<DayOfWeek, Integer> ritmo = ritmo(plano);
+        Montagem montagem = montar(trilha, plano, usuario);
+        List<Chave> aEstudar = noPlano(pendentes, montagem);
+        Map<DayOfWeek, Integer> ritmo = montagem.ritmo();
         List<LocalDate> datas = dataProva == null ? List.of()
-                : TrilhaCalendario.distribuir(aEstudar.size(), hoje, dataProva, ritmo, plano.getFolgas());
-        List<Chave> proximos = dataProva == null ? aEstudar
-                : agenda(aEstudar, 0, plano, hoje).values().stream().flatMap(List::stream).toList();
+                : TrilhaCalendario.distribuir(aEstudar.size(), hoje, montagem.reta(), ritmo, montagem.semTema());
+        List<Chave> agendados = agenda(aEstudar, 0, montagem, hoje).values().stream().flatMap(List::stream).toList();
+        // Na reta final não há tema marcado, mas o aluno ainda pode abrir os que faltaram
+        List<Chave> proximos = agendados.isEmpty() ? aEstudar : agendados;
 
         List<DisciplinaResumo> disciplinas = new ArrayList<>();
         for (Disciplina disciplina : trilha.disciplinas()) {
@@ -400,7 +489,7 @@ public class TrilhaService {
                 idsParaRevisar(historico.values(), hoje).size(),
                 baterias.size(), baterias.size() - pendentes.size(),
                 dataProva == null ? null : temasPorDia(datas, ritmo),
-                nosProximosDias(datas, hoje), faltaTempo(aEstudar.size(), hoje, plano),
+                nosProximosDias(datas, hoje), faltaTempo(aEstudar.size(), hoje, montagem),
                 proximos.stream().limit(3).map(c -> new ProximoTema(
                         c.disciplina().slug(), c.disciplina().titulo(), c.tema().slug(), c.tema().titulo())).toList(),
                 disciplinas);
@@ -414,11 +503,12 @@ public class TrilhaService {
 
         // O calendário considera a trilha inteira, não só esta disciplina.
         PlanoTrilha plano = plano(slug, usuario);
-        List<Chave> pendentes = noPlano(pendentes(baterias, historico), plano);
+        Montagem montagem = montar(trilha, plano, usuario);
+        List<Chave> pendentes = noPlano(pendentes(baterias, historico), montagem);
         Map<Chave, LocalDate> datas = new HashMap<>();
         if (plano.getDataProva() != null) {
             LocalDate hoje = TrilhaCalendario.hoje();
-            agenda(pendentes, concluidosHoje(baterias, historico, hoje).size(), plano, hoje)
+            agenda(pendentes, concluidosHoje(baterias, historico, hoje).size(), montagem, hoje)
                     .forEach((dia, doDia) -> doDia.forEach(c -> datas.put(c, dia)));
         }
 
@@ -531,6 +621,8 @@ public class TrilhaService {
         if (dto.dataProva() != null) {
             plano.setFolgas(anterior.getFolgas());
             plano.setMovidos(anterior.getMovidos());
+            // Outra data de prova é outro plano; com a mesma, os simulados e a reta final não mudam de lugar
+            plano.setInicio(dto.dataProva().equals(anterior.getDataProva()) ? anterior.getInicio() : TrilhaCalendario.hoje());
         }
         if (plano.getDataProva() == null && plano.getPulados().isEmpty()) planoRepository.deleteById(plano.getId());
         else planoRepository.save(plano);
@@ -558,12 +650,15 @@ public class TrilhaService {
         PlanoTrilha plano = new PlanoTrilha();
         preencher(plano, trilha, dto);
         LocalDate hoje = TrilhaCalendario.hoje();
+        plano.setInicio(hoje);
         LocalDate dataProva = plano.getDataProva();
         Map<DayOfWeek, Integer> ritmo = ritmo(plano);
+        Montagem montagem = new Montagem(plano, ritmo, TrilhaCalendario.retaFinal(hoje, dataProva), new Situacao(
+                SimuladosDoPlano.marcar(plano, ritmo, "enem".equals(slug), hoje), Map.of(), null));
         Map<Chave, List<String>> baterias = baterias(trilha);
-        List<Chave> temas = noPlano(pendentes(baterias, Map.of()), plano);
-        List<LocalDate> datas = TrilhaCalendario.distribuir(temas.size(), hoje, dataProva, ritmo, Set.of());
-        Set<LocalDate> estudo = Set.copyOf(TrilhaCalendario.diasDeEstudo(hoje, dataProva, ritmo, Set.of()));
+        List<Chave> temas = noPlano(pendentes(baterias, Map.of()), montagem);
+        List<LocalDate> datas = TrilhaCalendario.distribuir(temas.size(), hoje, montagem.reta(), ritmo, montagem.semTema());
+        Set<LocalDate> estudo = Set.copyOf(TrilhaCalendario.diasDeEstudo(hoje, montagem.reta(), ritmo, montagem.semTema()));
 
         LocalDate fim = hoje.plusDays(DIAS_NA_PREVIA);
         List<PreviaPlanoDTO.Dia> semana = hoje.datesUntil(fim.isBefore(dataProva) ? fim : dataProva).map(dia -> {
@@ -573,10 +668,10 @@ public class TrilhaService {
                     temas.stream().skip(Math.max(primeiro, 0)).limit(Math.min(total, TEMAS_POR_DIA_NA_PREVIA))
                             .map(c -> new PreviaPlanoDTO.Tema(
                                     c.disciplina().titulo(), c.tema().titulo(), baterias.get(c).size()))
-                            .toList());
+                            .toList(), montagem.tipo(dia, total > 0));
         }).toList();
         return new PreviaPlanoDTO(slug, dataProva, (int) ChronoUnit.DAYS.between(hoje, dataProva), temas.size(),
-                temasPorDia(datas, ritmo), nosProximosDias(datas, hoje), faltaTempo(temas.size(), hoje, plano),
+                temasPorDia(datas, ritmo), nosProximosDias(datas, hoje), faltaTempo(temas.size(), hoje, montagem),
                 datas.isEmpty() ? null : datas.get(datas.size() - 1), semana);
     }
 
@@ -634,15 +729,18 @@ public class TrilhaService {
     }
 
     /**
-     * Tira do plano o que o aluno pulou. Se ele disse como vai em alguma matéria, mistura todas: quanto maior o
-     * peso na prova e a dificuldade do aluno, mais cedo e mais vezes a matéria aparece.
+     * Tira do plano o que o aluno pulou. Se ele disse como vai em alguma matéria ou já fez um simulado, mistura
+     * todas: quanto maior o peso na prova e a dificuldade do aluno, mais cedo e mais vezes a matéria aparece.
      */
-    private static List<Chave> noPlano(List<Chave> pendentes, PlanoTrilha plano) {
+    private static List<Chave> noPlano(List<Chave> pendentes, Montagem montagem) {
+        PlanoTrilha plano = montagem.plano();
+        Map<String, Double> pesos = montagem.simulados().pesos();
         Stream<Chave> temas = pendentes.stream()
                 .filter(c -> nivel(plano, c) != Nivel.PULAR && !plano.getPulados().contains(nomeDoTema(c)));
-        if (plano.getNiveis().values().stream().allMatch(n -> n == Nivel.PULAR)) return temas.toList();
+        if (pesos.isEmpty() && plano.getNiveis().values().stream().allMatch(n -> n == Nivel.PULAR)) return temas.toList();
         return temas.sorted(Comparator.comparingDouble(c -> (posicaoNaDisciplina(c) + 1.0)
-                / (Math.max(1, c.disciplina().questoesNaProva()) * prioridade(plano, c)))).toList();
+                / (Math.max(1, c.disciplina().questoesNaProva()) * prioridade(plano, c)
+                * pesos.getOrDefault(c.disciplina().slug(), 1.0)))).toList();
     }
 
     private static Nivel nivel(PlanoTrilha plano, Chave chave) {
@@ -672,11 +770,10 @@ public class TrilhaService {
     }
 
     /** O aluno disse quanto tempo tem, e ele não dá para todos os temas. */
-    private static boolean faltaTempo(int temas, LocalDate hoje, PlanoTrilha plano) {
-        if (plano.getDataProva() == null || plano.getMinutos() == null) return false;
-        Map<DayOfWeek, Integer> ritmo = ritmo(plano);
+    private static boolean faltaTempo(int temas, LocalDate hoje, Montagem montagem) {
+        if (montagem.reta() == null || montagem.naReta(hoje) || montagem.plano().getMinutos() == null) return false;
         return temas > TrilhaCalendario.quantosCabem(
-                TrilhaCalendario.diasDeEstudo(hoje, plano.getDataProva(), ritmo, plano.getFolgas()), ritmo);
+                TrilhaCalendario.diasDeEstudo(hoje, montagem.reta(), montagem.ritmo(), montagem.semTema()), montagem.ritmo());
     }
 
     public AulaTrilha salvarAula(String slug, String disciplinaSlug, String temaSlug, AulaTrilhaDTO dto) {

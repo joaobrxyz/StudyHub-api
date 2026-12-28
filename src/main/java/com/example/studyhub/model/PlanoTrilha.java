@@ -20,6 +20,7 @@ public class PlanoTrilha {
     @Id
     private String id;
     private LocalDate dataProva; // Null quando só há temas pulados
+    private LocalDate inicio; // Dia em que o aluno escolheu esta data de prova; null nos planos antigos
     private LocalDate atualizadoEm; // Dia em que o aluno criou ou mudou o plano
     private List<Integer> dias; // 1 é segunda e 7 é domingo; null quando estuda todos os dias
     private List<Integer> minutos; // De segunda a domingo; null quando o aluno não informou o tempo
@@ -27,7 +28,8 @@ public class PlanoTrilha {
     private Set<String> pulados = new HashSet<>(); // Temas que o aluno já sabe, como "historia/antiguidade"
 
     private Set<LocalDate> folgas = new HashSet<>(); // Dias que o aluno tirou do plano, como uma viagem
-    private Map<String, LocalDate> movidos = new HashMap<>(); // Dia que o aluno escolheu para um tema
+    // Dia que o aluno escolheu para um tema ou para um simulado, como "simulado/2027-01-03"
+    private Map<String, LocalDate> movidos = new HashMap<>();
 
     public PlanoTrilha() {}
 
@@ -43,6 +45,8 @@ public class PlanoTrilha {
     public void setId(String id) { this.id = id; }
     public LocalDate getDataProva() { return dataProva; }
     public void setDataProva(LocalDate dataProva) { this.dataProva = dataProva; }
+    public LocalDate getInicio() { return inicio; }
+    public void setInicio(LocalDate inicio) { this.inicio = inicio; }
     public LocalDate getAtualizadoEm() { return atualizadoEm; }
     public void setAtualizadoEm(LocalDate atualizadoEm) { this.atualizadoEm = atualizadoEm; }
     public List<Integer> getDias() { return dias; }

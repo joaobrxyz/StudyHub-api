@@ -159,6 +159,14 @@ public class TrilhaController {
         return ResponseEntity.noContent().build();
     }
 
+    @PutMapping("/{slug}/agenda/simulados/{alvo}/dia")
+    public ResponseEntity<Void> moverSimulado(@PathVariable String slug,
+                                              @PathVariable @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate alvo,
+                                              @RequestBody MoverTemaDTO dto) {
+        trilhaService.moverSimulado(slug, alvo, usuarioService.verificarAutenticacao(), dto.data());
+        return ResponseEntity.noContent().build();
+    }
+
     @PutMapping("/{slug}/disciplinas/{disciplina}/temas/{tema}/dia")
     public ResponseEntity<Void> moverTema(@PathVariable String slug, @PathVariable String disciplina,
                                           @PathVariable String tema, @RequestBody MoverTemaDTO dto) {
