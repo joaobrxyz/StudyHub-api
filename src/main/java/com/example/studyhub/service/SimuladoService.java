@@ -152,7 +152,10 @@ public class SimuladoService {
 
     /** Sorteia um simulado da trilha. Usa o mesmo limite mensal dos automáticos. */
     public Simulado gerarProva(String trilha, String provaSlug, Usuario usuario) {
-        TrilhaProva.Prova prova = trilhaService.buscarProva(trilha, provaSlug);
+        return sortear(trilha, trilhaService.buscarProva(trilha, provaSlug), usuario);
+    }
+
+    private Simulado sortear(String trilha, TrilhaProva.Prova prova, Usuario usuario) {
         verificarLimiteMensal(usuario);
 
         List<String> anteriores = repository.findByIdUserOrderByDataDesc(usuario.getId()).stream()
@@ -172,6 +175,12 @@ public class SimuladoService {
 
         descontarLimiteMensal(usuario);
         return salvo;
+    }
+
+    /** Simulado de um curso superior, só com as matérias pedidas. Usa o mesmo limite mensal dos outros. */
+    public Simulado gerarDoCurso(String trilha, List<String> materias, int questoes, Usuario usuario) {
+        TrilhaProva.Prova formato = trilhaService.montarFormatoDoCurso(trilha, materias, questoes);
+        return sortear(trilha, formato, usuario);
     }
 
     /** Prova real de um ano, na ordem da cor escolhida. Usa o mesmo limite mensal dos sorteados. */
@@ -295,7 +304,7 @@ public class SimuladoService {
         double somaPesos = 0;
         for (Questao q : questoes) {
 
-            String diff = q.getDificuldade().toString();
+            String diff = String.valueOf(q.getDificuldade()); // Pode faltar no banco
 
             if ("FACIL".equals(diff)) somaPesos += 1;
             else if ("MEDIO".equals(diff)) somaPesos += 2;

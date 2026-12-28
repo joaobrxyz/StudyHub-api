@@ -39,6 +39,8 @@ final class TrilhaProva {
         }
     }
 
+    static final String DO_CURSO = "curso";
+
     private static final List<Bloco> OAB = TrilhaCatalogo.buscar("oab").orElseThrow().disciplinas().stream()
             .map(d -> Bloco.de(d.questoesNaProva(), d.slug())).toList();
 
@@ -58,8 +60,10 @@ final class TrilhaProva {
                     Bloco.de(12, "raciocinio-logico"), Bloco.de(10, "lingua-portuguesa"),
                     Bloco.de(8, "direito-administrativo"), Bloco.de(6, "direito-constitucional"),
                     Bloco.de(14, "tecnologia-da-informacao")))),
-            "engenharia-de-software", List.of(porDisciplina(
-                    "engenharia-de-software", "Simulado Engenharia de Software", 5, 135)));
+            "direito", List.of(doCurso("direito", "Simulado de Direito", 75)),
+            "engenharia-de-software", List.of(
+                    porDisciplina("engenharia-de-software", "Simulado Engenharia de Software", 5, 135),
+                    doCurso("engenharia-de-software", "Simulado de Engenharia de Software", 60)));
 
     private TrilhaProva() {}
 
@@ -90,6 +94,22 @@ final class TrilhaProva {
                 Bloco.de(5, lingua),
                 Bloco.de(40, "lingua-portuguesa", "literatura", "artes-e-educacao-fisica"),
                 Bloco.de(45, "historia", "geografia", "filosofia", "sociologia")));
+    }
+
+    /** Curso superior: o aluno escolhe as matérias e o tamanho. Aqui fica só o tempo, para cada 20 questões. */
+    private static Prova doCurso(String trilha, String titulo, int minutos) {
+        return new Prova(DO_CURSO, titulo, minutos, null, List.of(new Bloco(20, TrilhaCatalogo.buscar(trilha).orElseThrow()
+                .disciplinas().stream().map(Disciplina::slug).toList())));
+    }
+
+    /** Divide as questões entre as matérias; as primeiras ficam com o que sobra. */
+    static List<Bloco> dividir(List<String> materias, int questoes) {
+        List<Bloco> blocos = new ArrayList<>();
+        for (int i = 0; i < materias.size(); i++) {
+            int parte = questoes / materias.size() + (i < questoes % materias.size() ? 1 : 0);
+            if (parte > 0) blocos.add(Bloco.de(parte, materias.get(i)));
+        }
+        return blocos;
     }
 
     private static Prova porDisciplina(String trilha, String titulo, int questoes, int minutos) {

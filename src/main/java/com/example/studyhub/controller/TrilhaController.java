@@ -122,6 +122,15 @@ public class TrilhaController {
         return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("id", simulado.getId()));
     }
 
+    @PostMapping("/{slug}/simulado-do-curso")
+    public ResponseEntity<Map<String, String>> gerarDoCurso(@PathVariable String slug,
+                                                            @RequestParam List<String> materias,
+                                                            @RequestParam int questoes) {
+        Simulado simulado = simuladoService.gerarDoCurso(
+                slug, materias, questoes, usuarioService.verificarAutenticacao());
+        return ResponseEntity.status(HttpStatus.CREATED).body(Map.of("id", simulado.getId()));
+    }
+
     /** Prova real, como a amarela do 1º dia do ENEM 2026. Na OAB, "ano" é o número do exame. */
     @PostMapping("/{slug}/prova-real")
     public ResponseEntity<Map<String, String>> gerarProvaReal(@PathVariable String slug,

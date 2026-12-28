@@ -79,6 +79,8 @@ public class TrilhaService {
 
     static final int QUESTOES_POR_TEMA = 10;
     private static final int TEMAS_NO_PLANO_DO_DIA = 6;
+    private static final int MINIMO_NO_SIMULADO_DO_CURSO = 5;
+    private static final int MAXIMO_NO_SIMULADO_DO_CURSO = 60;
     private static final int ITENS_NA_DEMONSTRACAO = 5;
     private static final int DIAS_NA_PREVIA = 7;
     private static final int DIAS_JA_ESTUDADOS = 35;
@@ -217,7 +219,7 @@ public class TrilhaService {
 
         return new PlanoDoDiaDTO(trilha.slug(), prova,
                 (int) ChronoUnit.DAYS.between(hoje, prova),
-                meta, feitos.size(), idsParaRevisar(historico.values(), hoje).size(),
+                meta, feitos.size(), idsParaRevisar(daRevisao(baterias, historico, plano), hoje).size(),
                 cartoes.getOrDefault(trilha.trilhaDosCartoes(), 0),
                 hoje.equals(proximoDia) || tipo == AgendaDTO.Tipo.SIMULADO ? null : proximoDia, temas,
                 hoje.equals(proximoDia) ? faltas(plano, historico.values(), hoje, montagem.ritmo()) : 0,
@@ -540,7 +542,7 @@ public class TrilhaService {
                 disciplinas.stream().mapToInt(DisciplinaResumo::totalQuestoes).sum(),
                 disciplinas.stream().mapToInt(DisciplinaResumo::respondidas).sum(),
                 disciplinas.stream().mapToInt(DisciplinaResumo::acertos).sum(),
-                idsParaRevisar(historico.values(), hoje).size(),
+                idsParaRevisar(daRevisao(baterias, historico, plano), hoje).size(),
                 baterias.size(), baterias.size() - pendentes.size(),
                 dataProva == null ? null : temasPorDia(datas, ritmo),
                 nosProximosDias(datas, hoje), faltaTempo(aEstudar.size(), hoje, montagem),
@@ -612,8 +614,18 @@ public class TrilhaService {
     }
 
     public List<Questao> questoesParaRevisar(String slug, Usuario usuario) {
-        Map<String, HistoricoQuestoes> historico = historico(usuario, baterias(buscarTrilha(slug)).values());
-        return carregarQuestoes(idsParaRevisar(historico.values(), TrilhaCalendario.hoje()), usuario);
+        Map<Chave, List<String>> baterias = baterias(buscarTrilha(slug));
+        Map<String, HistoricoQuestoes> historico = historico(usuario, baterias.values());
+        return carregarQuestoes(idsParaRevisar(
+                daRevisao(baterias, historico, plano(slug, usuario)), TrilhaCalendario.hoje()), usuario);
+    }
+
+    /** No curso superior, a revisão fica nas matérias do semestre. */
+    private static Collection<HistoricoQuestoes> daRevisao(Map<Chave, List<String>> baterias,
+                                                           Map<String, HistoricoQuestoes> historico, PlanoTrilha plano) {
+        if (plano.getMaterias() == null) return historico.values();
+        return baterias.entrySet().stream().filter(e -> plano.getMaterias().contains(e.getKey().disciplina().slug()))
+                .flatMap(e -> e.getValue().stream()).map(historico::get).filter(Objects::nonNull).toList();
     }
 
     /**
@@ -641,6 +653,21 @@ public class TrilhaService {
     Prova buscarProva(String slug, String prova) {
         return TrilhaProva.buscar(slug, prova)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Simulado não encontrado."));
+    }
+
+    /** Matérias e tamanho pedidos pelo aluno, com o tempo do curso. */
+    Prova montarFormatoDoCurso(String slug, List<String> pedidas, int questoes) {
+        if (!buscarTrilha(slug).curso()) throw invalido("Esta trilha tem um simulado próprio.");
+        List<String> materias = pedidas == null ? List.of() : pedidas.stream().distinct().toList();
+        Set<String> comQuestoes = materias(slug).stream().map(MateriaDTO::slug).collect(Collectors.toSet());
+        if (materias.isEmpty() || !comQuestoes.containsAll(materias)) {
+            throw invalido("Escolha pelo menos uma matéria do curso.");
+        }
+        if (questoes < MINIMO_NO_SIMULADO_DO_CURSO || questoes > MAXIMO_NO_SIMULADO_DO_CURSO) {
+            throw invalido("Escolha de " + MINIMO_NO_SIMULADO_DO_CURSO + " a " + MAXIMO_NO_SIMULADO_DO_CURSO + " questões.");
+        }
+        Prova base = buscarProva(slug, TrilhaProva.DO_CURSO);
+        return new Prova(base.slug(), base.titulo(), base.minutosPara(questoes), null, TrilhaProva.dividir(materias, questoes));
     }
 
     public ProvaDTO montarProva(String slug, Simulado simulado, Usuario usuario) {
