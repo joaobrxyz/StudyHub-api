@@ -27,4 +27,5 @@ jobs:
           distribution: temurin
           java-version: 21
           cache: maven
+      - run: echo "STUDYHUB_JWT_SECRET_KEY=$(openssl rand -base64 48)" >> "$GITHUB_ENV"
       - run: chmod +x mvnw && ./mvnw -B -q test
