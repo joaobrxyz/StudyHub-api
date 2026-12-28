@@ -304,7 +304,7 @@ public class SimuladoService {
         double somaPesos = 0;
         for (Questao q : questoes) {
 
-            String diff = q.getDificuldade().toString();
+            String diff = String.valueOf(q.getDificuldade()); // Pode faltar no banco
 
             if ("FACIL".equals(diff)) somaPesos += 1;
             else if ("MEDIO".equals(diff)) somaPesos += 2;
