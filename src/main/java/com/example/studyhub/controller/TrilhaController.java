@@ -12,6 +12,7 @@ import com.example.studyhub.dto.PlanoTrilhaDTO;
 import com.example.studyhub.dto.PreviaPlanoDTO;
 import com.example.studyhub.dto.ProgressoTrilhaDTO;
 import com.example.studyhub.dto.ProvaDTO;
+import com.example.studyhub.dto.SemestreDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
 import com.example.studyhub.dto.TemaPuladoDTO;
 import com.example.studyhub.dto.TrilhaDTO;
@@ -145,6 +146,12 @@ public class TrilhaController {
     @PutMapping("/{slug}/plano")
     public ResponseEntity<Void> salvarPlano(@PathVariable String slug, @RequestBody PlanoTrilhaDTO dto) {
         trilhaService.salvarPlano(slug, usuarioService.verificarAutenticacao(), dto);
+        return ResponseEntity.noContent().build();
+    }
+
+    @PutMapping("/{slug}/semestre")
+    public ResponseEntity<Void> salvarSemestre(@PathVariable String slug, @RequestBody SemestreDTO dto) {
+        trilhaService.salvarSemestre(slug, usuarioService.verificarAutenticacao(), dto);
         return ResponseEntity.noContent().build();
     }
 

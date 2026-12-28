@@ -29,7 +29,7 @@ class FlashcardCatalogoTest {
         for (Trilha trilha : TrilhaCatalogo.todas()) {
             for (Disciplina disciplina : trilha.disciplinas()) {
                 for (Tema tema : disciplina.temas()) {
-                    assertTrue(cartoes.stream().anyMatch(c -> c.trilha().equals(trilha.slug())
+                    assertTrue(cartoes.stream().anyMatch(c -> c.trilha().equals(trilha.trilhaDosCartoes())
                                     && c.disciplina().equals(disciplina.slug()) && c.tema().equals(tema.slug())),
                             trilha.slug() + "/" + disciplina.slug() + "/" + tema.slug());
                 }

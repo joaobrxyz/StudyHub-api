@@ -10,11 +10,13 @@ import java.util.List;
  * resposta; os temas deles já estão redivididos. "reforcos" são temas concluídos com
  * poucos acertos, para refazer. "simulado" é o de hoje ou um que ficou para trás. Na reta final, "temasDeFora" conta
  * os temas que não deu tempo de estudar. "ajuste" diz o que o último simulado mudou na ordem das matérias.
+ * No curso superior, "semestre" é true e "proximaProva" é a da matéria com a data mais perto, se alguma tiver.
  */
 public record PlanoDoDiaDTO(String trilha, LocalDate dataProva, int diasParaProva,
                             int metaTemas, int temasFeitos, int revisoes, int cartoes, LocalDate proximoDia,
                             List<TemaDoDia> temas, int faltas, List<Reforco> reforcos,
-                            AgendaDTO.Tipo tipo, AgendaDTO.Simulado simulado, int temasDeFora, Ajuste ajuste) {
+                            AgendaDTO.Tipo tipo, AgendaDTO.Simulado simulado, int temasDeFora, Ajuste ajuste,
+                            boolean semestre, AgendaDTO.Prova proximaProva) {
 
     public record Ajuste(List<String> antes, List<String> depois) {}
 

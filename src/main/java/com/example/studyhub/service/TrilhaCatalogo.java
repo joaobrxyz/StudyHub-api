@@ -20,7 +20,7 @@ public final class TrilhaCatalogo {
     private static final int TAMANHO_TERMO_CURTO = 5;
 
     private static final List<Trilha> TRILHAS = List.of(
-            TrilhaOab.TRILHA, TrilhaEnem.TRILHA, TrilhaConcursos.TRILHA, TrilhaSoftware.TRILHA, TrilhaJogos.TRILHA);
+            TrilhaOab.TRILHA, TrilhaEnem.TRILHA, TrilhaConcursos.TRILHA, TrilhaDireito.TRILHA, TrilhaSoftware.TRILHA);
 
     private TrilhaCatalogo() {}
 
@@ -63,6 +63,16 @@ public final class TrilhaCatalogo {
      */
     public record Trilha(String slug, String titulo, List<String> instituicoes, boolean porTopico,
                          List<Disciplina> disciplinas) {
+
+        /** Curso superior: o aluno escolhe as matérias do semestre, e cada uma tem a sua prova. */
+        public boolean curso() {
+            return this == TrilhaDireito.TRILHA || this == TrilhaSoftware.TRILHA;
+        }
+
+        /** Trilha de onde vêm os flashcards. */
+        public String trilhaDosCartoes() {
+            return this == TrilhaDireito.TRILHA ? TrilhaOab.TRILHA.slug() : slug;
+        }
 
         public Optional<Disciplina> disciplina(String disciplinaSlug) {
             return disciplinas.stream().filter(d -> d.slug().equals(disciplinaSlug)).findFirst();

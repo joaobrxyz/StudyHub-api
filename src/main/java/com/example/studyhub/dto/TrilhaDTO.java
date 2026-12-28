@@ -8,7 +8,8 @@ import java.util.Map;
 
 /**
  * "proximos" traz os primeiros temas pendentes. "temasPorDia" é o ritmo para terminar antes da prova, e fica
- * null quando o tempo muda conforme o dia: aí vale "temasNaSemana".
+ * null quando o tempo muda conforme o dia: aí vale "temasNaSemana". "semestre" só vem no curso superior, depois que o
+ * aluno escolhe as matérias.
  */
 public record TrilhaDTO(
         String slug,
@@ -27,7 +28,8 @@ public record TrilhaDTO(
         int temasNaSemana,
         boolean faltaTempo,
         List<ProximoTema> proximos,
-        List<DisciplinaResumo> disciplinas
+        List<DisciplinaResumo> disciplinas,
+        SemestreDTO semestre
 ) {
     public record ProximoTema(String disciplina, String tituloDisciplina, String tema, String titulo) {}
 

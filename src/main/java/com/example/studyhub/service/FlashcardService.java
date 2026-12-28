@@ -50,6 +50,7 @@ public class FlashcardService {
 
         List<Materia> materias = new ArrayList<>();
         for (Trilha trilha : TrilhaCatalogo.todas()) {
+            if (!trilha.slug().equals(trilha.trilhaDosCartoes())) continue; // Já contados na outra trilha
             for (Disciplina disciplina : trilha.disciplinas()) {
                 List<Flashcard> cartoes = filtrar(trilha.slug(), disciplina.slug(), null);
                 if (cartoes.isEmpty()) continue;
@@ -136,7 +137,8 @@ public class FlashcardService {
         return filtrar(trilha, disciplina, tema).size();
     }
 
-    private List<Flashcard> filtrar(String trilha, String disciplina, String tema) {
+    private List<Flashcard> filtrar(String slug, String disciplina, String tema) {
+        String trilha = TrilhaCatalogo.buscar(slug).map(Trilha::trilhaDosCartoes).orElse(slug);
         return catalogo.todos().values().stream()
                 .filter(c -> trilha == null || trilha.equals(c.trilha()))
                 .filter(c -> disciplina == null || disciplina.equals(c.disciplina()))
