@@ -1,9 +1,12 @@
 package com.example.studyhub.controller;
 
+import com.example.studyhub.dto.AgendaDTO;
 import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DemonstracaoDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
+import com.example.studyhub.dto.FolgaDTO;
 import com.example.studyhub.dto.MateriaDTO;
+import com.example.studyhub.dto.MoverTemaDTO;
 import com.example.studyhub.dto.PlanoDoDiaDTO;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
 import com.example.studyhub.dto.PreviaPlanoDTO;
@@ -142,6 +145,24 @@ public class TrilhaController {
     @PutMapping("/{slug}/plano")
     public ResponseEntity<Void> salvarPlano(@PathVariable String slug, @RequestBody PlanoTrilhaDTO dto) {
         trilhaService.salvarPlano(slug, usuarioService.verificarAutenticacao(), dto);
+        return ResponseEntity.noContent().build();
+    }
+
+    @GetMapping("/{slug}/agenda")
+    public ResponseEntity<AgendaDTO> agenda(@PathVariable String slug) {
+        return ResponseEntity.ok(trilhaService.agenda(slug, usuarioService.verificarAutenticacao()));
+    }
+
+    @PutMapping("/{slug}/agenda/folgas")
+    public ResponseEntity<Void> marcarFolga(@PathVariable String slug, @RequestBody FolgaDTO dto) {
+        trilhaService.marcarFolga(slug, usuarioService.verificarAutenticacao(), dto);
+        return ResponseEntity.noContent().build();
+    }
+
+    @PutMapping("/{slug}/disciplinas/{disciplina}/temas/{tema}/dia")
+    public ResponseEntity<Void> moverTema(@PathVariable String slug, @PathVariable String disciplina,
+                                          @PathVariable String tema, @RequestBody MoverTemaDTO dto) {
+        trilhaService.moverTema(slug, disciplina, tema, usuarioService.verificarAutenticacao(), dto.data());
         return ResponseEntity.noContent().build();
     }
 

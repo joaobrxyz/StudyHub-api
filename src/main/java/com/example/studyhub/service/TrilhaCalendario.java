@@ -8,15 +8,13 @@ import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 /** Regras de data da trilha: quando revisar um erro e quando estudar cada tema. */
 public final class TrilhaCalendario {
 
     /** Dias finais antes da prova que ficam livres para revisão. */
     static final int DIAS_DE_REVISAO = 7;
-
-    /** Ritmo de quem ainda não informou a data da prova. */
-    static final int TEMAS_POR_DIA_PADRAO = 2;
 
     private static final int MINUTOS_POR_TEMA = 45;
     private static final int ACERTO_PARA_SEGUIR = 60;
@@ -44,21 +42,12 @@ public final class TrilhaCalendario {
         return Math.max(1, Math.round(minutos / (float) MINUTOS_POR_TEMA));
     }
 
-    /**
-     * Quantos temas fazem parte do plano de hoje. Conta os já concluídos hoje como se ainda
-     * faltassem, para a meta não mudar ao longo do dia. Em dia livre, a meta é zero.
-     */
-    public static int metaDoDia(int pendentes, int feitosHoje, LocalDate hoje, LocalDate prova,
-                                Map<DayOfWeek, Integer> ritmo) {
-        int noInicioDoDia = pendentes + feitosHoje;
-        if (prova == null || !prova.isAfter(hoje)) return Math.min(noInicioDoDia, TEMAS_POR_DIA_PADRAO);
-        return (int) distribuir(noInicioDoDia, hoje, prova, ritmo).stream().filter(hoje::equals).count();
-    }
-
     /** Dias de estudo que passaram em branco entre a última resposta e hoje, sem contar esses dois. */
-    public static int diasPerdidos(LocalDate ultima, LocalDate hoje, Map<DayOfWeek, Integer> ritmo) {
+    public static int diasPerdidos(LocalDate ultima, LocalDate hoje, Map<DayOfWeek, Integer> ritmo,
+                                   Set<LocalDate> folgas) {
         if (ultima == null || !ultima.isBefore(hoje)) return 0;
-        return (int) ultima.plusDays(1).datesUntil(hoje).filter(d -> ritmo.containsKey(d.getDayOfWeek())).count();
+        return (int) ultima.plusDays(1).datesUntil(hoje)
+                .filter(d -> ritmo.containsKey(d.getDayOfWeek()) && !folgas.contains(d)).count();
     }
 
     /**
@@ -86,13 +75,13 @@ public final class TrilhaCalendario {
     }
 
     /**
-     * Dia de cada tema pendente. "ritmo" diz quantos temas cabem em cada dia da semana; os dias livres ficam
-     * de fora. Se o que cabe não basta para terminar, o que falta é dividido na mesma proporção.
+     * Dia de cada tema pendente. "ritmo" diz quantos temas cabem em cada dia da semana; os dias livres e
+     * as folgas ficam de fora. Se o que cabe não basta para terminar, o que falta é dividido na mesma proporção.
      */
     public static List<LocalDate> distribuir(int temasPendentes, LocalDate hoje, LocalDate prova,
-                                             Map<DayOfWeek, Integer> ritmo) {
+                                             Map<DayOfWeek, Integer> ritmo, Set<LocalDate> folgas) {
         List<LocalDate> datas = new ArrayList<>();
-        List<LocalDate> estudo = diasDeEstudo(hoje, prova, ritmo);
+        List<LocalDate> estudo = diasDeEstudo(hoje, prova, ritmo, folgas);
         int cabem = quantosCabem(estudo, ritmo);
         for (LocalDate dia : estudo) {
             int faltam = temasPendentes - datas.size();
@@ -113,12 +102,14 @@ public final class TrilhaCalendario {
      * Dias em que o aluno estuda temas novos. Se nenhum dos dias escolhidos cai antes da prova, usa todos:
      * melhor um plano fora da rotina do que nenhum.
      */
-    static List<LocalDate> diasDeEstudo(LocalDate hoje, LocalDate prova, Map<DayOfWeek, Integer> ritmo) {
+    static List<LocalDate> diasDeEstudo(LocalDate hoje, LocalDate prova, Map<DayOfWeek, Integer> ritmo,
+                                        Set<LocalDate> folgas) {
         long ateAProva = ChronoUnit.DAYS.between(hoje, prova);
         if (ateAProva < 1) return List.of();
         // Com a prova muito perto não sobra semana de revisão: usa todos os dias até a véspera.
         LocalDate fim = ateAProva > DIAS_DE_REVISAO * 2 ? prova.minusDays(DIAS_DE_REVISAO) : prova;
-        List<LocalDate> escolhidos = hoje.datesUntil(fim).filter(d -> ritmo.containsKey(d.getDayOfWeek())).toList();
+        List<LocalDate> escolhidos = hoje.datesUntil(fim)
+                .filter(d -> ritmo.containsKey(d.getDayOfWeek()) && !folgas.contains(d)).toList();
         return escolhidos.isEmpty() ? hoje.datesUntil(fim).toList() : escolhidos;
     }
 }

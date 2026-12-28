@@ -157,6 +157,65 @@ class PlanoTest {
                 .andExpect(jsonPath("$[0].reforco").isEmpty());
     }
 
+    @Test
+    void mudaODiaDoTemaEMarcaFolga() throws Exception {
+        salvar("{\"dataProva\":\"" + prova + "\"}");
+        // Ética hoje e Civil amanhã. A lista começa 35 dias antes de hoje
+        agenda().andExpect(jsonPath("$.dias[35].data").value(hoje.toString()))
+                .andExpect(jsonPath("$.dias.length()").value(95))
+                .andExpect(jsonPath("$.dias[35].temas[0].disciplina").value("etica-profissional"))
+                .andExpect(jsonPath("$.dias[36].temas[0].disciplina").value("direito-civil"))
+                .andExpect(jsonPath("$.dias[37].tipo").value("REVISAO"));
+
+        // Ética sai de hoje e Civil entra no lugar
+        String etica = trilhas.detalharDisciplina("oab", "etica-profissional", usuarios.findAll().get(0)).temas().get(0).slug();
+        String rota = "/disciplinas/etica-profissional/temas/" + etica + "/dia";
+        mudar(rota, "{\"data\":\"" + hoje.plusDays(5) + "\"}", 204);
+        agenda().andExpect(jsonPath("$.dias[35].temas[0].disciplina").value("direito-civil"))
+                .andExpect(jsonPath("$.dias[40].temas[0].movido").value(true));
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].temas[0].disciplina").value("direito-civil"));
+
+        // Com folga hoje e amanhã, Civil passa para depois e o plano diz quando volta
+        mudar("/agenda/folgas", "{\"de\":\"" + hoje + "\",\"ate\":\"" + hoje.plusDays(1) + "\",\"folga\":true}", 204);
+        agenda().andExpect(jsonPath("$.dias[35].tipo").value("FOLGA"))
+                .andExpect(jsonPath("$.dias[37].temas[0].disciplina").value("direito-civil"));
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].proximoDia").value(hoje.plusDays(2).toString()));
+
+        // Mudar o plano não perde as escolhas; sem data, o tema volta para o automático
+        salvar("{\"dataProva\":\"" + prova + "\"}");
+        mudar("/agenda/folgas", "{\"de\":\"" + hoje + "\",\"ate\":\"" + hoje.plusDays(1) + "\",\"folga\":false}", 204);
+        mudar(rota, "{\"data\":null}", 204);
+        agenda().andExpect(jsonPath("$.dias[35].temas[0].disciplina").value("etica-profissional"));
+
+        mudar(rota, "{\"data\":\"" + prova + "\"}", 400);
+        mudar("/agenda/folgas", "{\"de\":\"" + hoje.plusDays(1) + "\",\"ate\":\"" + hoje + "\",\"folga\":true}", 400);
+    }
+
+    @Test
+    void aMetaNaoMudaQuandoOTemaEConcluido() throws Exception {
+        salvar("{\"dataProva\":\"" + prova + "\"}");
+        String etica = questoes.findAll().stream().filter(q -> q.getDisciplina().startsWith("Ética"))
+                .findFirst().orElseThrow().getId();
+        responder(etica, true, 0);
+        HistoricoQuestoes primeira = historico.findAll().get(0);
+        primeira.setTentativas(1);
+        historico.save(primeira);
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].metaTemas").value(1))
+                .andExpect(jsonPath("$[0].temasFeitos").value(1));
+        agenda().andExpect(jsonPath("$.dias[35].temas.length()").value(1))
+                .andExpect(jsonPath("$.dias[35].temas[0].feito").value(true))
+                .andExpect(jsonPath("$.dias[36].temas[0].disciplina").value("direito-civil"));
+    }
+
+    private ResultActions agenda() throws Exception {
+        return comConta("/trilhas/oab/agenda");
+    }
+
+    private void mudar(String rota, String corpo, int esperado) throws Exception {
+        mvc.perform(put("/trilhas/oab" + rota).header("Authorization", "Bearer " + token)
+                .contentType(MediaType.APPLICATION_JSON).content(corpo)).andExpect(status().is(esperado));
+    }
+
     private void responder(String questao, boolean acertou, int diasAtras) {
         historico.deleteAll();
         HistoricoQuestoes h = new HistoricoQuestoes();
