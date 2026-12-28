@@ -50,7 +50,7 @@ class PlanoTest {
         questoes.deleteAll();
         for (String disciplina : List.of("Ética Profissional", "Direito Civil")) {
             Questao q = new Questao();
-            q.setInstituicao("OAB");
+            q.setInstituicao("OAB - FGV");
             q.setDisciplina(disciplina);
             q.setEnunciado("Enunciado");
             questoes.save(q);
