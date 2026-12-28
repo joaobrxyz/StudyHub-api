@@ -3,6 +3,7 @@ package com.example.studyhub.controller;
 import com.example.studyhub.model.HistoricoQuestoes;
 import com.example.studyhub.model.PlanoTrilha;
 import com.example.studyhub.model.Questao;
+import com.example.studyhub.model.RespostaDetalhe;
 import com.example.studyhub.model.Simulado;
 import com.example.studyhub.model.TentativaSimulado;
 import com.example.studyhub.model.Usuario;
@@ -268,6 +269,7 @@ class PlanoTest {
         tentativa.setUsuarioId(usuario);
         tentativa.setSimuladoId(simulados.save(simulado).getId());
         tentativa.setDataFim(LocalDateTime.now());
+        tentativa.setDetalhesRespostas(List.of(new RespostaDetalhe("q", "A", true, 1L)));
         tentativas.save(tentativa);
     }
 

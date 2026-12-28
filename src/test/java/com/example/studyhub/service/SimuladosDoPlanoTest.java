@@ -117,4 +117,15 @@ class SimuladosDoPlanoTest {
                 SimuladosDoPlano.pesos(List.of(tentativa), acervo));
         assertEquals(Map.of(), SimuladosDoPlano.pesos(List.of(new TentativaSimulado()), acervo));
     }
+
+    @Test
+    void simuladoQuaseEmBrancoNaoConta() {
+        TentativaSimulado tentativa = new TentativaSimulado();
+        assertFalse(SimuladosDoPlano.valeParaOPlano(tentativa));
+        tentativa.setDetalhesRespostas(List.of(new RespostaDetalhe("a", "A", true, 1L),
+                new RespostaDetalhe("b", "", false, 1L), new RespostaDetalhe("c", null, false, 1L)));
+        assertFalse(SimuladosDoPlano.valeParaOPlano(tentativa));
+        tentativa.setDetalhesRespostas(tentativa.getDetalhesRespostas().subList(0, 2));
+        assertTrue(SimuladosDoPlano.valeParaOPlano(tentativa));
+    }
 }

@@ -79,7 +79,7 @@ public class SimuladosDoPlano {
 
         List<TentativaSimulado> tentativas = tentativaRepository
                 .findByUsuarioIdAndDataFimAfter(usuario.getId(), hoje.minusDays(DIAS_LIDOS).atStartOfDay()).stream()
-                .filter(t -> !t.isApenasErros()).toList();
+                .filter(t -> !t.isApenasErros() && valeParaOPlano(t)).toList();
         Set<String> daTrilha = tentativas.isEmpty() ? Set.of() : simuladoRepository.findAllById(
                         tentativas.stream().map(TentativaSimulado::getSimuladoId).distinct().toList()).stream()
                 .filter(s -> trilha.equals(s.getTrilha())).map(Simulado::getId).collect(Collectors.toSet());
@@ -138,6 +138,15 @@ public class SimuladosDoPlano {
             feito.ifPresent(livres::remove);
             return new Marcado(m.alvo(), m.dia(), feito.orElse(null), m.parte(), m.retaFinal(), m.movido());
         }).toList();
+    }
+
+    /** Simulado entregue com mais da metade em branco não mostra o que o aluno sabe. */
+    static boolean valeParaOPlano(TentativaSimulado tentativa) {
+        List<RespostaDetalhe> respostas = tentativa.getDetalhesRespostas();
+        if (respostas == null || respostas.isEmpty()) return false;
+        long marcadas = respostas.stream()
+                .filter(r -> r.getAlternativaMarcada() != null && !r.getAlternativaMarcada().isBlank()).count();
+        return marcadas * 2 >= respostas.size();
     }
 
     /** Menos de 50% de acertos adianta a matéria; 75% ou mais deixa para depois. */
