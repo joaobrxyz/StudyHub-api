@@ -3,12 +3,14 @@ package com.example.studyhub.controller;
 import com.example.studyhub.dto.AulaTrilhaDTO;
 import com.example.studyhub.dto.DemonstracaoDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
+import com.example.studyhub.dto.MateriaDTO;
 import com.example.studyhub.dto.PlanoDoDiaDTO;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
 import com.example.studyhub.dto.PreviaPlanoDTO;
 import com.example.studyhub.dto.ProgressoTrilhaDTO;
 import com.example.studyhub.dto.ProvaDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
+import com.example.studyhub.dto.TemaPuladoDTO;
 import com.example.studyhub.dto.TrilhaDTO;
 import com.example.studyhub.model.AulaTrilha;
 import com.example.studyhub.model.Questao;
@@ -65,13 +67,23 @@ public class TrilhaController {
         return ResponseEntity.ok(trilhaService.demonstracao(slug));
     }
 
-    // Pública: a página "Monte seu plano" mostra a divisão antes do cadastro
+    // Públicas: a página "Monte seu plano" mostra a divisão antes do cadastro
+    @GetMapping("/{slug}/materias")
+    public ResponseEntity<List<MateriaDTO>> materias(@PathVariable String slug) {
+        return ResponseEntity.ok(trilhaService.materias(slug));
+    }
+
+    @PostMapping("/{slug}/previa-do-plano")
+    public ResponseEntity<PreviaPlanoDTO> previaDoPlano(@PathVariable String slug, @RequestBody PlanoTrilhaDTO dto) {
+        return ResponseEntity.ok(trilhaService.previaDoPlano(slug, dto));
+    }
+
     @GetMapping("/{slug}/previa-do-plano")
     public ResponseEntity<PreviaPlanoDTO> previaDoPlano(
             @PathVariable String slug,
             @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate dataProva,
             @RequestParam(required = false) List<Integer> dias) {
-        return ResponseEntity.ok(trilhaService.previaDoPlano(slug, dataProva, dias));
+        return ResponseEntity.ok(trilhaService.previaDoPlano(slug, new PlanoTrilhaDTO(dataProva, dias, null, null)));
     }
 
     @GetMapping("/{slug}")
@@ -129,7 +141,14 @@ public class TrilhaController {
 
     @PutMapping("/{slug}/plano")
     public ResponseEntity<Void> salvarPlano(@PathVariable String slug, @RequestBody PlanoTrilhaDTO dto) {
-        trilhaService.salvarPlano(slug, usuarioService.verificarAutenticacao(), dto.dataProva(), dto.dias());
+        trilhaService.salvarPlano(slug, usuarioService.verificarAutenticacao(), dto);
+        return ResponseEntity.noContent().build();
+    }
+
+    @PutMapping("/{slug}/disciplinas/{disciplina}/temas/{tema}/pulado")
+    public ResponseEntity<Void> pularTema(@PathVariable String slug, @PathVariable String disciplina,
+                                          @PathVariable String tema, @RequestBody TemaPuladoDTO dto) {
+        trilhaService.pularTema(slug, disciplina, tema, usuarioService.verificarAutenticacao(), dto.pulado());
         return ResponseEntity.noContent().build();
     }
 

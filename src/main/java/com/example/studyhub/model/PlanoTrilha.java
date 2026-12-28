@@ -4,23 +4,30 @@ import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.LocalDate;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
-/** Data da prova e dias de estudo de um usuário em uma trilha. O id é "usuario:trilha", então há um por par. */
+/** Plano de um usuário em uma trilha. O id é "usuario:trilha", então há um por par. */
 @Document(collection = "planos_trilha")
 public class PlanoTrilha {
 
+    /** Como o aluno se vê em uma matéria. */
+    public enum Nivel { FRACO, MEDIO, BOM, PULAR }
+
     @Id
     private String id;
-    private LocalDate dataProva;
+    private LocalDate dataProva; // Null quando só há temas pulados
     private List<Integer> dias; // 1 é segunda e 7 é domingo; null quando estuda todos os dias
+    private List<Integer> minutos; // De segunda a domingo; null quando o aluno não informou o tempo
+    private Map<String, Nivel> niveis = Map.of(); // Por matéria; sem registro, vale MEDIO
+    private Set<String> pulados = new HashSet<>(); // Temas que o aluno já sabe, como "historia/antiguidade"
 
     public PlanoTrilha() {}
 
-    public PlanoTrilha(String usuarioId, String trilha, LocalDate dataProva, List<Integer> dias) {
+    public PlanoTrilha(String usuarioId, String trilha) {
         this.id = chave(usuarioId, trilha);
-        this.dataProva = dataProva;
-        this.dias = dias;
     }
 
     public static String chave(String usuarioId, String trilha) {
@@ -33,4 +40,10 @@ public class PlanoTrilha {
     public void setDataProva(LocalDate dataProva) { this.dataProva = dataProva; }
     public List<Integer> getDias() { return dias; }
     public void setDias(List<Integer> dias) { this.dias = dias; }
+    public List<Integer> getMinutos() { return minutos; }
+    public void setMinutos(List<Integer> minutos) { this.minutos = minutos; }
+    public Map<String, Nivel> getNiveis() { return niveis; }
+    public void setNiveis(Map<String, Nivel> niveis) { this.niveis = niveis == null ? Map.of() : niveis; }
+    public Set<String> getPulados() { return pulados; }
+    public void setPulados(Set<String> pulados) { this.pulados = pulados == null ? new HashSet<>() : pulados; }
 }

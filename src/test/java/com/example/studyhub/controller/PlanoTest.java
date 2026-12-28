@@ -2,6 +2,7 @@ package com.example.studyhub.controller;
 
 import com.example.studyhub.model.Questao;
 import com.example.studyhub.model.Usuario;
+import com.example.studyhub.repository.PlanoTrilhaRepository;
 import com.example.studyhub.repository.QuestaoRepository;
 import com.example.studyhub.repository.UsuarioRepository;
 import com.example.studyhub.service.JwtService;
@@ -23,6 +24,7 @@ import java.util.List;
 import java.util.Map;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
@@ -36,6 +38,7 @@ class PlanoTest {
     @Autowired private MockMvc mvc;
     @Autowired private UsuarioRepository usuarios;
     @Autowired private QuestaoRepository questoes;
+    @Autowired private PlanoTrilhaRepository planos;
     @Autowired private TrilhaService trilhas;
     @Autowired private JwtService jwt;
 
@@ -48,6 +51,7 @@ class PlanoTest {
     void preparar() {
         usuarios.deleteAll();
         questoes.deleteAll();
+        planos.deleteAll();
         for (String disciplina : List.of("Ética Profissional", "Direito Civil")) {
             Questao q = new Questao();
             q.setInstituicao("OAB - FGV");
@@ -89,6 +93,50 @@ class PlanoTest {
         salvar("{\"dataProva\":\"" + prova + "\"}");
         comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].metaTemas").value(1))
                 .andExpect(jsonPath("$[0].proximoDia").isEmpty());
+    }
+
+    @Test
+    void personalizaPorTempoENivel() throws Exception {
+        String plano = "{\"dataProva\":\"" + prova + "\",\"minutos\":[90,90,90,90,90,90,90],\"niveis\":{%s}}";
+        // Ética tem 8 questões na prova e Civil, 6: quem vai mal em Civil começa por ela
+        previaCompleta(plano.formatted("")).andExpect(jsonPath("$.semana[0].temas.length()").value(2))
+                .andExpect(jsonPath("$.semana[0].temas[0].tituloDisciplina").value("Ética Profissional"))
+                .andExpect(jsonPath("$.faltaTempo").value(false));
+        previaCompleta(plano.formatted("\"direito-civil\":\"FRACO\""))
+                .andExpect(jsonPath("$.semana[0].temas[0].tituloDisciplina").value("Direito Civil"));
+        previaCompleta(plano.formatted("\"direito-civil\":\"PULAR\"")).andExpect(jsonPath("$.totalTemas").value(1));
+        previaCompleta(plano.formatted("\"direito-civil\":\"PULAR\",\"etica-profissional\":\"PULAR\""))
+                .andExpect(status().isBadRequest());
+        previaCompleta("{\"dataProva\":\"" + prova + "\",\"minutos\":[0,0,0,0,0,0,0]}").andExpect(status().isBadRequest());
+        mvc.perform(get("/trilhas/oab/materias")).andExpect(jsonPath("$.length()").value(2));
+    }
+
+    @Test
+    void temaPuladoSaiDoPlanoEVolta() throws Exception {
+        String tema = trilhas.detalharDisciplina("oab", "direito-civil", usuarios.findAll().get(0)).temas().get(0).slug();
+        salvar("{\"dataProva\":\"" + prova + "\",\"niveis\":{\"etica-profissional\":\"BOM\"}}");
+        pular(tema, true);
+        comConta("/trilhas/oab/disciplinas/direito-civil").andExpect(jsonPath("$.temas[0].pulado").value(true))
+                .andExpect(jsonPath("$.temas[0].dataSugerida").isEmpty());
+        // Pulado não é concluído, e continua pulado quando o plano muda ou é apagado
+        comConta("/trilhas/oab").andExpect(jsonPath("$.temasConcluidos").value(0))
+                .andExpect(jsonPath("$.proximos.length()").value(1))
+                .andExpect(jsonPath("$.niveis.etica-profissional").value("BOM"));
+        salvar("{\"dataProva\":null}");
+        comConta("/trilhas/oab").andExpect(jsonPath("$.dataProva").isEmpty())
+                .andExpect(jsonPath("$.proximos.length()").value(1));
+        pular(tema, false);
+        comConta("/trilhas/oab").andExpect(jsonPath("$.proximos.length()").value(2));
+    }
+
+    private void pular(String tema, boolean pulado) throws Exception {
+        mvc.perform(put("/trilhas/oab/disciplinas/direito-civil/temas/" + tema + "/pulado")
+                .header("Authorization", "Bearer " + token).contentType(MediaType.APPLICATION_JSON)
+                .content("{\"pulado\":" + pulado + "}")).andExpect(status().isNoContent());
+    }
+
+    private ResultActions previaCompleta(String corpo) throws Exception {
+        return mvc.perform(post("/trilhas/oab/previa-do-plano").contentType(MediaType.APPLICATION_JSON).content(corpo));
     }
 
     private ResultActions previa(String busca) throws Exception {

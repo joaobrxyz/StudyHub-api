@@ -4,9 +4,11 @@ import org.junit.jupiter.api.Test;
 
 import java.time.DayOfWeek;
 import java.time.LocalDate;
-import java.util.EnumSet;
+import java.util.Arrays;
 import java.util.List;
-import java.util.Set;
+import java.util.Map;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
@@ -15,7 +17,11 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class TrilhaCalendarioTest {
 
     private final LocalDate hoje = LocalDate.of(2027, 1, 10); // Domingo
-    private static final Set<DayOfWeek> TODOS = EnumSet.allOf(DayOfWeek.class);
+    private static final Map<DayOfWeek, Integer> TODOS = umPorDia(DayOfWeek.values());
+
+    private static Map<DayOfWeek, Integer> umPorDia(DayOfWeek... dias) {
+        return Arrays.stream(dias).collect(Collectors.toMap(d -> d, d -> 1));
+    }
 
     @Test
     void erroVoltaNoDiaSeguinte() {
@@ -56,13 +62,6 @@ class TrilhaCalendarioTest {
     }
 
     @Test
-    void ritmoArredondaParaCima() {
-        assertEquals(3, TrilhaCalendario.temasPorDia(121, hoje, hoje.plusDays(67), TODOS));
-        assertEquals(0, TrilhaCalendario.temasPorDia(0, hoje, hoje.plusDays(67), TODOS));
-        assertEquals(null, TrilhaCalendario.temasPorDia(10, hoje, hoje, TODOS));
-    }
-
-    @Test
     void metaDoDiaNaoMudaEnquantoOAlunoConclui() {
         LocalDate prova = hoje.plusDays(67);
         assertEquals(3, TrilhaCalendario.metaDoDia(121, 0, hoje, prova, TODOS));
@@ -74,10 +73,10 @@ class TrilhaCalendarioTest {
 
     @Test
     void soEstudaNosDiasEscolhidos() {
-        Set<DayOfWeek> dias = EnumSet.of(DayOfWeek.TUESDAY, DayOfWeek.SATURDAY);
+        Map<DayOfWeek, Integer> dias = umPorDia(DayOfWeek.TUESDAY, DayOfWeek.SATURDAY);
         List<LocalDate> datas = TrilhaCalendario.distribuir(40, hoje, hoje.plusDays(67), dias);
         assertEquals(40, datas.size());
-        assertTrue(datas.stream().allMatch(d -> dias.contains(d.getDayOfWeek())));
+        assertTrue(datas.stream().allMatch(d -> dias.containsKey(d.getDayOfWeek())));
         assertEquals(hoje.plusDays(2), datas.get(0));
 
         // Domingo é livre; na terça, a meta é a mesma que o calendário mostra para o dia
@@ -91,7 +90,23 @@ class TrilhaCalendarioTest {
     @Test
     void semDiaEscolhidoAntesDaProvaUsaTodos() {
         List<LocalDate> datas = TrilhaCalendario.distribuir(
-                4, hoje, hoje.plusDays(2), EnumSet.of(DayOfWeek.FRIDAY));
+                4, hoje, hoje.plusDays(2), umPorDia(DayOfWeek.FRIDAY));
         assertEquals(List.of(hoje, hoje, hoje.plusDays(1), hoje.plusDays(1)), datas);
+    }
+
+    @Test
+    void diaComMaisTempoRecebeMaisTemas() {
+        assertEquals(List.of(1, 1, 2, 4), Stream.of(10, 60, 90, 180).map(TrilhaCalendario::temasNoTempo).toList());
+
+        // Domingo com 3h e segunda com 30 min: sobra tempo, então cada dia recebe o que cabe
+        Map<DayOfWeek, Integer> ritmo = Map.of(DayOfWeek.SUNDAY, 4, DayOfWeek.MONDAY, 1);
+        List<LocalDate> datas = TrilhaCalendario.distribuir(7, hoje, hoje.plusDays(67), ritmo);
+        assertEquals(List.of(hoje, hoje, hoje, hoje, hoje.plusDays(1), hoje.plusDays(7), hoje.plusDays(7)), datas);
+        assertEquals(4, TrilhaCalendario.metaDoDia(7, 0, hoje, hoje.plusDays(67), ritmo));
+
+        // Sem tempo para tudo, o excesso segue a mesma proporção
+        List<LocalDate> aperto = TrilhaCalendario.distribuir(20, hoje, hoje.plusDays(2), ritmo);
+        assertEquals(20, aperto.size());
+        assertEquals(16, (int) aperto.stream().filter(hoje::equals).count());
     }
 }

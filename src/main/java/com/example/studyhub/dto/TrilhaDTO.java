@@ -1,14 +1,22 @@
 package com.example.studyhub.dto;
 
+import com.example.studyhub.model.PlanoTrilha.Nivel;
+
 import java.time.LocalDate;
 import java.util.List;
+import java.util.Map;
 
-/** "proximos" traz os primeiros temas pendentes e "temasPorDia" o ritmo para terminar antes da prova. */
+/**
+ * "proximos" traz os primeiros temas pendentes. "temasPorDia" é o ritmo para terminar antes da prova, e fica
+ * null quando o tempo muda conforme o dia: aí vale "temasNaSemana".
+ */
 public record TrilhaDTO(
         String slug,
         String titulo,
         LocalDate dataProva,
         List<Integer> dias,
+        List<Integer> minutos,
+        Map<String, Nivel> niveis,
         int totalQuestoes,
         int respondidas,
         int acertos,
@@ -16,6 +24,8 @@ public record TrilhaDTO(
         int totalTemas,
         int temasConcluidos,
         Integer temasPorDia,
+        int temasNaSemana,
+        boolean faltaTempo,
         List<ProximoTema> proximos,
         List<DisciplinaResumo> disciplinas
 ) {
