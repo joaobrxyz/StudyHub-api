@@ -5,6 +5,7 @@ import com.example.studyhub.dto.DemonstracaoDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.PlanoDoDiaDTO;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
+import com.example.studyhub.dto.PreviaPlanoDTO;
 import com.example.studyhub.dto.ProgressoTrilhaDTO;
 import com.example.studyhub.dto.ProvaDTO;
 import com.example.studyhub.dto.TemaDetalheDTO;
@@ -18,6 +19,7 @@ import com.example.studyhub.service.TrilhaService;
 import com.example.studyhub.service.UsuarioService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -30,6 +32,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.server.ResponseStatusException;
 
+import java.time.LocalDate;
 import java.util.List;
 import java.util.Map;
 
@@ -60,6 +63,15 @@ public class TrilhaController {
     @GetMapping("/{slug}/demonstracao")
     public ResponseEntity<DemonstracaoDTO> demonstracao(@PathVariable String slug) {
         return ResponseEntity.ok(trilhaService.demonstracao(slug));
+    }
+
+    // Pública: a página "Monte seu plano" mostra a divisão antes do cadastro
+    @GetMapping("/{slug}/previa-do-plano")
+    public ResponseEntity<PreviaPlanoDTO> previaDoPlano(
+            @PathVariable String slug,
+            @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate dataProva,
+            @RequestParam(required = false) List<Integer> dias) {
+        return ResponseEntity.ok(trilhaService.previaDoPlano(slug, dataProva, dias));
     }
 
     @GetMapping("/{slug}")
@@ -117,7 +129,7 @@ public class TrilhaController {
 
     @PutMapping("/{slug}/plano")
     public ResponseEntity<Void> salvarPlano(@PathVariable String slug, @RequestBody PlanoTrilhaDTO dto) {
-        trilhaService.salvarPlano(slug, usuarioService.verificarAutenticacao(), dto.dataProva());
+        trilhaService.salvarPlano(slug, usuarioService.verificarAutenticacao(), dto.dataProva(), dto.dias());
         return ResponseEntity.noContent().build();
     }
 

@@ -8,6 +8,7 @@ public record TrilhaDTO(
         String slug,
         String titulo,
         LocalDate dataProva,
+        List<Integer> dias,
         int totalQuestoes,
         int respondidas,
         int acertos,

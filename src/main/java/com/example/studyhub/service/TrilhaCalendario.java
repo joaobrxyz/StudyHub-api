@@ -1,11 +1,13 @@
 package com.example.studyhub.service;
 
+import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 
 /** Regras de data da trilha: quando revisar um erro e quando estudar cada tema. */
 public final class TrilhaCalendario {
@@ -32,11 +34,15 @@ public final class TrilhaCalendario {
 
     /**
      * Quantos temas fazem parte do plano de hoje. Conta os já concluídos hoje como se ainda
-     * faltassem, para a meta não mudar ao longo do dia.
+     * faltassem, para a meta não mudar ao longo do dia. Em dia livre, a meta é zero.
      */
-    public static int metaDoDia(int pendentes, int feitosHoje, LocalDate hoje, LocalDate prova) {
+    public static int metaDoDia(int pendentes, int feitosHoje, LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
         int noInicioDoDia = pendentes + feitosHoje;
-        Integer ritmo = prova == null ? null : temasPorDia(noInicioDoDia, hoje, prova);
+        if (prova != null) {
+            List<LocalDate> estudo = diasDeEstudo(hoje, prova, dias);
+            if (!estudo.isEmpty() && !estudo.get(0).equals(hoje)) return 0;
+        }
+        Integer ritmo = prova == null ? null : temasPorDia(noInicioDoDia, hoje, prova, dias);
         return Math.min(noInicioDoDia, ritmo == null ? TEMAS_POR_DIA_PADRAO : ritmo);
     }
 
@@ -56,26 +62,40 @@ public final class TrilhaCalendario {
         return !ultima.plusDays(intervalo).isAfter(hoje);
     }
 
-    /** Distribui os temas pendentes de forma uniforme entre hoje e a semana de revisão. */
-    public static List<LocalDate> distribuir(int temasPendentes, LocalDate hoje, LocalDate prova) {
+    /**
+     * Dia de cada tema pendente, no mesmo ritmo do plano de hoje: em cada dia de estudo, os temas que
+     * faltam divididos pelos dias que faltam, arredondando para cima.
+     */
+    public static List<LocalDate> distribuir(int temasPendentes, LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
         List<LocalDate> datas = new ArrayList<>();
-        long dias = diasDeEstudo(hoje, prova);
-        if (dias < 1) return datas;
-        for (int i = 0; i < temasPendentes; i++) {
-            datas.add(hoje.plusDays(i * dias / temasPendentes));
+        List<LocalDate> estudo = diasDeEstudo(hoje, prova, dias);
+        for (int i = 0; i < estudo.size(); i++) {
+            int hojeEstuda = dividir(temasPendentes - datas.size(), estudo.size() - i);
+            for (int j = 0; j < hojeEstuda; j++) datas.add(estudo.get(i));
         }
         return datas;
     }
 
-    /** Quantos temas estudar por dia para terminar a tempo; null se a prova já passou. */
-    public static Integer temasPorDia(int temasPendentes, LocalDate hoje, LocalDate prova) {
-        long dias = diasDeEstudo(hoje, prova);
-        return dias < 1 ? null : (int) ((temasPendentes + dias - 1) / dias);
+    /** Quantos temas estudar por dia de estudo para terminar a tempo; null se a prova já passou. */
+    public static Integer temasPorDia(int temasPendentes, LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
+        int estudo = diasDeEstudo(hoje, prova, dias).size();
+        return estudo == 0 ? null : dividir(temasPendentes, estudo);
     }
 
-    private static long diasDeEstudo(LocalDate hoje, LocalDate prova) {
+    /**
+     * Dias em que o aluno estuda temas novos. Se nenhum dos dias escolhidos cai antes da prova, usa todos:
+     * melhor um plano fora da rotina do que nenhum.
+     */
+    static List<LocalDate> diasDeEstudo(LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
         long ateAProva = ChronoUnit.DAYS.between(hoje, prova);
+        if (ateAProva < 1) return List.of();
         // Com a prova muito perto não sobra semana de revisão: usa todos os dias até a véspera.
-        return ateAProva > DIAS_DE_REVISAO * 2 ? ateAProva - DIAS_DE_REVISAO : ateAProva;
+        LocalDate fim = ateAProva > DIAS_DE_REVISAO * 2 ? prova.minusDays(DIAS_DE_REVISAO) : prova;
+        List<LocalDate> escolhidos = hoje.datesUntil(fim).filter(d -> dias.contains(d.getDayOfWeek())).toList();
+        return escolhidos.isEmpty() ? hoje.datesUntil(fim).toList() : escolhidos;
+    }
+
+    private static int dividir(int temas, int dias) {
+        return (temas + dias - 1) / dias;
     }
 }
