@@ -1,7 +1,9 @@
 package com.example.studyhub.service;
 
+import com.example.studyhub.dto.LoginGoogleDTO;
 import com.example.studyhub.model.Usuario;
 import com.example.studyhub.repository.UsuarioRepository;
+import com.example.studyhub.service.GoogleService.ContaGoogle;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -21,13 +23,16 @@ public class AuthService {
     private PasswordEncoder passwordEncoder;
 
     @Autowired
-    private JwtService jwtService;
-
-    @Autowired
     private EmailService emailService;
 
+    @Autowired
+    private SessaoService sessaoService;
+
+    @Autowired
+    private GoogleService googleService;
+
     // Lógica para autenticar o usuário
-    public String autenticar(String email, String senha) {
+    public Optional<Usuario> autenticar(String email, String senha) {
 
         // 1. Busca o usuário pelo email
         Optional<Usuario> usuarioOptional = repository.findByEmail(email);
@@ -36,15 +41,43 @@ public class AuthService {
             Usuario usuario = usuarioOptional.get();
 
             // 2. Compara a senha informada (texto puro) com o hash (do banco)
-            if (passwordEncoder.matches(senha, usuario.getSenha())) {
-
-                // 3. Senhas corretas: Gera e retorna o token JWT
-                return jwtService.generateToken(usuario.getEmail());
-            }
+            if (senhaConfere(senha, usuario)) return usuarioOptional;
         }
 
         // Usuário não encontrado ou senha incorreta
-        return null;
+        return Optional.empty();
+    }
+
+    // Quem só entra com o Google não tem senha
+    private boolean senhaConfere(String senha, Usuario usuario) {
+        return senha != null && usuario.getSenha() != null && passwordEncoder.matches(senha, usuario.getSenha());
+    }
+
+    public record EntradaGoogle(Usuario usuario, boolean contaNova) {}
+
+    /** Entra com o Google, criando a conta se o e-mail for novo. */
+    public EntradaGoogle entrarComGoogle(LoginGoogleDTO dto) {
+        ContaGoogle google = googleService.conferir(dto.credencial());
+        Optional<Usuario> ligado = repository.findByGoogleId(google.id());
+        if (ligado.isPresent()) return new EntradaGoogle(ligado.get(), false);
+
+        Usuario usuario = repository.findFirstByEmailIgnoreCase(google.email())
+                .orElseGet(() -> new Usuario(google.nome(), google.email(), null));
+        // O cadastro com senha não confirma o e-mail, então a conta pode ter sido criada por outra pessoa.
+        // Só liga ao Google com a senha dela; ou apaga a senha e desconecta todos os aparelhos.
+        if (usuario.getSenha() != null && !senhaConfere(dto.senha(), usuario)) {
+            if (dto.apagarSenha()) {
+                usuario.setSenha(null);
+                sessaoService.encerrarTodas(usuario.getId());
+            } else if (dto.senha() != null) {
+                throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Senha incorreta.");
+            } else {
+                throw new ResponseStatusException(HttpStatus.CONFLICT, "Já existe uma conta com este e-mail e uma senha.");
+            }
+        }
+        boolean contaNova = usuario.getId() == null;
+        usuario.setGoogleId(google.id());
+        return new EntradaGoogle(repository.save(usuario), contaNova);
     }
 
 
@@ -114,6 +147,7 @@ public class AuthService {
         usuario.setResetToken(null);
         usuario.setTokenExpiryDate(null);
         repository.save(usuario); // Atualiza o documento no MongoDB
+        sessaoService.encerrarTodas(usuario.getId()); // Quem estava com a senha antiga sai
 
         return true;
     }

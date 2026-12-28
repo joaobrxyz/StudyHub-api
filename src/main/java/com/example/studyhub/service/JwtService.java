@@ -9,6 +9,7 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
 
 import java.security.Key;
+import java.time.Duration;
 import java.util.Date;
 import java.util.function.Function;
 
@@ -22,12 +23,24 @@ public class JwtService {
     @Value("${jwt.expiration.time}")
     private long EXPIRATION_TIME; // Tempo de expiração em milissegundos
 
+    private static final long ACESSO_CURTO = Duration.ofMinutes(15).toMillis();
+
+    /** Token do site. Quando acaba, a sessão do aparelho dá outro. */
+    public String gerarAcesso(String email) {
+        return gerar(email, ACESSO_CURTO);
+    }
+
+    /** Token longo, sem sessão. Só para o administrador usar fora do site. */
     public String generateToken(String email) {
+        return gerar(email, EXPIRATION_TIME);
+    }
+
+    private String gerar(String email, long duracao) {
         return Jwts
                 .builder()
                 .subject(email)
                 .issuedAt(new Date(System.currentTimeMillis()))
-                .expiration(new Date(System.currentTimeMillis() + EXPIRATION_TIME))
+                .expiration(new Date(System.currentTimeMillis() + duracao))
                 .signWith(getSigningKey())
                 .compact();
     }
