@@ -1209,5 +1209,425 @@
     "tema": "html-css-e-bootstrap",
     "frente": "Quando usar Flexbox e quando usar Grid?",
     "verso": "Flexbox, para organizar em uma dimensão. Grid, em linhas e colunas ao mesmo tempo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "html-e-semantica",
+    "frente": "Para que serve o HTML semântico?",
+    "verso": "Dar significado ao conteúdo com elementos como `<nav>` e `<main>`, o que ajuda leitores de tela e buscadores."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "html-e-semantica",
+    "frente": "GET ou POST: qual envia os dados do formulário na URL?",
+    "verso": "GET. O POST envia no corpo da requisição."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "css",
+    "frente": "O que muda com `box-sizing: border-box`?",
+    "verso": "A largura passa a incluir o espaçamento interno e a borda."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "css",
+    "frente": "Qual é a ordem de especificidade no CSS?",
+    "verso": "`id`, depois classe, depois elemento."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "javascript-tipos-e-operadores",
+    "frente": "Qual é a diferença entre `==` e `===`?",
+    "verso": "`==` converte os tipos antes de comparar. `===` exige o mesmo tipo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "javascript-tipos-e-operadores",
+    "frente": "`null` ou `undefined`: qual é o valor de uma variável declarada sem valor?",
+    "verso": "`undefined`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "javascript-funcoes-e-arrays",
+    "frente": "`map`, `filter` e `reduce`: o que cada um faz?",
+    "verso": "`map` transforma cada item, `filter` seleciona itens e `reduce` junta tudo em um valor."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "javascript-funcoes-e-arrays",
+    "frente": "O que é uma *closure*?",
+    "verso": "Uma função que continua acessando as variáveis do lugar em que foi criada."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "dom-e-eventos",
+    "frente": "O que é o DOM?",
+    "verso": "A representação da página em forma de árvore, que o JavaScript pode ler e alterar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "dom-e-eventos",
+    "frente": "O que é delegação de eventos?",
+    "verso": "Registrar um só evento no elemento de fora e usar `event.target` para saber quem foi clicado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "requisicoes-e-codigo-assincrono",
+    "frente": "O que indicam os códigos HTTP 2xx, 4xx e 5xx?",
+    "verso": "2xx, sucesso. 4xx, problema no pedido. 5xx, erro no servidor."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "requisicoes-e-codigo-assincrono",
+    "frente": "O `fetch` rejeita a *promise* em um erro 500?",
+    "verso": "Não. É preciso conferir `response.ok`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "fundamentos-da-uml",
+    "frente": "Quais são os dois grandes grupos de diagramas da UML?",
+    "verso": "Estruturais, como o de classes, e comportamentais, como o de sequência."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "fundamentos-da-uml",
+    "frente": "A UML é um processo de desenvolvimento?",
+    "verso": "Não. É uma linguagem visual de modelagem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "casos-de-uso",
+    "frente": "`<<include>>` ou `<<extend>>`: qual é obrigatório?",
+    "verso": "`<<include>>`. O `<<extend>>` é opcional."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "casos-de-uso",
+    "frente": "Quem pode ser um ator?",
+    "verso": "Uma pessoa, outro sistema ou um equipamento que interage com o sistema."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "diagrama-de-classes",
+    "frente": "O que significam `+`, `-` e `#`?",
+    "verso": "Público, privado e protegido."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "diagrama-de-classes",
+    "frente": "O que significa `0..*`?",
+    "verso": "Zero ou mais objetos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "relacionamentos-entre-classes",
+    "frente": "Agregação ou composição: em qual a parte deixa de existir com o todo?",
+    "verso": "Composição, com losango preenchido."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "relacionamentos-entre-classes",
+    "frente": "Como a UML mostra que uma classe implementa uma interface?",
+    "verso": "Com linha tracejada e triângulo vazio na interface. É a realização."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "diagrama-de-sequencia",
+    "frente": "Em que direção o tempo passa no diagrama de sequência?",
+    "verso": "De cima para baixo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "diagrama-de-sequencia",
+    "frente": "O que indicam `alt`, `opt` e `loop`?",
+    "verso": "Alternativas, trecho opcional e repetição."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "atividades-estados-e-implantacao",
+    "frente": "Para que servem as raias no diagrama de atividades?",
+    "verso": "Mostrar quem é responsável por cada ação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "modelagem-com-uml",
+    "tema": "atividades-estados-e-implantacao",
+    "frente": "O que o diagrama de implantação mostra?",
+    "verso": "Em quais máquinas ou ambientes cada parte do sistema roda."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "fundamentos-de-testes",
+    "frente": "Erro, defeito e falha: qual é a ordem?",
+    "verso": "A pessoa comete um erro, que gera um defeito, que pode causar uma falha."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "fundamentos-de-testes",
+    "frente": "Verificação ou validação: qual pergunta se o produto atende o usuário?",
+    "verso": "Validação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "niveis-e-tipos-de-teste",
+    "frente": "Quais são os quatro níveis de teste?",
+    "verso": "Unidade, integração, sistema e aceitação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "niveis-e-tipos-de-teste",
+    "frente": "O que é teste de regressão?",
+    "verso": "Repetir testes para ver se uma mudança estragou algo que já funcionava."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "tecnicas-de-teste",
+    "frente": "O que a análise de valor limite testa?",
+    "verso": "Os valores nas bordas de cada faixa e os vizinhos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "tecnicas-de-teste",
+    "frente": "Caixa-preta ou caixa-branca: qual depende do código?",
+    "verso": "Caixa-branca."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "automacao-de-testes-e-tdd",
+    "frente": "Qual é o ciclo do TDD?",
+    "verso": "Escrever um teste que falha, fazer passar e refatorar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "automacao-de-testes-e-tdd",
+    "frente": "O que um *mock* permite conferir?",
+    "verso": "Se uma chamada foi feita, sem usar o serviço real."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "qualidade-de-produto-e-processo",
+    "frente": "Garantia ou controle da qualidade: qual cuida do processo?",
+    "verso": "Garantia. O controle examina o produto."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "qualidade-de-produto-e-processo",
+    "frente": "O que marca o nível 3 do CMMI?",
+    "verso": "Um processo padrão para toda a organização."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "gerencia-de-configuracao",
+    "frente": "`git commit` ou `git push`: qual envia ao repositório remoto?",
+    "verso": "`git push`. O `commit` registra só na sua máquina."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "testes-e-qualidade-de-software",
+    "tema": "gerencia-de-configuracao",
+    "frente": "No versionamento semântico, quando muda o primeiro número?",
+    "verso": "Quando a mudança quebra a compatibilidade."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "modelos-osi-e-tcp-ip",
+    "frente": "Quais são as 7 camadas do OSI, da 1 à 7?",
+    "verso": "Física, enlace, rede, transporte, sessão, apresentação e aplicação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "modelos-osi-e-tcp-ip",
+    "frente": "Em que camada atuam o IP e o TCP?",
+    "verso": "IP, na de rede (3). TCP, na de transporte (4)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "enderecamento-ip-e-sub-redes",
+    "frente": "Quantos computadores cabem em uma rede `/24`?",
+    "verso": "254: são 256 endereços, menos o de rede e o de *broadcast*."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "enderecamento-ip-e-sub-redes",
+    "frente": "Quais são as faixas de IP privado?",
+    "verso": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "equipamentos-de-rede",
+    "frente": "*Switch* ou roteador: qual liga redes diferentes?",
+    "verso": "Roteador. O *switch* liga aparelhos da mesma rede."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "equipamentos-de-rede",
+    "frente": "O que o NAT faz?",
+    "verso": "Troca o endereço privado pelo público, para vários aparelhos usarem um só IP."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "tcp-e-udp",
+    "frente": "TCP ou UDP: qual confirma a entrega?",
+    "verso": "TCP."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "tcp-e-udp",
+    "frente": "Quais são os três passos para abrir uma conexão TCP?",
+    "verso": "SYN, SYN-ACK e ACK."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "protocolos-de-aplicacao",
+    "frente": "DNS ou DHCP: qual entrega o endereço IP?",
+    "verso": "DHCP. O DNS traduz nomes em endereços."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "protocolos-de-aplicacao",
+    "frente": "Qual protocolo envia e-mails?",
+    "verso": "SMTP. IMAP e POP3 recebem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "redes-sem-fio-e-seguranca",
+    "frente": "Qual proteção de Wi-Fi é a mais segura: WEP, WPA2 ou WPA3?",
+    "verso": "WPA3."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "redes-sem-fio-e-seguranca",
+    "frente": "O que faz um *firewall*?",
+    "verso": "Permite ou bloqueia o tráfego conforme regras."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "fundamentos-e-nucleo",
+    "frente": "O que é uma chamada de sistema?",
+    "verso": "O pedido de um programa para o núcleo fazer algo que exige permissão, como ler um arquivo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "fundamentos-e-nucleo",
+    "frente": "Máquina virtual ou contêiner: qual tem o próprio núcleo?",
+    "verso": "Máquina virtual."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "processos-e-threads",
+    "frente": "O que as *threads* de um processo compartilham?",
+    "verso": "Código, dados e arquivos abertos. Cada uma tem a própria pilha."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "processos-e-threads",
+    "frente": "Pronto ou bloqueado: em qual estado o processo espera o disco?",
+    "verso": "Bloqueado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "escalonamento",
+    "frente": "O que é o *quantum* no *Round Robin*?",
+    "verso": "O tempo máximo que cada processo usa o processador por vez."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "escalonamento",
+    "frente": "Como evitar a inanição?",
+    "verso": "Com envelhecimento: a prioridade aumenta conforme a espera."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "sincronizacao-e-impasses",
+    "frente": "Quais são as quatro condições do impasse?",
+    "verso": "Exclusão mútua, posse e espera, não preempção e espera circular."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "sincronizacao-e-impasses",
+    "frente": "O que é uma condição de corrida?",
+    "verso": "Quando o resultado depende da ordem em que as *threads* acessam um dado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "gerencia-de-memoria",
+    "frente": "Qual página o LRU retira da memória?",
+    "verso": "A que está há mais tempo sem ser usada."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "gerencia-de-memoria",
+    "frente": "Fragmentação interna ou externa: qual ocorre na paginação?",
+    "verso": "Interna, na última página do processo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "sistemas-de-arquivos-e-linux",
+    "frente": "No `chmod`, quanto valem leitura, gravação e execução?",
+    "verso": "4, 2 e 1."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "sistemas-de-arquivos-e-linux",
+    "frente": "O nome do arquivo fica no *inode*?",
+    "verso": "Não. Fica na pasta, que aponta para o *inode*."
   }
 ]
