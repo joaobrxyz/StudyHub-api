@@ -50,9 +50,10 @@ public class FlashcardService {
 
         List<Materia> materias = new ArrayList<>();
         for (Trilha trilha : TrilhaCatalogo.todas()) {
-            if (!trilha.slug().equals(trilha.trilhaDosCartoes())) continue; // Já contados na outra trilha
             for (Disciplina disciplina : trilha.disciplinas()) {
-                List<Flashcard> cartoes = filtrar(trilha.slug(), disciplina.slug(), null);
+                // Só os da própria trilha: os que Direito usa da OAB já são contados lá
+                List<Flashcard> cartoes = filtrar(trilha.slug(), disciplina.slug(), null).stream()
+                        .filter(c -> c.trilha().equals(trilha.slug())).toList();
                 if (cartoes.isEmpty()) continue;
                 materias.add(new Materia(trilha.slug(), disciplina.slug(), disciplina.titulo(), cartoes.size(),
                         (int) cartoes.stream().filter(c -> pendente(revisoes.get(c.id()), hoje)).count(),
@@ -138,9 +139,10 @@ public class FlashcardService {
     }
 
     private List<Flashcard> filtrar(String slug, String disciplina, String tema) {
-        String trilha = TrilhaCatalogo.buscar(slug).map(Trilha::trilhaDosCartoes).orElse(slug);
+        List<String> trilhas = TrilhaCatalogo.buscar(slug).map(Trilha::trilhasDosCartoes)
+                .orElse(slug == null ? null : List.of(slug));
         return catalogo.todos().values().stream()
-                .filter(c -> trilha == null || trilha.equals(c.trilha()))
+                .filter(c -> trilhas == null || trilhas.contains(c.trilha()))
                 .filter(c -> disciplina == null || disciplina.equals(c.disciplina()))
                 .filter(c -> tema == null || tema.equals(c.tema()))
                 .toList();
