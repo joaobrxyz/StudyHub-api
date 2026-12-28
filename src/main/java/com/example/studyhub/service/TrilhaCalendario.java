@@ -19,6 +19,8 @@ public final class TrilhaCalendario {
     static final int TEMAS_POR_DIA_PADRAO = 2;
 
     private static final int MINUTOS_POR_TEMA = 45;
+    private static final int ACERTO_PARA_SEGUIR = 60;
+    private static final int DIAS_ATE_REFORCAR = 3;
 
     // O servidor roda em UTC: sem isto, o dia do aluno viraria às 21h.
     private static final ZoneId FUSO = ZoneId.of("America/Sao_Paulo");
@@ -51,6 +53,20 @@ public final class TrilhaCalendario {
         int noInicioDoDia = pendentes + feitosHoje;
         if (prova == null || !prova.isAfter(hoje)) return Math.min(noInicioDoDia, TEMAS_POR_DIA_PADRAO);
         return (int) distribuir(noInicioDoDia, hoje, prova, ritmo).stream().filter(hoje::equals).count();
+    }
+
+    /** Dias de estudo que passaram em branco entre a última resposta e hoje, sem contar esses dois. */
+    public static int diasPerdidos(LocalDate ultima, LocalDate hoje, Map<DayOfWeek, Integer> ritmo) {
+        if (ultima == null || !ultima.isBefore(hoje)) return 0;
+        return (int) ultima.plusDays(1).datesUntil(hoje).filter(d -> ritmo.containsKey(d.getDayOfWeek())).count();
+    }
+
+    /**
+     * O tema concluído com menos de 60% de acertos volta 3 dias depois. "ultima" é a resposta mais antiga do
+     * tema: quem parou no meio ao refazer continua com ele no plano.
+     */
+    public static boolean deveReforcar(int acertos, int total, LocalDate ultima, LocalDate hoje) {
+        return acertos * 100 < total * ACERTO_PARA_SEGUIR && !ultima.plusDays(DIAS_ATE_REFORCAR).isAfter(hoje);
     }
 
     /**

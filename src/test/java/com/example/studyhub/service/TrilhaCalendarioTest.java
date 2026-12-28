@@ -109,4 +109,22 @@ class TrilhaCalendarioTest {
         assertEquals(20, aperto.size());
         assertEquals(16, (int) aperto.stream().filter(hoje::equals).count());
     }
+
+    @Test
+    void soContaComoPerdidoODiaDeEstudo() {
+        // Última resposta na quarta, hoje é domingo: passaram quinta, sexta e sábado
+        LocalDate quarta = hoje.minusDays(4);
+        assertEquals(3, TrilhaCalendario.diasPerdidos(quarta, hoje, TODOS));
+        assertEquals(1, TrilhaCalendario.diasPerdidos(quarta, hoje, umPorDia(DayOfWeek.SATURDAY, DayOfWeek.SUNDAY)));
+        assertEquals(0, TrilhaCalendario.diasPerdidos(hoje.minusDays(1), hoje, TODOS));
+        assertEquals(0, TrilhaCalendario.diasPerdidos(hoje, hoje, TODOS));
+        assertEquals(0, TrilhaCalendario.diasPerdidos(null, hoje, TODOS));
+    }
+
+    @Test
+    void temaComPoucosAcertosVoltaDepoisDeTresDias() {
+        assertTrue(TrilhaCalendario.deveReforcar(5, 10, hoje.minusDays(3), hoje));
+        assertFalse(TrilhaCalendario.deveReforcar(5, 10, hoje.minusDays(2), hoje));
+        assertFalse(TrilhaCalendario.deveReforcar(6, 10, hoje.minusDays(30), hoje));
+    }
 }
