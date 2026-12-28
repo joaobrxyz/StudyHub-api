@@ -19,6 +19,7 @@ public class PlanoTrilha {
     @Id
     private String id;
     private LocalDate dataProva; // Null quando só há temas pulados
+    private LocalDate atualizadoEm; // Dia em que o aluno criou ou mudou o plano
     private List<Integer> dias; // 1 é segunda e 7 é domingo; null quando estuda todos os dias
     private List<Integer> minutos; // De segunda a domingo; null quando o aluno não informou o tempo
     private Map<String, Nivel> niveis = Map.of(); // Por matéria; sem registro, vale MEDIO
@@ -38,6 +39,8 @@ public class PlanoTrilha {
     public void setId(String id) { this.id = id; }
     public LocalDate getDataProva() { return dataProva; }
     public void setDataProva(LocalDate dataProva) { this.dataProva = dataProva; }
+    public LocalDate getAtualizadoEm() { return atualizadoEm; }
+    public void setAtualizadoEm(LocalDate atualizadoEm) { this.atualizadoEm = atualizadoEm; }
     public List<Integer> getDias() { return dias; }
     public void setDias(List<Integer> dias) { this.dias = dias; }
     public List<Integer> getMinutos() { return minutos; }

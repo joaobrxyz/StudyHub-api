@@ -6,6 +6,7 @@ import com.example.studyhub.dto.DisciplinaTrilhaDTO;
 import com.example.studyhub.dto.DisciplinaTrilhaDTO.TemaResumo;
 import com.example.studyhub.dto.MateriaDTO;
 import com.example.studyhub.dto.PlanoDoDiaDTO;
+import com.example.studyhub.dto.PlanoDoDiaDTO.Reforco;
 import com.example.studyhub.dto.PlanoDoDiaDTO.TemaDoDia;
 import com.example.studyhub.dto.PlanoTrilhaDTO;
 import com.example.studyhub.dto.PreviaPlanoDTO;
@@ -160,7 +161,36 @@ public class TrilhaService {
                 (int) ChronoUnit.DAYS.between(hoje, prova),
                 meta, feitos.size(), idsParaRevisar(historico.values(), hoje).size(),
                 cartoes.getOrDefault(trilha.slug(), 0),
-                hoje.equals(proximoDia) ? null : proximoDia, temas);
+                hoje.equals(proximoDia) ? null : proximoDia, temas,
+                hoje.equals(proximoDia) ? faltas(plano, historico.values(), hoje, ritmo) : 0,
+                proximoDia == null || hoje.equals(proximoDia) ? reforco(baterias, historico, plano, hoje) : null);
+    }
+
+    /** Conta desde a última resposta na trilha ou desde a última mudança no plano, a que for mais recente. */
+    private static int faltas(PlanoTrilha plano, Collection<HistoricoQuestoes> historico, LocalDate hoje,
+                              Map<DayOfWeek, Integer> ritmo) {
+        LocalDate ultima = Stream.concat(
+                        historico.stream().map(HistoricoQuestoes::getUltimaResolucao)
+                                .filter(Objects::nonNull).map(TrilhaCalendario::dia),
+                        Stream.ofNullable(plano.getAtualizadoEm()))
+                .max(Comparator.naturalOrder()).orElse(null);
+        return TrilhaCalendario.diasPerdidos(ultima, hoje, ritmo);
+    }
+
+    /** O tema concluído com pior resultado que já é hora de refazer. Um por dia, para não tomar o lugar dos novos. */
+    private Reforco reforco(Map<Chave, List<String>> baterias, Map<String, HistoricoQuestoes> historico,
+                            PlanoTrilha plano, LocalDate hoje) {
+        return noPlano(List.copyOf(baterias.keySet()), plano).stream()
+                .filter(c -> baterias.get(c).stream().allMatch(id ->
+                        historico.containsKey(id) && historico.get(id).getUltimaResolucao() != null))
+                .filter(c -> TrilhaCalendario.deveReforcar(acertos(baterias.get(c), historico), baterias.get(c).size(),
+                        baterias.get(c).stream().map(id -> TrilhaCalendario.dia(historico.get(id).getUltimaResolucao()))
+                                .min(Comparator.naturalOrder()).orElseThrow(), hoje))
+                .min(Comparator.comparingDouble(c ->
+                        (double) acertos(baterias.get(c), historico) / baterias.get(c).size()))
+                .map(c -> new Reforco(c.disciplina().slug(), c.disciplina().titulo(), c.tema().slug(), c.tema().titulo(),
+                        acertos(baterias.get(c), historico), baterias.get(c).size()))
+                .orElse(null);
     }
 
     // Só a primeira resposta conta: rever hoje um tema antigo não o torna concluído hoje.
@@ -415,6 +445,7 @@ public class TrilhaService {
             throw invalido("A data da prova precisa ser futura, em até 5 anos.");
         }
         plano.setDataProva(dto.dataProva());
+        plano.setAtualizadoEm(hoje);
 
         List<Integer> dias = dto.dias() == null ? List.of() : dto.dias();
         if (dto.minutos() != null) {

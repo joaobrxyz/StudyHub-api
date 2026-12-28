@@ -1,7 +1,10 @@
 package com.example.studyhub.controller;
 
+import com.example.studyhub.model.HistoricoQuestoes;
+import com.example.studyhub.model.PlanoTrilha;
 import com.example.studyhub.model.Questao;
 import com.example.studyhub.model.Usuario;
+import com.example.studyhub.repository.HistoricoRepository;
 import com.example.studyhub.repository.PlanoTrilhaRepository;
 import com.example.studyhub.repository.QuestaoRepository;
 import com.example.studyhub.repository.UsuarioRepository;
@@ -20,6 +23,7 @@ import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.ResultActions;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
 
@@ -39,6 +43,7 @@ class PlanoTest {
     @Autowired private UsuarioRepository usuarios;
     @Autowired private QuestaoRepository questoes;
     @Autowired private PlanoTrilhaRepository planos;
+    @Autowired private HistoricoRepository historico;
     @Autowired private TrilhaService trilhas;
     @Autowired private JwtService jwt;
 
@@ -52,6 +57,7 @@ class PlanoTest {
         usuarios.deleteAll();
         questoes.deleteAll();
         planos.deleteAll();
+        historico.deleteAll();
         for (String disciplina : List.of("Ética Profissional", "Direito Civil")) {
             Questao q = new Questao();
             q.setInstituicao("OAB - FGV");
@@ -127,6 +133,39 @@ class PlanoTest {
                 .andExpect(jsonPath("$.proximos.length()").value(1));
         pular(tema, false);
         comConta("/trilhas/oab").andExpect(jsonPath("$.proximos.length()").value(2));
+    }
+
+    @Test
+    void temaComPoucosAcertosVoltaEOsDiasPerdidosAparecem() throws Exception {
+        salvar("{\"dataProva\":\"" + prova + "\"}");
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].faltas").value(0))
+                .andExpect(jsonPath("$[0].reforco").isEmpty());
+
+        // Plano de 5 dias atrás, com Civil errada há 4: três dias passaram em branco e o tema volta
+        PlanoTrilha plano = planos.findAll().get(0);
+        plano.setAtualizadoEm(hoje.minusDays(5));
+        planos.save(plano);
+        String civil = questoes.findAll().stream().filter(q -> q.getDisciplina().equals("Direito Civil"))
+                .findFirst().orElseThrow().getId();
+        responder(civil, false, 4);
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].faltas").value(3))
+                .andExpect(jsonPath("$[0].reforco.tituloDisciplina").value("Direito Civil"))
+                .andExpect(jsonPath("$[0].reforco.acertos").value(0));
+
+        responder(civil, true, 0);
+        comConta("/trilhas/plano-do-dia").andExpect(jsonPath("$[0].faltas").value(0))
+                .andExpect(jsonPath("$[0].reforco").isEmpty());
+    }
+
+    private void responder(String questao, boolean acertou, int diasAtras) {
+        historico.deleteAll();
+        HistoricoQuestoes h = new HistoricoQuestoes();
+        h.setUsuarioId(usuarios.findAll().get(0).getId());
+        h.setQuestaoId(questao);
+        h.setStatusAtual(acertou ? "ACERTOU" : "ERROU");
+        h.setTentativas(2);
+        h.setUltimaResolucao(LocalDateTime.now().minusDays(diasAtras));
+        historico.save(h);
     }
 
     private void pular(String tema, boolean pulado) throws Exception {
