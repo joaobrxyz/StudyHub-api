@@ -69,9 +69,9 @@ public final class TrilhaCatalogo {
             return this == TrilhaDireito.TRILHA || this == TrilhaSoftware.TRILHA;
         }
 
-        /** Trilha de onde vêm os flashcards. */
-        public String trilhaDosCartoes() {
-            return this == TrilhaDireito.TRILHA ? TrilhaOab.TRILHA.slug() : slug;
+        /** Trilhas de onde vêm os flashcards. */
+        public List<String> trilhasDosCartoes() {
+            return this == TrilhaDireito.TRILHA ? List.of(slug, TrilhaOab.TRILHA.slug()) : List.of(slug);
         }
 
         public Optional<Disciplina> disciplina(String disciplinaSlug) {

@@ -1,0 +1,254 @@
+[
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "direito-moral-e-sociedade",
+    "frente": "O que o Direito tem que a moral não tem?",
+    "verso": "Coercibilidade: o Estado pode impor o cumprimento e aplicar sanção."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "direito-moral-e-sociedade",
+    "frente": "Direito natural ou positivo: qual é o que está nas leis em vigor?",
+    "verso": "Direito positivo."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "fontes-do-direito",
+    "frente": "Quais são os dois elementos do costume jurídico?",
+    "verso": "O uso repetido e a convicção de que ele é obrigatório."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "fontes-do-direito",
+    "frente": "Costume *praeter legem* ou *contra legem*: qual complementa a lei?",
+    "verso": "*Praeter legem*. O *contra legem* contraria a lei."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "norma-juridica",
+    "frente": "O que significa a norma ser geral e abstrata?",
+    "verso": "Vale para todos na mesma situação e prevê hipóteses, e não um caso concreto."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "norma-juridica",
+    "frente": "Norma cogente ou dispositiva: qual pode ser afastada por acordo?",
+    "verso": "Dispositiva."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "ordenamento-e-conflito-de-normas",
+    "frente": "Quais são os três critérios para resolver conflito de normas?",
+    "verso": "Hierárquico, cronológico e da especialidade."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "ordenamento-e-conflito-de-normas",
+    "frente": "O que é repristinação?",
+    "verso": "A volta de uma lei revogada quando a que a revogou também é revogada. Precisa estar expressa."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "vigencia-e-aplicacao-da-lei",
+    "frente": "Qual é o prazo da *vacatio legis* quando a lei não diz nada?",
+    "verso": "45 dias no Brasil. 3 meses nos Estados estrangeiros, quando a lei brasileira é admitida."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "vigencia-e-aplicacao-da-lei",
+    "frente": "O que a lei nova deve respeitar?",
+    "verso": "O ato jurídico perfeito, o direito adquirido e a coisa julgada."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "relacao-juridica-e-direito-subjetivo",
+    "frente": "Direito objetivo ou subjetivo: qual é a norma?",
+    "verso": "O objetivo. O subjetivo é o poder que a norma dá à pessoa."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "introducao-ao-direito",
+    "tema": "relacao-juridica-e-direito-subjetivo",
+    "frente": "O que é direito potestativo?",
+    "verso": "O poder de mudar uma relação jurídica só com a própria vontade. A outra parte apenas se sujeita."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "elementos-do-estado",
+    "frente": "Quais são os elementos do Estado?",
+    "verso": "Povo, território e governo soberano."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "elementos-do-estado",
+    "frente": "Soberania ou autonomia: qual têm os municípios?",
+    "verso": "Autonomia."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "contratualistas-e-pensadores-do-estado",
+    "frente": "Hobbes, Locke ou Rousseau: quem fala em vontade geral?",
+    "verso": "Rousseau."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "contratualistas-e-pensadores-do-estado",
+    "frente": "Para Hobbes, como é o estado de natureza?",
+    "verso": "Uma guerra de todos contra todos."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "formas-de-estado-e-de-governo",
+    "frente": "República e federação: qual é a forma de governo?",
+    "verso": "República. Federação é a forma de Estado."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "formas-de-estado-e-de-governo",
+    "frente": "Federação ou confederação: em qual os membros são soberanos?",
+    "verso": "Confederação."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "sistemas-de-governo",
+    "frente": "No parlamentarismo, o que derruba o gabinete?",
+    "verso": "A perda da confiança do parlamento."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "sistemas-de-governo",
+    "frente": "Chefe de Estado ou de governo: quem conduz a administração?",
+    "verso": "O chefe de governo."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "separacao-dos-poderes-e-estado-de-direito",
+    "frente": "O que são freios e contrapesos?",
+    "verso": "Os meios que cada poder tem para limitar os outros."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "separacao-dos-poderes-e-estado-de-direito",
+    "frente": "O que é função atípica?",
+    "verso": "Quando um poder exerce uma tarefa típica de outro, como o Judiciário ao organizar concurso."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "democracia-partidos-e-eleicoes",
+    "frente": "Plebiscito ou referendo: qual vem antes do ato?",
+    "verso": "Plebiscito."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "ciencia-politica",
+    "tema": "democracia-partidos-e-eleicoes",
+    "frente": "Senador e deputado federal: qual é eleito pelo sistema proporcional?",
+    "verso": "Deputado federal. O senador é eleito pelo majoritário."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "direito-como-fato-social",
+    "frente": "O que a Sociologia Jurídica estuda?",
+    "verso": "A relação entre o Direito e a sociedade."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "direito-como-fato-social",
+    "frente": "Quais são as três dimensões do Direito para Miguel Reale?",
+    "verso": "Fato, valor e norma."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "durkheim-e-a-solidariedade-social",
+    "frente": "Solidariedade mecânica ou orgânica: qual vem da divisão do trabalho?",
+    "verso": "Orgânica."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "durkheim-e-a-solidariedade-social",
+    "frente": "O que é anomia?",
+    "verso": "A falta ou o enfraquecimento das regras que orientam a vida social."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "weber-dominacao-e-racionalidade",
+    "frente": "Quais são os três tipos de dominação de Weber?",
+    "verso": "Tradicional, carismática e legal-racional."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "weber-dominacao-e-racionalidade",
+    "frente": "Como Weber define o Estado moderno?",
+    "verso": "Pelo monopólio do uso legítimo da força em um território."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "marx-ideologia-e-critica-do-direito",
+    "frente": "Para Marx, o Direito faz parte da base ou da superestrutura?",
+    "verso": "Da superestrutura. A base é a economia."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "marx-ideologia-e-critica-do-direito",
+    "frente": "Por que o marxismo critica a igualdade perante a lei?",
+    "verso": "Porque ela esconde a desigualdade real entre as classes."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "pluralismo-juridico-e-acesso-a-justica",
+    "frente": "Monismo ou pluralismo jurídico: qual aceita normas fora do Estado?",
+    "verso": "Pluralismo."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "pluralismo-juridico-e-acesso-a-justica",
+    "frente": "Quais são as três ondas do acesso à justiça?",
+    "verso": "Assistência jurídica aos pobres, proteção de interesses difusos e um novo enfoque, com simplificação e meios como a mediação."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "controle-social-e-mudanca",
+    "frente": "Família e escola fazem controle social formal ou informal?",
+    "verso": "Informal. O formal é o do Estado."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "sociologia-juridica",
+    "tema": "controle-social-e-mudanca",
+    "frente": "O que diz a teoria do etiquetamento?",
+    "verso": "Que o desvio depende da reação social que define e rotula a conduta."
+  }
+]
