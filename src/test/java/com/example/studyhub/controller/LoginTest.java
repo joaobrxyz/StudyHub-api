@@ -128,7 +128,9 @@ class LoginTest {
         MockHttpServletResponse novo = enviar("/auth/google", "{\"credencial\":\"c\",\"manterConectado\":true}");
         assertEquals(200, novo.getStatus());
         assertEquals(200, pedirUsuario(token(novo)).getStatus()); // Conta sem senha também passa pelo filtro
-        enviar("/auth/google", "{\"credencial\":\"c\"}");
+        assertTrue(novo.getContentAsString().contains("\"contaNova\":true"));
+        MockHttpServletResponse deNovo = enviar("/auth/google", "{\"credencial\":\"c\"}");
+        assertTrue(deNovo.getContentAsString().contains("\"contaNova\":false"));
         assertEquals(1, usuarios.count());
         assertEquals(401, enviar("/auth/signin", "{\"email\":\"ana@teste.com\",\"senha\":\"\"}").getStatus());
     }

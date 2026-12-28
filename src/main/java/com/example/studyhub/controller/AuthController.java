@@ -62,13 +62,14 @@ public class AuthController {
         if (dto.manterConectado() == null && "ADMIN".equalsIgnoreCase(usuario.getRole())) {
             return ResponseEntity.ok(new TokenResponseDTO(jwtService.generateToken(usuario.getEmail()), "Bearer"));
         }
-        return conectar(usuario, Boolean.TRUE.equals(dto.manterConectado()), aparelho);
+        return conectar(usuario, Boolean.TRUE.equals(dto.manterConectado()), aparelho, false);
     }
 
     @PostMapping("/google")
     public ResponseEntity<TokenResponseDTO> google(@RequestBody LoginGoogleDTO dto,
                                                    @RequestHeader(value = "User-Agent", required = false) String aparelho) {
-        return conectar(service.entrarComGoogle(dto), dto.manterConectado(), aparelho);
+        AuthService.EntradaGoogle entrada = service.entrarComGoogle(dto);
+        return conectar(entrada.usuario(), dto.manterConectado(), aparelho, entrada.contaNova());
     }
 
     /** Troca o cookie da sessão por um novo token de acesso. */
@@ -76,7 +77,7 @@ public class AuthController {
     public ResponseEntity<TokenResponseDTO> renovar(@CookieValue(value = COOKIE, required = false) String codigo) {
         return sessaoService.renovar(codigo)
                 .flatMap(sessao -> usuarios.findById(sessao.usuarioId())
-                        .map(usuario -> comCookie(usuario, codigo, sessao.prazo())))
+                        .map(usuario -> comCookie(usuario, codigo, sessao.prazo(), false)))
                 .orElseGet(() -> ResponseEntity.status(HttpStatus.UNAUTHORIZED)
                         .header(HttpHeaders.SET_COOKIE, cookie("", Duration.ZERO)).build());
     }
@@ -87,15 +88,15 @@ public class AuthController {
         return ResponseEntity.noContent().header(HttpHeaders.SET_COOKIE, cookie("", Duration.ZERO)).build();
     }
 
-    private ResponseEntity<TokenResponseDTO> conectar(Usuario usuario, boolean manterConectado, String aparelho) {
+    private ResponseEntity<TokenResponseDTO> conectar(Usuario usuario, boolean manterConectado, String aparelho, boolean contaNova) {
         SessaoService.Aberta sessao = sessaoService.abrir(usuario.getId(), manterConectado, aparelho);
-        return comCookie(usuario, sessao.codigo(), sessao.prazo());
+        return comCookie(usuario, sessao.codigo(), sessao.prazo(), contaNova);
     }
 
-    private ResponseEntity<TokenResponseDTO> comCookie(Usuario usuario, String codigo, Duration prazo) {
+    private ResponseEntity<TokenResponseDTO> comCookie(Usuario usuario, String codigo, Duration prazo, boolean contaNova) {
         return ResponseEntity.ok()
                 .header(HttpHeaders.SET_COOKIE, cookie(codigo, prazo))
-                .body(new TokenResponseDTO(jwtService.gerarAcesso(usuario.getEmail()), "Bearer"));
+                .body(new TokenResponseDTO(jwtService.gerarAcesso(usuario.getEmail()), "Bearer", contaNova));
     }
 
     // HttpOnly: nenhum script da página lê o código. Só vai para /auth, e só a partir do próprio site

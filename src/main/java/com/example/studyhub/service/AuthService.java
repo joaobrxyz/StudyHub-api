@@ -53,11 +53,13 @@ public class AuthService {
         return senha != null && usuario.getSenha() != null && passwordEncoder.matches(senha, usuario.getSenha());
     }
 
+    public record EntradaGoogle(Usuario usuario, boolean contaNova) {}
+
     /** Entra com o Google, criando a conta se o e-mail for novo. */
-    public Usuario entrarComGoogle(LoginGoogleDTO dto) {
+    public EntradaGoogle entrarComGoogle(LoginGoogleDTO dto) {
         ContaGoogle google = googleService.conferir(dto.credencial());
         Optional<Usuario> ligado = repository.findByGoogleId(google.id());
-        if (ligado.isPresent()) return ligado.get();
+        if (ligado.isPresent()) return new EntradaGoogle(ligado.get(), false);
 
         Usuario usuario = repository.findFirstByEmailIgnoreCase(google.email())
                 .orElseGet(() -> new Usuario(google.nome(), google.email(), null));
@@ -73,8 +75,9 @@ public class AuthService {
                 throw new ResponseStatusException(HttpStatus.CONFLICT, "Já existe uma conta com este e-mail e uma senha.");
             }
         }
+        boolean contaNova = usuario.getId() == null;
         usuario.setGoogleId(google.id());
-        return repository.save(usuario);
+        return new EntradaGoogle(repository.save(usuario), contaNova);
     }
 
 
