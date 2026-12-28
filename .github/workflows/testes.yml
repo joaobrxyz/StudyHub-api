@@ -1,0 +1,30 @@
+name: Testes
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    services:
+      mongo:
+        image: mongo:7
+        ports: ['27017:27017']
+    env:
+      # Valores de mentira, só para a API subir no teste
+      MONGODB_URI: mongodb://localhost:27017/studyhub-teste
+      STUDYHUB_MAIL_USERNAME: teste
+      STUDYHUB_MAIL_PASSWORD: teste
+      STUDYHUB_MERCADOPAGO_TOKEN: teste
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+      - run: chmod +x mvnw && ./mvnw -B -q test

@@ -16,7 +16,8 @@ public class Usuario {
     private String nome;
     @NotBlank(message = "O email não pode ser vazio.")
     private String email;
-    private String senha;
+    private String senha; // Nula em quem só entra com o Google
+    private String googleId;
     private String role = "USER";
     private String curso;
     private boolean premium = false;
@@ -70,6 +71,10 @@ public class Usuario {
     public void setSenha(String senha) {
         this.senha = senha;
     }
+
+    public String getGoogleId() {return googleId;}
+
+    public void setGoogleId(String googleId) {this.googleId = googleId;}
 
     public String getRole() {return role;}
 

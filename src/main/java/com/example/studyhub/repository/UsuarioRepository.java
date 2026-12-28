@@ -11,6 +11,8 @@ import com.example.studyhub.model.Usuario;
 
 public interface UsuarioRepository extends MongoRepository<Usuario, String> {
     Optional<Usuario> findByEmail(String email);
+    Optional<Usuario> findFirstByEmailIgnoreCase(String email);
+    Optional<Usuario> findByGoogleId(String googleId);
     Optional<Usuario> findByResetToken(String token);
 
     List<Usuario> findByStreakAtualGreaterThanAndDataUltimaAtividadeBefore(int i, LocalDate ontem);

@@ -1,6 +1,7 @@
 package com.example.studyhub.security;
 
 import com.example.studyhub.service.JwtService;
+import io.jsonwebtoken.JwtException;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -10,6 +11,7 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
@@ -30,7 +32,6 @@ public class JwtAuthFilter extends OncePerRequestFilter {
 
         final String authHeader = request.getHeader("Authorization");
         final String jwt;
-        final String userEmail;
 
         // 1. Verifica se o header está presente e no formato Bearer
         if (authHeader == null || !authHeader.startsWith("Bearer ")) {
@@ -40,9 +41,17 @@ public class JwtAuthFilter extends OncePerRequestFilter {
 
         // 2. Extrai o token
         jwt = authHeader.substring(7);
-        userEmail = jwtService.extractUsername(jwt); // Você precisa criar este método no JwtService
+        try {
+            autenticar(jwt);
+        } catch (JwtException | IllegalArgumentException | UsernameNotFoundException e) {
+            // Token vencido ou inválido: segue como visitante, e a rota que exige conta responde 401
+        }
+        filterChain.doFilter(request, response);
+    }
 
-        // 3. Valida o token
+    // 3. Valida o token
+    private void autenticar(String jwt) {
+        String userEmail = jwtService.extractUsername(jwt);
         if (userEmail != null && SecurityContextHolder.getContext().getAuthentication() == null) {
             UserDetails userDetails = this.userDetailsService.loadUserByUsername(userEmail);
 
@@ -54,6 +63,5 @@ public class JwtAuthFilter extends OncePerRequestFilter {
                 SecurityContextHolder.getContext().setAuthentication(authToken);
             }
         }
-        filterChain.doFilter(request, response);
     }
 }

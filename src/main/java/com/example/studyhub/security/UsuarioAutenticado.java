@@ -10,7 +10,7 @@ public class UsuarioAutenticado extends User {
     private final transient Usuario usuario;
 
     public UsuarioAutenticado(Usuario usuario) {
-        super(usuario.getEmail(), usuario.getSenha(), AuthorityUtils.createAuthorityList("USER"));
+        super(usuario.getEmail(), usuario.getSenha() == null ? "" : usuario.getSenha(), AuthorityUtils.createAuthorityList("USER"));
         this.usuario = usuario;
     }
 
