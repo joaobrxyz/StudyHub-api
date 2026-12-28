@@ -20,6 +20,7 @@ public record DisciplinaTrilhaDTO(
             int respondidas,
             int acertos,
             boolean temAula,
-            LocalDate dataSugerida
+            LocalDate dataSugerida,
+            boolean pulado
     ) {}
 }

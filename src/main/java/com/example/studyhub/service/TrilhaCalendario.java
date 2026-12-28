@@ -7,7 +7,7 @@ import java.time.ZoneId;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Set;
+import java.util.Map;
 
 /** Regras de data da trilha: quando revisar um erro e quando estudar cada tema. */
 public final class TrilhaCalendario {
@@ -17,6 +17,8 @@ public final class TrilhaCalendario {
 
     /** Ritmo de quem ainda não informou a data da prova. */
     static final int TEMAS_POR_DIA_PADRAO = 2;
+
+    private static final int MINUTOS_POR_TEMA = 45;
 
     // O servidor roda em UTC: sem isto, o dia do aluno viraria às 21h.
     private static final ZoneId FUSO = ZoneId.of("America/Sao_Paulo");
@@ -33,17 +35,22 @@ public final class TrilhaCalendario {
     }
 
     /**
+     * Quantos temas cabem no tempo de um dia. Um tema leva perto de 45 minutos: até 10 questões, no ritmo
+     * da prova, mais a leitura das resoluções.
+     */
+    public static int temasNoTempo(int minutos) {
+        return Math.max(1, Math.round(minutos / (float) MINUTOS_POR_TEMA));
+    }
+
+    /**
      * Quantos temas fazem parte do plano de hoje. Conta os já concluídos hoje como se ainda
      * faltassem, para a meta não mudar ao longo do dia. Em dia livre, a meta é zero.
      */
-    public static int metaDoDia(int pendentes, int feitosHoje, LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
+    public static int metaDoDia(int pendentes, int feitosHoje, LocalDate hoje, LocalDate prova,
+                                Map<DayOfWeek, Integer> ritmo) {
         int noInicioDoDia = pendentes + feitosHoje;
-        if (prova != null) {
-            List<LocalDate> estudo = diasDeEstudo(hoje, prova, dias);
-            if (!estudo.isEmpty() && !estudo.get(0).equals(hoje)) return 0;
-        }
-        Integer ritmo = prova == null ? null : temasPorDia(noInicioDoDia, hoje, prova, dias);
-        return Math.min(noInicioDoDia, ritmo == null ? TEMAS_POR_DIA_PADRAO : ritmo);
+        if (prova == null || !prova.isAfter(hoje)) return Math.min(noInicioDoDia, TEMAS_POR_DIA_PADRAO);
+        return (int) distribuir(noInicioDoDia, hoje, prova, ritmo).stream().filter(hoje::equals).count();
     }
 
     /**
@@ -63,39 +70,39 @@ public final class TrilhaCalendario {
     }
 
     /**
-     * Dia de cada tema pendente, no mesmo ritmo do plano de hoje: em cada dia de estudo, os temas que
-     * faltam divididos pelos dias que faltam, arredondando para cima.
+     * Dia de cada tema pendente. "ritmo" diz quantos temas cabem em cada dia da semana; os dias livres ficam
+     * de fora. Se o que cabe não basta para terminar, o que falta é dividido na mesma proporção.
      */
-    public static List<LocalDate> distribuir(int temasPendentes, LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
+    public static List<LocalDate> distribuir(int temasPendentes, LocalDate hoje, LocalDate prova,
+                                             Map<DayOfWeek, Integer> ritmo) {
         List<LocalDate> datas = new ArrayList<>();
-        List<LocalDate> estudo = diasDeEstudo(hoje, prova, dias);
-        for (int i = 0; i < estudo.size(); i++) {
-            int hojeEstuda = dividir(temasPendentes - datas.size(), estudo.size() - i);
-            for (int j = 0; j < hojeEstuda; j++) datas.add(estudo.get(i));
+        List<LocalDate> estudo = diasDeEstudo(hoje, prova, ritmo);
+        int cabem = quantosCabem(estudo, ritmo);
+        for (LocalDate dia : estudo) {
+            int faltam = temasPendentes - datas.size();
+            int noDia = ritmo.getOrDefault(dia.getDayOfWeek(), 1);
+            int parte = Math.max(noDia, (int) (((long) faltam * noDia + cabem - 1) / cabem));
+            for (int i = 0; i < Math.min(parte, faltam); i++) datas.add(dia);
+            cabem -= noDia;
         }
         return datas;
     }
 
-    /** Quantos temas estudar por dia de estudo para terminar a tempo; null se a prova já passou. */
-    public static Integer temasPorDia(int temasPendentes, LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
-        int estudo = diasDeEstudo(hoje, prova, dias).size();
-        return estudo == 0 ? null : dividir(temasPendentes, estudo);
+    /** Quantos temas cabem nestes dias, sem apertar nenhum. */
+    static int quantosCabem(List<LocalDate> estudo, Map<DayOfWeek, Integer> ritmo) {
+        return estudo.stream().mapToInt(d -> ritmo.getOrDefault(d.getDayOfWeek(), 1)).sum();
     }
 
     /**
      * Dias em que o aluno estuda temas novos. Se nenhum dos dias escolhidos cai antes da prova, usa todos:
      * melhor um plano fora da rotina do que nenhum.
      */
-    static List<LocalDate> diasDeEstudo(LocalDate hoje, LocalDate prova, Set<DayOfWeek> dias) {
+    static List<LocalDate> diasDeEstudo(LocalDate hoje, LocalDate prova, Map<DayOfWeek, Integer> ritmo) {
         long ateAProva = ChronoUnit.DAYS.between(hoje, prova);
         if (ateAProva < 1) return List.of();
         // Com a prova muito perto não sobra semana de revisão: usa todos os dias até a véspera.
         LocalDate fim = ateAProva > DIAS_DE_REVISAO * 2 ? prova.minusDays(DIAS_DE_REVISAO) : prova;
-        List<LocalDate> escolhidos = hoje.datesUntil(fim).filter(d -> dias.contains(d.getDayOfWeek())).toList();
+        List<LocalDate> escolhidos = hoje.datesUntil(fim).filter(d -> ritmo.containsKey(d.getDayOfWeek())).toList();
         return escolhidos.isEmpty() ? hoje.datesUntil(fim).toList() : escolhidos;
-    }
-
-    private static int dividir(int temas, int dias) {
-        return (temas + dias - 1) / dias;
     }
 }
