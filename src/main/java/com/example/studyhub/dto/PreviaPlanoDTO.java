@@ -12,7 +12,7 @@ public record PreviaPlanoDTO(String trilha, LocalDate dataProva, int diasParaPro
                              Integer temasPorDia, int temasNaSemana, boolean faltaTempo, LocalDate terminaEm, List<Dia> semana) {
 
     /** "temas" pode ser menor que "totalTemas" quando a prova está muito perto. */
-    public record Dia(LocalDate data, boolean livre, int totalTemas, List<Tema> temas) {}
+    public record Dia(LocalDate data, boolean livre, int totalTemas, List<Tema> temas, AgendaDTO.Tipo tipo) {}
 
     public record Tema(String tituloDisciplina, String titulo, int totalQuestoes) {}
 }
