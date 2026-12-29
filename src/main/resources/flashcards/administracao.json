@@ -1,0 +1,506 @@
+[
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "administracao-cientifica-e-classica",
+    "frente": "Taylor ou Fayol: quem focou nas tarefas?",
+    "verso": "Taylor. Fayol focou na estrutura."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "administracao-cientifica-e-classica",
+    "frente": "O que o fordismo trouxe?",
+    "verso": "A linha de montagem em movimento e a produção em massa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "burocracia-e-relacoes-humanas",
+    "frente": "O que os experimentos de Hawthorne mostraram?",
+    "verso": "O peso do grupo e da atenção na produção."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "burocracia-e-relacoes-humanas",
+    "frente": "Teoria X ou Y: qual confia nas pessoas?",
+    "verso": "Teoria Y."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "abordagens-sistemica-e-contingencial",
+    "frente": "O que diz a Teoria da Contingência?",
+    "verso": "Que não há um único jeito certo de administrar: depende da situação."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "abordagens-sistemica-e-contingencial",
+    "frente": "O que é sinergia?",
+    "verso": "Quando o todo é maior que a soma das partes."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "funcoes-administrativas",
+    "frente": "Quais são as quatro funções administrativas?",
+    "verso": "Planejar, organizar, dirigir e controlar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "funcoes-administrativas",
+    "frente": "Eficiência ou eficácia: qual é atingir o objetivo?",
+    "verso": "Eficácia. Eficiência é usar bem os recursos."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "estrutura-organizacional",
+    "frente": "O que é amplitude de controle?",
+    "verso": "O número de subordinados diretos de um chefe."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "estrutura-organizacional",
+    "frente": "Qual é o risco da estrutura matricial?",
+    "verso": "A pessoa responder a dois chefes."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "decisao-e-gestao-contemporanea",
+    "frente": "O que é racionalidade limitada?",
+    "verso": "Decidir com tempo e informação limitados, pela opção satisfatória."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "decisao-e-gestao-contemporanea",
+    "frente": "Reengenharia ou *kaizen*: qual é a mudança radical?",
+    "verso": "Reengenharia."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "fundamentos-e-composto-de-marketing",
+    "frente": "Quais são os 4 Ps?",
+    "verso": "Produto, preço, praça e promoção."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "fundamentos-e-composto-de-marketing",
+    "frente": "Por que o serviço é perecível?",
+    "verso": "Porque não pode ser guardado para vender depois."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "comportamento-do-consumidor",
+    "frente": "O que é dissonância cognitiva?",
+    "verso": "A dúvida depois da compra."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "comportamento-do-consumidor",
+    "frente": "Qual é a primeira etapa da compra?",
+    "verso": "Reconhecer uma necessidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "segmentacao-e-posicionamento",
+    "frente": "Quais são os quatro critérios de segmentação?",
+    "verso": "Geográfico, demográfico, psicográfico e comportamental."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "segmentacao-e-posicionamento",
+    "frente": "O que é posicionamento?",
+    "verso": "O lugar da marca na mente do consumidor."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "pesquisa-de-marketing",
+    "frente": "Dados primários ou secundários: quais já existiam antes?",
+    "verso": "Secundários."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "pesquisa-de-marketing",
+    "frente": "Pesquisa qualitativa ou quantitativa: qual explora os motivos?",
+    "verso": "Qualitativa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "produto-marca-e-preco",
+    "frente": "Quais são as fases do ciclo de vida do produto?",
+    "verso": "Introdução, crescimento, maturidade e declínio."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "produto-marca-e-preco",
+    "frente": "Desnatamento ou penetração: qual começa com preço alto?",
+    "verso": "Desnatamento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "distribuicao-comunicacao-e-digital",
+    "frente": "Distribuição intensiva ou exclusiva: qual usa mais pontos de venda?",
+    "verso": "Intensiva."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "distribuicao-comunicacao-e-digital",
+    "frente": "O que é *omnichannel*?",
+    "verso": "Integrar os canais em uma só experiência."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "recrutamento-e-selecao",
+    "frente": "Recrutamento ou seleção: qual atrai candidatos?",
+    "verso": "Recrutamento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "recrutamento-e-selecao",
+    "frente": "Qual é a vantagem do recrutamento interno?",
+    "verso": "Motiva a equipe e custa menos."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "treinamento-e-desenvolvimento",
+    "frente": "Treinamento ou desenvolvimento: qual mira o futuro?",
+    "verso": "Desenvolvimento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "treinamento-e-desenvolvimento",
+    "frente": "Quais são os quatro níveis de Kirkpatrick?",
+    "verso": "Reação, aprendizagem, comportamento e resultados."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "avaliacao-de-desempenho",
+    "frente": "O que é o efeito halo?",
+    "verso": "Uma característica contaminar a avaliação das outras."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "avaliacao-de-desempenho",
+    "frente": "O que é a avaliação 360 graus?",
+    "verso": "A que ouve chefe, colegas, equipe e a própria pessoa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "motivacao",
+    "frente": "Qual é a ordem da pirâmide de Maslow, da base ao topo?",
+    "verso": "Fisiológicas, segurança, sociais, estima e autorrealização."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "motivacao",
+    "frente": "Para Herzberg, o salário motiva ou evita insatisfação?",
+    "verso": "Evita insatisfação. É um fator higiênico."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "lideranca-e-cultura",
+    "frente": "Clima ou cultura: qual muda mais rápido?",
+    "verso": "Clima."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "lideranca-e-cultura",
+    "frente": "Liderança transacional ou transformacional: qual inspira?",
+    "verso": "Transformacional."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "remuneracao-e-relacoes-de-trabalho",
+    "frente": "Como calcular a rotatividade?",
+    "verso": "[(entradas + saídas) ÷ 2] ÷ total de funcionários."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "remuneracao-e-relacoes-de-trabalho",
+    "frente": "O que é remuneração variável?",
+    "verso": "A que muda conforme o resultado, como a comissão."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "demonstracoes-e-indicadores",
+    "frente": "Como calcular a liquidez corrente?",
+    "verso": "Ativo circulante ÷ passivo circulante."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "demonstracoes-e-indicadores",
+    "frente": "Como calcular o ROE?",
+    "verso": "Lucro líquido ÷ patrimônio líquido."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "capital-de-giro",
+    "frente": "Como calcular o ciclo de caixa?",
+    "verso": "Prazo de estoque + prazo de recebimento − prazo de pagamento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "capital-de-giro",
+    "frente": "Uma empresa com lucro pode ficar sem caixa?",
+    "verso": "Sim. A venda a prazo conta no lucro antes de o dinheiro entrar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "matematica-financeira",
+    "frente": "Qual é a fórmula dos juros compostos?",
+    "verso": "M = C × (1 + i)ⁿ."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "matematica-financeira",
+    "frente": "1% ao mês equivale a quanto ao ano?",
+    "verso": "Cerca de 12,68%, com juros compostos."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "analise-de-investimentos",
+    "frente": "VPL positivo: aceitar ou rejeitar?",
+    "verso": "Aceitar, em regra."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "analise-de-investimentos",
+    "frente": "O que é a TIR?",
+    "verso": "A taxa que zera o VPL."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "risco-e-fontes-de-recursos",
+    "frente": "Qual risco a diversificação não elimina?",
+    "verso": "O sistemático, que afeta o mercado inteiro."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "risco-e-fontes-de-recursos",
+    "frente": "O que é o WACC?",
+    "verso": "O custo médio ponderado do capital próprio e do de terceiros."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "custos-e-ponto-de-equilibrio",
+    "frente": "O que é margem de contribuição?",
+    "verso": "Preço menos custo e despesa variáveis."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "custos-e-ponto-de-equilibrio",
+    "frente": "Como calcular o ponto de equilíbrio?",
+    "verso": "Custo fixo ÷ margem de contribuição unitária."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "sistemas-de-producao",
+    "frente": "Produção empurrada ou puxada: qual segue o pedido?",
+    "verso": "Puxada."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "sistemas-de-producao",
+    "frente": "O que é um gargalo?",
+    "verso": "A etapa mais lenta, que limita a produção."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "planejamento-e-controle-da-producao",
+    "frente": "O que o MRP calcula?",
+    "verso": "Os materiais necessários para produzir, e quando."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "planejamento-e-controle-da-producao",
+    "frente": "O que é o caminho crítico?",
+    "verso": "A sequência de atividades mais longa, que define o prazo do projeto."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "gestao-de-estoques",
+    "frente": "Curva ABC: quais itens pedem mais controle?",
+    "verso": "Os itens A: poucos, mas de maior valor."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "gestao-de-estoques",
+    "frente": "Como calcular o ponto de pedido?",
+    "verso": "Demanda diária × prazo de entrega + estoque de segurança."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "qualidade",
+    "frente": "Ishikawa ou Pareto: qual organiza causas em espinha de peixe?",
+    "verso": "Ishikawa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "qualidade",
+    "frente": "O que significa DMAIC?",
+    "verso": "Definir, medir, analisar, melhorar e controlar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "logistica-e-cadeia-de-suprimentos",
+    "frente": "O que é logística reversa?",
+    "verso": "O retorno do produto do consumidor para a empresa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "logistica-e-cadeia-de-suprimentos",
+    "frente": "O que é o efeito chicote?",
+    "verso": "A variação dos pedidos aumentar ao longo da cadeia."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "produtividade-e-pesquisa-operacional",
+    "frente": "O que é a função objetivo?",
+    "verso": "O que se quer maximizar ou minimizar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "produtividade-e-pesquisa-operacional",
+    "frente": "Como calcular a produtividade?",
+    "verso": "Produção ÷ recursos usados, como horas de trabalho."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "analise-do-ambiente",
+    "frente": "Na SWOT, quais fatores são internos?",
+    "verso": "Forças e fraquezas."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "analise-do-ambiente",
+    "frente": "O que a análise PESTEL estuda?",
+    "verso": "O macroambiente: política, economia, sociedade, tecnologia, ambiente e leis."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "cinco-forcas-e-vantagem-competitiva",
+    "frente": "Quais são as cinco forças de Porter?",
+    "verso": "Rivais, novos entrantes, substitutos, fornecedores e compradores."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "cinco-forcas-e-vantagem-competitiva",
+    "frente": "Quais são as estratégias genéricas de Porter?",
+    "verso": "Liderança em custo, diferenciação e enfoque."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "planejamento-estrategico-e-bsc",
+    "frente": "Quais são as perspectivas do BSC?",
+    "verso": "Financeira, clientes, processos internos e aprendizado."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "planejamento-estrategico-e-bsc",
+    "frente": "O que é estratégia emergente?",
+    "verso": "A que surge na prática, sem ter sido planejada."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "crescimento-e-portfolio",
+    "frente": "Na matriz BCG, o que é a vaca leiteira?",
+    "verso": "Alta participação em mercado que cresce pouco."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "crescimento-e-portfolio",
+    "frente": "Na matriz de Ansoff, o que é diversificação?",
+    "verso": "Produto novo em mercado novo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "inovacao-e-novos-negocios",
+    "frente": "Inovação incremental ou radical: qual melhora aos poucos?",
+    "verso": "Incremental."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "inovacao-e-novos-negocios",
+    "frente": "O que é inovação aberta?",
+    "verso": "Criar junto com parceiros de fora da empresa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "etica-governanca-e-sustentabilidade",
+    "frente": "O que significa ESG?",
+    "verso": "Ambiental, social e governança."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "etica-governanca-e-sustentabilidade",
+    "frente": "O que é *greenwashing*?",
+    "verso": "Propaganda ambiental enganosa."
+  }
+]

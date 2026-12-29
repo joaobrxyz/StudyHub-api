@@ -220,7 +220,7 @@ public class TrilhaService {
         return new PlanoDoDiaDTO(trilha.slug(), prova,
                 (int) ChronoUnit.DAYS.between(hoje, prova),
                 meta, feitos.size(), idsParaRevisar(daRevisao(baterias, historico, plano), hoje).size(),
-                trilha.trilhasDosCartoes().stream().mapToInt(t -> cartoes.getOrDefault(t, 0)).sum(),
+                cartoes.getOrDefault(trilha.slug(), 0),
                 hoje.equals(proximoDia) || tipo == AgendaDTO.Tipo.SIMULADO ? null : proximoDia, temas,
                 hoje.equals(proximoDia) ? faltas(plano, historico.values(), hoje, montagem.ritmo()) : 0,
                 tipo == AgendaDTO.Tipo.SIMULADO || tipo == AgendaDTO.Tipo.VESPERA || !hoje.equals(proximoDia) && proximoDia != null

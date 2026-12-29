@@ -51,7 +51,7 @@ public class FlashcardService {
         List<Materia> materias = new ArrayList<>();
         for (Trilha trilha : TrilhaCatalogo.todas()) {
             for (Disciplina disciplina : trilha.disciplinas()) {
-                // Só os da própria trilha: os que Direito usa da OAB já são contados lá
+                // Só os da própria trilha: os emprestados já são contados na outra
                 List<Flashcard> cartoes = filtrar(trilha.slug(), disciplina.slug(), null).stream()
                         .filter(c -> c.trilha().equals(trilha.slug())).toList();
                 if (cartoes.isEmpty()) continue;
@@ -120,10 +120,12 @@ public class FlashcardService {
     /** Quantos cartões o aluno tem para rever hoje, por trilha. */
     Map<String, Integer> paraHojePorTrilha(Usuario usuario) {
         LocalDate hoje = TrilhaCalendario.hoje();
-        return revisoes(usuario).values().stream().filter(r -> pendente(r, hoje))
+        List<Flashcard> pendentes = revisoes(usuario).values().stream().filter(r -> pendente(r, hoje))
                 .map(r -> catalogo.todos().get(r.getFlashcardId()))
                 .filter(Objects::nonNull) // Cartão retirado do catálogo
-                .collect(Collectors.toMap(Flashcard::trilha, c -> 1, Integer::sum));
+                .toList();
+        return TrilhaCatalogo.todas().stream().collect(Collectors.toMap(Trilha::slug,
+                t -> (int) pendentes.stream().filter(c -> t.usaCartao(c.trilha(), c.disciplina())).count()));
     }
 
     /** Primeiro cartão de cada disciplina, na ordem dada; se faltar, completa com os seguintes. */
@@ -139,10 +141,9 @@ public class FlashcardService {
     }
 
     private List<Flashcard> filtrar(String slug, String disciplina, String tema) {
-        List<String> trilhas = TrilhaCatalogo.buscar(slug).map(Trilha::trilhasDosCartoes)
-                .orElse(slug == null ? null : List.of(slug));
+        Optional<Trilha> trilha = TrilhaCatalogo.buscar(slug);
         return catalogo.todos().values().stream()
-                .filter(c -> trilhas == null || trilhas.contains(c.trilha()))
+                .filter(c -> slug == null || trilha.isPresent() && trilha.get().usaCartao(c.trilha(), c.disciplina()))
                 .filter(c -> disciplina == null || disciplina.equals(c.disciplina()))
                 .filter(c -> tema == null || tema.equals(c.tema()))
                 .toList();
