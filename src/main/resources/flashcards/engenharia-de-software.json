@@ -1629,5 +1629,509 @@
     "tema": "sistemas-de-arquivos-e-linux",
     "frente": "O nome do arquivo fica no *inode*?",
     "verso": "Não. Fica na pasta, que aponta para o *inode*."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "logica-proposicional",
+    "frente": "Quando a condicional p → q é falsa?",
+    "verso": "Só quando p é verdadeira e q é falsa."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "logica-proposicional",
+    "frente": "Qual é a negação de \"p e q\"?",
+    "verso": "\"Não p ou não q\". É a lei de De Morgan."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "conjuntos-e-relacoes",
+    "frente": "Quantos subconjuntos tem um conjunto com n elementos?",
+    "verso": "2ⁿ, contando o vazio e o próprio conjunto."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "conjuntos-e-relacoes",
+    "frente": "Quais propriedades tem uma relação de equivalência?",
+    "verso": "Reflexiva, simétrica e transitiva."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "contagem-e-probabilidade",
+    "frente": "Arranjo ou combinação: em qual a ordem importa?",
+    "verso": "No arranjo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "contagem-e-probabilidade",
+    "frente": "Como calcular a probabilidade com casos igualmente prováveis?",
+    "verso": "Casos favoráveis divididos pelo total de casos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "sistemas-de-numeracao",
+    "frente": "Quanto vale F em hexadecimal?",
+    "verso": "15."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "sistemas-de-numeracao",
+    "frente": "Como obter o negativo de um número em complemento de dois?",
+    "verso": "Inverter os bits e somar 1."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "funcoes-matrizes-e-somas",
+    "frente": "Qual é a soma de 1 até n?",
+    "verso": "n(n + 1) ÷ 2."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "funcoes-matrizes-e-somas",
+    "frente": "Quando existe o produto de matrizes A · B?",
+    "verso": "Quando o número de colunas de A é igual ao de linhas de B."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "teoria-dos-grafos",
+    "frente": "Quantas arestas tem uma árvore com n vértices?",
+    "verso": "n − 1."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "logica-e-matematica-para-computacao",
+    "tema": "teoria-dos-grafos",
+    "frente": "O que é o grau de um vértice?",
+    "verso": "O número de arestas ligadas a ele."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "organizacao-do-computador",
+    "frente": "Von Neumann ou Harvard: qual separa dados e instruções?",
+    "verso": "Harvard."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "organizacao-do-computador",
+    "frente": "ULA ou unidade de controle: qual faz as contas?",
+    "verso": "A ULA."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "processador-e-desempenho",
+    "frente": "Quais são as etapas do ciclo de instrução?",
+    "verso": "Busca, decodificação e execução."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "processador-e-desempenho",
+    "frente": "O que limita o ganho pela lei de Amdahl?",
+    "verso": "A parte do programa que não pode ser dividida entre os núcleos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "hierarquia-de-memoria",
+    "frente": "Qual é a ordem das memórias, da mais rápida para a mais lenta?",
+    "verso": "Registrador, cache, RAM e disco."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "hierarquia-de-memoria",
+    "frente": "Localidade temporal ou espacial: qual fala dos dados vizinhos?",
+    "verso": "Espacial."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "circuitos-e-algebra-booleana",
+    "frente": "Quando a porta XOR de duas entradas tem saída 1?",
+    "verso": "Quando as entradas são diferentes."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "circuitos-e-algebra-booleana",
+    "frente": "Por que a porta NAND é universal?",
+    "verso": "Porque dá para montar qualquer circuito só com ela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "dados-e-representacao",
+    "frente": "*Megabit* ou *megabyte*: qual é maior?",
+    "verso": "*Megabyte*: 8 vezes maior."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "dados-e-representacao",
+    "frente": "Por que 0,1 + 0,2 não dá exatamente 0,3 em muitas linguagens?",
+    "verso": "Porque 0,1 e 0,2 não têm representação exata em binário."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "arquiteturas-atuais",
+    "frente": "RISC ou CISC: qual é a origem do ARM, dos celulares?",
+    "verso": "RISC."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "arquiteturas-atuais",
+    "frente": "O que é uma interrupção?",
+    "verso": "Um sinal que faz o processador pausar para tratar um evento."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "fundamentos-da-nuvem",
+    "frente": "IaaS, PaaS ou SaaS: qual entrega o programa pronto?",
+    "verso": "SaaS."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "fundamentos-da-nuvem",
+    "frente": "O que é nuvem híbrida?",
+    "verso": "A combinação de nuvem privada, ou infraestrutura própria, com nuvem pública."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "escalabilidade-e-disponibilidade",
+    "frente": "Escala vertical ou horizontal: qual acrescenta máquinas?",
+    "verso": "Horizontal."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "escalabilidade-e-disponibilidade",
+    "frente": "Quanto tempo por mês fora do ar permite 99,9% de disponibilidade?",
+    "verso": "Cerca de 43 minutos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "conteineres-e-docker",
+    "frente": "Imagem ou contêiner: qual está em execução?",
+    "verso": "O contêiner. A imagem é o modelo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "conteineres-e-docker",
+    "frente": "Em `docker run -p 8080:80`, qual é a porta do computador?",
+    "verso": "8080."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "integracao-e-entrega-continuas",
+    "frente": "Entrega ou implantação contínua: qual publica sem aprovação manual?",
+    "verso": "Implantação contínua."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "integracao-e-entrega-continuas",
+    "frente": "O que é a publicação canário?",
+    "verso": "Liberar a versão nova para poucos usuários e aumentar aos poucos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "infraestrutura-e-orquestracao",
+    "frente": "O que é infraestrutura como código?",
+    "verso": "Descrever servidores e redes em arquivos, para criá-los de forma automática."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "infraestrutura-e-orquestracao",
+    "frente": "Qual é a menor unidade do Kubernetes?",
+    "verso": "O Pod."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "seguranca-e-monitoramento",
+    "frente": "O que é o princípio do menor privilégio?",
+    "verso": "Dar só o acesso necessário para cada tarefa."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "computacao-em-nuvem-e-devops",
+    "tema": "seguranca-e-monitoramento",
+    "frente": "Quais são os três pilares da observabilidade?",
+    "verso": "Registros, métricas e rastros."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "fundamentos-e-agentes",
+    "frente": "O que é um agente em IA?",
+    "verso": "Algo que percebe o ambiente por sensores e age sobre ele."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "fundamentos-e-agentes",
+    "frente": "O aprendizado profundo usa o quê?",
+    "verso": "Redes neurais com muitas camadas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "busca-e-resolucao-de-problemas",
+    "frente": "Busca em largura ou em profundidade: qual acha o caminho com menos passos?",
+    "verso": "Largura, quando os passos têm o mesmo custo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "busca-e-resolucao-de-problemas",
+    "frente": "No A*, o que são g e h?",
+    "verso": "g é o custo já percorrido. h é a estimativa do que falta."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "aprendizado-de-maquina",
+    "frente": "Supervisionado ou não supervisionado: qual usa exemplos com resposta?",
+    "verso": "Supervisionado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "aprendizado-de-maquina",
+    "frente": "O que é sobreajuste (*overfitting*)?",
+    "verso": "Quando o modelo decora o treino e vai mal em dados novos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "avaliacao-de-modelos",
+    "frente": "Precisão ou revocação: qual olha o que foi apontado?",
+    "verso": "Precisão. A revocação olha o total de casos reais."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "avaliacao-de-modelos",
+    "frente": "Quando a acurácia engana?",
+    "verso": "Quando uma das classes é muito rara."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "redes-neurais-e-aprendizado-profundo",
+    "frente": "O que é ajustado no treino de uma rede neural?",
+    "verso": "Os pesos das conexões."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "redes-neurais-e-aprendizado-profundo",
+    "frente": "O que a função ReLU faz?",
+    "verso": "Zera os valores negativos e mantém os positivos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "ia-generativa-e-etica",
+    "frente": "O que é alucinação em um modelo de linguagem?",
+    "verso": "Uma resposta falsa dita como verdadeira."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "inteligencia-artificial",
+    "tema": "ia-generativa-e-etica",
+    "frente": "O que é viés algorítmico?",
+    "verso": "Quando o modelo repete padrões injustos dos dados de treino."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "fundamentos-do-android",
+    "frente": "Para que serve o `AndroidManifest.xml`?",
+    "verso": "Declarar os componentes e as permissões do aplicativo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "fundamentos-do-android",
+    "frente": "O que o `minSdk` define?",
+    "verso": "A versão mais antiga do Android que aceita o aplicativo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "activities-e-ciclo-de-vida",
+    "frente": "Quais métodos são chamados até a tela responder ao toque?",
+    "verso": "`onCreate`, `onStart` e `onResume`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "activities-e-ciclo-de-vida",
+    "frente": "O que acontece com a Activity quando o aparelho gira?",
+    "verso": "Por padrão, ela é destruída e criada de novo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "intents-e-navegacao",
+    "frente": "`Intent` explícita ou implícita: qual indica a classe que será aberta?",
+    "verso": "A explícita."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "intents-e-navegacao",
+    "frente": "O que `finish()` faz?",
+    "verso": "Encerra a Activity e a tira da pilha de telas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "interface-e-listas",
+    "frente": "`sp` ou `dp`: qual usar no tamanho do texto?",
+    "verso": "`sp`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "interface-e-listas",
+    "frente": "O que é recomposição no Compose?",
+    "verso": "Executar de novo as funções que dependem de um estado que mudou."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "dados-e-rede",
+    "frente": "Quando usar o Room?",
+    "verso": "Para guardar dados estruturados no aparelho."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "dados-e-rede",
+    "frente": "Por que não fazer rede na *thread* principal?",
+    "verso": "Porque travaria a tela. O Android lança uma exceção."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "arquitetura-e-publicacao",
+    "frente": "Para que serve o `ViewModel`?",
+    "verso": "Guardar os dados da tela, inclusive na rotação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-android",
+    "tema": "arquitetura-e-publicacao",
+    "frente": "Qual formato o Google Play exige para aplicativos novos?",
+    "verso": "Android App Bundle (`.aab`)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "typescript",
+    "frente": "Por que evitar o tipo `any`?",
+    "verso": "Porque o TypeScript deixa de verificar os tipos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "typescript",
+    "frente": "O que significa `email?: string`?",
+    "verso": "Que a propriedade é opcional."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "componentes-e-templates",
+    "frente": "Colchetes ou parênteses: qual responde a eventos?",
+    "verso": "Parênteses, como `(click)`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "componentes-e-templates",
+    "frente": "O que faz `{{ nome }}`?",
+    "verso": "Mostra o valor de `nome` na tela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "comunicacao-e-servicos",
+    "frente": "`input` ou `output`: qual leva dados do pai para o filho?",
+    "verso": "`input`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "comunicacao-e-servicos",
+    "frente": "O que significa `providedIn: 'root'`?",
+    "verso": "Que há uma só instância do serviço para a aplicação toda."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "rotas-e-navegacao",
+    "frente": "Um *guard* substitui a conferência de permissão na API?",
+    "verso": "Não. O código do navegador pode ser alterado."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "rotas-e-navegacao",
+    "frente": "Por que usar `routerLink` nos links internos?",
+    "verso": "Porque troca de tela sem recarregar a aplicação."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "formularios-e-requisicoes",
+    "frente": "Por que uma requisição do `HttpClient` pode não ser enviada?",
+    "verso": "Porque faltou o `subscribe()`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "formularios-e-requisicoes",
+    "frente": "Para que serve um interceptador?",
+    "verso": "Alterar ou observar todas as requisições em um só lugar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "estado-rxjs-e-desempenho",
+    "frente": "O que faz o `switchMap`?",
+    "verso": "Troca para o novo fluxo e cancela o anterior."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "front-end-com-angular",
+    "tema": "estado-rxjs-e-desempenho",
+    "frente": "O que o *lazy loading* melhora?",
+    "verso": "O tempo da primeira abertura."
   }
 ]

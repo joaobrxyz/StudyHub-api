@@ -62,8 +62,8 @@ final class TrilhaProva {
                     Bloco.de(14, "tecnologia-da-informacao")))),
             "direito", List.of(doCurso("direito", "Simulado de Direito", 75)),
             "engenharia-de-software", List.of(
-                    porDisciplina("engenharia-de-software", "Simulado Engenharia de Software", 5, 135),
-                    doCurso("engenharia-de-software", "Simulado de Engenharia de Software", 60)));
+                    porDisciplina("engenharia-de-software", "Simulado TI", 5, 135),
+                    doCurso("engenharia-de-software", "Simulado de TI", 60)));
 
     private TrilhaProva() {}
 
