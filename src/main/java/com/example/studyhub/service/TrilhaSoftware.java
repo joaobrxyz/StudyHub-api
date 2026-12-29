@@ -8,14 +8,16 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * Trilha de Engenharia de Software. Cada tema é uma unidade da disciplina no banco. As matérias da base do curso têm
- * questões escritas para o site, com a instituição "Autoral StudyHub".
+ * Trilha dos cursos de TI: Engenharia de Software, Ciência da Computação, Sistemas de Informação e outros. O slug ainda
+ * é o do primeiro curso, porque o progresso, os planos e os cartões das pessoas são guardados com ele.
+ * Cada tema é uma unidade da disciplina no banco. Parte das matérias tem questões escritas para o site, com a
+ * instituição "Autoral StudyHub".
  */
 final class TrilhaSoftware {
 
     private TrilhaSoftware() {}
 
-    static final Trilha TRILHA = new Trilha("engenharia-de-software", "Engenharia de Software",
+    static final Trilha TRILHA = new Trilha("engenharia-de-software", "Tecnologia da Informação (TI)",
             Arrays.asList(null, "", "ENIAC", "Autoral StudyHub"), false, List.of(
             Disciplina.de("Algoritmos e Estrutura de Dados", "Base do curso", "",
                     List.of(
@@ -161,6 +163,38 @@ final class TrilhaSoftware {
                     Tema.de("Sistemas de arquivos e Linux", "",
                             "sistemas de arquivos e linux")),
 
+            Disciplina.de("Lógica e Matemática para Computação", "Base do curso", "",
+                    List.of(
+                            "logica e matematica para computacao"),
+                    Tema.de("Lógica proposicional", "",
+                            "logica proposicional"),
+                    Tema.de("Conjuntos e relações", "",
+                            "conjuntos e relacoes"),
+                    Tema.de("Contagem e probabilidade", "",
+                            "contagem e probabilidade"),
+                    Tema.de("Sistemas de numeração", "",
+                            "sistemas de numeracao"),
+                    Tema.de("Funções, matrizes e somas", "",
+                            "funcoes, matrizes e somas"),
+                    Tema.de("Teoria dos grafos", "",
+                            "teoria dos grafos")),
+
+            Disciplina.de("Arquitetura de Computadores", "Base do curso", "",
+                    List.of(
+                            "arquitetura de computadores"),
+                    Tema.de("Organização do computador", "",
+                            "organizacao do computador"),
+                    Tema.de("Processador e desempenho", "",
+                            "processador e desempenho"),
+                    Tema.de("Hierarquia de memória", "",
+                            "hierarquia de memoria"),
+                    Tema.de("Circuitos e álgebra booleana", "",
+                            "circuitos e algebra booleana"),
+                    Tema.de("Dados e representação", "",
+                            "dados e representacao"),
+                    Tema.de("Arquiteturas atuais", "",
+                            "arquiteturas atuais")),
+
             Disciplina.de("Arquitetura de Software", "Engenharia de software", "",
                     List.of(
                             "arquitetura de software"),
@@ -244,6 +278,38 @@ final class TrilhaSoftware {
                     Tema.de("Aplicações de blockchain", "",
                             "aplicacoes de blockchain")),
 
+            Disciplina.de("Programação Android", "Desenvolvimento", "",
+                    List.of(
+                            "programacao android"),
+                    Tema.de("Fundamentos do Android", "",
+                            "fundamentos do android"),
+                    Tema.de("Activities e ciclo de vida", "",
+                            "activities e ciclo de vida"),
+                    Tema.de("Intents e navegação", "",
+                            "intents e navegacao"),
+                    Tema.de("Interface e listas", "",
+                            "interface e listas"),
+                    Tema.de("Dados e rede", "",
+                            "dados e rede"),
+                    Tema.de("Arquitetura e publicação", "",
+                            "arquitetura e publicacao")),
+
+            Disciplina.de("Front-End com Angular", "Desenvolvimento", "",
+                    List.of(
+                            "front-end com angular"),
+                    Tema.de("TypeScript", "",
+                            "typescript"),
+                    Tema.de("Componentes e templates", "",
+                            "componentes e templates"),
+                    Tema.de("Comunicação e serviços", "",
+                            "comunicacao e servicos"),
+                    Tema.de("Rotas e navegação", "",
+                            "rotas e navegacao"),
+                    Tema.de("Formulários e requisições", "",
+                            "formularios e requisicoes"),
+                    Tema.de("Estado, RxJS e desempenho", "",
+                            "estado, rxjs e desempenho")),
+
             Disciplina.de("Aplicações Móveis com Flutter", "Desenvolvimento", "",
                     List.of(
                             "aplicacoes moveis"),
@@ -295,7 +361,49 @@ final class TrilhaSoftware {
                     Tema.de("Algoritmos e complexidade", "",
                             "analise de algoritmos", "algoritmo", "ordenacao", "busca", "complexidade")),
 
-            Disciplina.de("Bancos de Dados NoSQL", "Desenvolvimento", "",
+            Disciplina.de("Layout para Web", "Desenvolvimento", "",
+                    List.of(
+                            "layout para web"),
+                    Tema.de("Usabilidade e prototipagem", "",
+                            "ihc", "usabilidade", "prototip", "design de interacao", "avaliacao",
+                            "experiencia do usuario", "wireframe", "mockup", "interacao humano",
+                            "acessibilidade"),
+                    Tema.de("HTML, CSS e Bootstrap", "",
+                            "front-end", "css", "html", "bootstrap", "responsivo", "javascript")),
+
+            Disciplina.de("Computação em Nuvem e DevOps", "Dados e nuvem", "",
+                    List.of(
+                            "computacao em nuvem e devops"),
+                    Tema.de("Fundamentos da nuvem", "",
+                            "fundamentos da nuvem"),
+                    Tema.de("Escalabilidade e disponibilidade", "",
+                            "escalabilidade e disponibilidade"),
+                    Tema.de("Contêineres e Docker", "",
+                            "conteineres e docker"),
+                    Tema.de("Integração e entrega contínuas", "",
+                            "integracao e entrega continuas"),
+                    Tema.de("Infraestrutura e orquestração", "",
+                            "infraestrutura e orquestracao"),
+                    Tema.de("Segurança e monitoramento", "",
+                            "seguranca e monitoramento")),
+
+            Disciplina.de("Inteligência Artificial", "Dados e nuvem", "",
+                    List.of(
+                            "inteligencia artificial"),
+                    Tema.de("Fundamentos e agentes", "",
+                            "fundamentos e agentes"),
+                    Tema.de("Busca e resolução de problemas", "",
+                            "busca e resolucao de problemas"),
+                    Tema.de("Aprendizado de máquina", "",
+                            "aprendizado de maquina"),
+                    Tema.de("Avaliação de modelos", "",
+                            "avaliacao de modelos"),
+                    Tema.de("Redes neurais e aprendizado profundo", "",
+                            "redes neurais e aprendizado profundo"),
+                    Tema.de("IA generativa e ética", "",
+                            "ia generativa e etica")),
+
+            Disciplina.de("Bancos de Dados NoSQL", "Dados e nuvem", "",
                     List.of(
                             "nao relacional", "nosql"),
                     Tema.de("Fundamentos do NoSQL e big data", "",
@@ -311,16 +419,5 @@ final class TrilhaSoftware {
                     Tema.de("Bancos de grafos", "",
                             "grafo", "grafos", "neo4j", "cypher"),
                     Tema.de("XML e RDF", "",
-                            "xml", "rdf", "triplestore", "web semantica", "triplas", "sparql")),
-
-            Disciplina.de("Layout para Web", "Desenvolvimento", "",
-                    List.of(
-                            "layout para web"),
-                    Tema.de("Usabilidade e prototipagem", "",
-                            "ihc", "usabilidade", "prototip", "design de interacao", "avaliacao",
-                            "experiencia do usuario", "wireframe", "mockup", "interacao humano",
-                            "acessibilidade"),
-                    Tema.de("HTML, CSS e Bootstrap", "",
-                            "front-end", "css", "html", "bootstrap", "responsivo", "javascript"))
-    ));
+                            "xml", "rdf", "triplestore", "web semantica", "triplas", "sparql"))));
 }
