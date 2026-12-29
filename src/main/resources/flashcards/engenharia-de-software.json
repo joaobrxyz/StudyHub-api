@@ -2133,5 +2133,285 @@
     "tema": "estado-rxjs-e-desempenho",
     "frente": "O que o *lazy loading* melhora?",
     "verso": "O tempo da primeira abertura."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "funcoes-e-limites",
+    "frente": "Como resolver um limite que dá 0/0?",
+    "verso": "Simplificar a expressão, por exemplo com fatoração."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "funcoes-e-limites",
+    "frente": "Quando uma função é contínua em x = a?",
+    "verso": "Quando o limite em a é igual a f(a)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "derivadas",
+    "frente": "Qual é a derivada de xⁿ?",
+    "verso": "n · xⁿ⁻¹."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "derivadas",
+    "frente": "O que diz a regra da cadeia?",
+    "verso": "Derivar a função de fora e multiplicar pela derivada da de dentro."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "integrais",
+    "frente": "Derivada ou integral: qual dá a área embaixo da curva?",
+    "verso": "A integral, quando a função é positiva."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "integrais",
+    "frente": "Por que a integral indefinida tem + C?",
+    "verso": "Porque a derivada de uma constante é zero."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "estatistica-descritiva",
+    "frente": "Média, mediana ou moda: qual é o valor do meio?",
+    "verso": "A mediana, com os dados em ordem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "estatistica-descritiva",
+    "frente": "O que o desvio-padrão mede?",
+    "verso": "O quanto os valores se afastam da média."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "probabilidade-e-distribuicoes",
+    "frente": "Na distribuição normal, quanto fica a até 1, 2 e 3 desvios da média?",
+    "verso": "Cerca de 68%, 95% e 99,7%."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "probabilidade-e-distribuicoes",
+    "frente": "Como calcular a chance de \"ao menos um\"?",
+    "verso": "1 menos a chance de nenhum."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "aplicacoes-em-computacao",
+    "frente": "Em que direção o gradiente descendente anda?",
+    "verso": "Na direção contrária à do gradiente."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "calculo-e-estatistica",
+    "tema": "aplicacoes-em-computacao",
+    "frente": "O que significa o percentil 95 de um tempo de resposta?",
+    "verso": "Que 95% dos acessos levam até esse tempo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "processo-e-tipos-de-dados",
+    "frente": "O que vem primeiro em um projeto de dados?",
+    "verso": "Entender o problema."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "processo-e-tipos-de-dados",
+    "frente": "Nominal ou ordinal: qual tem ordem?",
+    "verso": "Ordinal, como a escolaridade."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "limpeza-e-preparacao",
+    "frente": "Média ou mediana: qual sofre menos com valores extremos?",
+    "verso": "A mediana."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "limpeza-e-preparacao",
+    "frente": "O que é *one-hot encoding*?",
+    "verso": "Criar uma coluna de 0 ou 1 para cada categoria."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "analise-com-python-e-pandas",
+    "frente": "O que é um `DataFrame`?",
+    "verso": "Uma tabela com linhas e colunas, no pandas."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "analise-com-python-e-pandas",
+    "frente": "O que faz o `groupby`?",
+    "verso": "Separa os dados em grupos para calcular em cada um."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "visualizacao-de-dados",
+    "frente": "Qual gráfico mostra a evolução no tempo?",
+    "verso": "O de linha."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "visualizacao-de-dados",
+    "frente": "Qual gráfico mostra a relação entre duas variáveis numéricas?",
+    "verso": "O de dispersão."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "correlacao-e-inferencia",
+    "frente": "Correlação prova causa?",
+    "verso": "Não. Pode haver outra causa em comum."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "correlacao-e-inferencia",
+    "frente": "O que é o valor-p?",
+    "verso": "A chance de um resultado assim, ou mais extremo, se não houvesse efeito."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "big-data-etica-e-privacidade",
+    "frente": "Quais são os 3 Vs do *big data*?",
+    "verso": "Volume, velocidade e variedade."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "ciencia-de-dados",
+    "tema": "big-data-etica-e-privacidade",
+    "frente": "*Data warehouse* ou *data lake*: qual guarda dados brutos?",
+    "verso": "*Data lake*."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "empreendedorismo-e-modelos-de-negocio",
+    "frente": "O que é um MVP?",
+    "verso": "A versão mais simples do produto que permite aprender com clientes reais."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "empreendedorismo-e-modelos-de-negocio",
+    "frente": "LTV ou CAC: qual é o custo de conquistar um cliente?",
+    "verso": "CAC. O LTV é quanto o cliente rende no total."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "planejamento-e-estrategia",
+    "frente": "Na SWOT, quais fatores são externos?",
+    "verso": "Oportunidades e ameaças."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "planejamento-e-estrategia",
+    "frente": "No OKR, o que é o resultado-chave?",
+    "verso": "A medida, em número, que mostra se o objetivo foi atingido."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "governanca-e-servicos-de-ti",
+    "frente": "Governança ou gestão de TI: qual define a direção?",
+    "verso": "Governança."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "governanca-e-servicos-de-ti",
+    "frente": "Incidente ou problema: qual é a causa?",
+    "verso": "Problema. O incidente é a interrupção."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "financas-e-custos",
+    "frente": "Como calcular o ponto de equilíbrio em unidades?",
+    "verso": "Custo fixo dividido por (preço − custo variável)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "financas-e-custos",
+    "frente": "Como calcular o ROI?",
+    "verso": "(Ganho − investimento) ÷ investimento."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "pessoas-processos-e-agilidade",
+    "frente": "Quem ordena o *Product Backlog* no Scrum?",
+    "verso": "O Product Owner."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "pessoas-processos-e-agilidade",
+    "frente": "O que significa PDCA?",
+    "verso": "Planejar, fazer, verificar e agir."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "etica-leis-e-propriedade-intelectual",
+    "frente": "Na LGPD, controlador ou operador: quem decide sobre os dados?",
+    "verso": "O controlador."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "empreendedorismo-e-gestao-de-ti",
+    "tema": "etica-leis-e-propriedade-intelectual",
+    "frente": "Um programa precisa de registro para ser protegido?",
+    "verso": "Não. O direito autoral vale sem registro."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "strings-structs-e-arquivos",
+    "frente": "O que marca o fim de uma *string* em C?",
+    "verso": "O caractere nulo, `\\0`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "strings-structs-e-arquivos",
+    "frente": "`p.nota` ou `p->nota`: qual usar com um ponteiro para `struct`?",
+    "verso": "`p->nota`."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "cores-tipografia-e-composicao",
+    "frente": "Qual contraste a WCAG pede para texto comum, no nível AA?",
+    "verso": "Ao menos 4,5 para 1."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "cores-tipografia-e-composicao",
+    "frente": "O que é hierarquia visual?",
+    "verso": "Usar tamanho, peso e cor para mostrar o que é mais importante."
   }
 ]

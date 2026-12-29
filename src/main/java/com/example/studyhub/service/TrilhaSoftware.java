@@ -195,6 +195,22 @@ final class TrilhaSoftware {
                     Tema.de("Arquiteturas atuais", "",
                             "arquiteturas atuais")),
 
+            Disciplina.de("Cálculo e Estatística", "Base do curso", "",
+                    List.of(
+                            "calculo e estatistica"),
+                    Tema.de("Funções e limites", "",
+                            "funcoes e limites"),
+                    Tema.de("Derivadas", "",
+                            "derivadas"),
+                    Tema.de("Integrais", "",
+                            "integrais"),
+                    Tema.de("Estatística descritiva", "",
+                            "estatistica descritiva"),
+                    Tema.de("Probabilidade e distribuições", "",
+                            "probabilidade e distribuicoes"),
+                    Tema.de("Aplicações em computação", "",
+                            "aplicacoes em computacao")),
+
             Disciplina.de("Arquitetura de Software", "Engenharia de software", "",
                     List.of(
                             "arquitetura de software"),
@@ -278,6 +294,22 @@ final class TrilhaSoftware {
                     Tema.de("Aplicações de blockchain", "",
                             "aplicacoes de blockchain")),
 
+            Disciplina.de("Empreendedorismo e Gestão de TI", "Gestão", "",
+                    List.of(
+                            "empreendedorismo e gestao de ti"),
+                    Tema.de("Empreendedorismo e modelos de negócio", "",
+                            "empreendedorismo e modelos de negocio"),
+                    Tema.de("Planejamento e estratégia", "",
+                            "planejamento e estrategia"),
+                    Tema.de("Governança e serviços de TI", "",
+                            "governanca e servicos de ti"),
+                    Tema.de("Finanças e custos", "",
+                            "financas e custos"),
+                    Tema.de("Pessoas, processos e agilidade", "",
+                            "pessoas, processos e agilidade"),
+                    Tema.de("Ética, leis e propriedade intelectual", "",
+                            "etica, leis e propriedade intelectual")),
+
             Disciplina.de("Programação Android", "Desenvolvimento", "",
                     List.of(
                             "programacao android"),
@@ -352,9 +384,11 @@ final class TrilhaSoftware {
 
             Disciplina.de("Linguagem C", "Desenvolvimento", "",
                     List.of(
-                            "linguagem c avancado"),
+                            "linguagem c avancado", "programacao em c"),
                     Tema.de("Fundamentos, funções e ponteiros", "",
                             "fundamentos", "ponteiro", "recursiv", "programacao", "struct", "alocacao"),
+                    Tema.de("Strings, structs e arquivos", "",
+                            "strings, structs e arquivos"),
                     Tema.de("Estruturas de dados", "",
                             "estruturas de dados", "pilha", "fila", "filas", "lista", "listas", "arvore",
                             "vetores"),
@@ -368,6 +402,8 @@ final class TrilhaSoftware {
                             "ihc", "usabilidade", "prototip", "design de interacao", "avaliacao",
                             "experiencia do usuario", "wireframe", "mockup", "interacao humano",
                             "acessibilidade"),
+                    Tema.de("Cores, tipografia e composição", "",
+                            "cores, tipografia e composicao"),
                     Tema.de("HTML, CSS e Bootstrap", "",
                             "front-end", "css", "html", "bootstrap", "responsivo", "javascript")),
 
@@ -402,6 +438,22 @@ final class TrilhaSoftware {
                             "redes neurais e aprendizado profundo"),
                     Tema.de("IA generativa e ética", "",
                             "ia generativa e etica")),
+
+            Disciplina.de("Ciência de Dados", "Dados e nuvem", "",
+                    List.of(
+                            "ciencia de dados"),
+                    Tema.de("Processo e tipos de dados", "",
+                            "processo e tipos de dados"),
+                    Tema.de("Limpeza e preparação", "",
+                            "limpeza e preparacao"),
+                    Tema.de("Análise com Python e pandas", "",
+                            "analise com python e pandas"),
+                    Tema.de("Visualização de dados", "",
+                            "visualizacao de dados"),
+                    Tema.de("Correlação e inferência", "",
+                            "correlacao e inferencia"),
+                    Tema.de("Big data, ética e privacidade", "",
+                            "big data, etica e privacidade")),
 
             Disciplina.de("Bancos de Dados NoSQL", "Dados e nuvem", "",
                     List.of(
