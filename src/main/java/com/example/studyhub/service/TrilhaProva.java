@@ -63,7 +63,8 @@ final class TrilhaProva {
             "direito", List.of(doCurso("direito", "Simulado de Direito", 75)),
             "engenharia-de-software", List.of(
                     porDisciplina("engenharia-de-software", "Simulado TI", 5, 135),
-                    doCurso("engenharia-de-software", "Simulado de TI", 60)));
+                    doCurso("engenharia-de-software", "Simulado de TI", 60)),
+            "administracao", List.of(doCurso("administracao", "Simulado de Administração", 60)));
 
     private TrilhaProva() {}
 

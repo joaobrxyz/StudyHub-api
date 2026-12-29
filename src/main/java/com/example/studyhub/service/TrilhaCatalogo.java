@@ -20,7 +20,8 @@ public final class TrilhaCatalogo {
     private static final int TAMANHO_TERMO_CURTO = 5;
 
     private static final List<Trilha> TRILHAS = List.of(
-            TrilhaOab.TRILHA, TrilhaEnem.TRILHA, TrilhaConcursos.TRILHA, TrilhaDireito.TRILHA, TrilhaSoftware.TRILHA);
+            TrilhaOab.TRILHA, TrilhaEnem.TRILHA, TrilhaConcursos.TRILHA, TrilhaDireito.TRILHA, TrilhaSoftware.TRILHA,
+            TrilhaAdministracao.TRILHA);
 
     private TrilhaCatalogo() {}
 
@@ -66,12 +67,14 @@ public final class TrilhaCatalogo {
 
         /** Curso superior: o aluno escolhe as matérias do semestre, e cada uma tem a sua prova. */
         public boolean curso() {
-            return this == TrilhaDireito.TRILHA || this == TrilhaSoftware.TRILHA;
+            return this == TrilhaDireito.TRILHA || this == TrilhaSoftware.TRILHA || this == TrilhaAdministracao.TRILHA;
         }
 
-        /** Trilhas de onde vêm os flashcards. */
-        public List<String> trilhasDosCartoes() {
-            return this == TrilhaDireito.TRILHA ? List.of(slug, TrilhaOab.TRILHA.slug()) : List.of(slug);
+        /** O cartão é da trilha ou da outra trilha de onde ela tira a matéria. */
+        public boolean usaCartao(String trilhaDoCartao, String disciplinaSlug) {
+            boolean emprestado = this == TrilhaDireito.TRILHA && trilhaDoCartao.equals(TrilhaOab.TRILHA.slug())
+                    || this == TrilhaAdministracao.TRILHA && trilhaDoCartao.equals(TrilhaDireito.TRILHA.slug());
+            return (emprestado || trilhaDoCartao.equals(slug)) && disciplina(disciplinaSlug).isPresent();
         }
 
         public Optional<Disciplina> disciplina(String disciplinaSlug) {
