@@ -54,7 +54,28 @@ final class TrilhaDireito {
                         Tema.de("Weber: dominação e racionalidade", "", "weber: dominacao e racionalidade"),
                         Tema.de("Marx, ideologia e crítica do Direito", "", "marx, ideologia e critica do direito"),
                         Tema.de("Pluralismo jurídico e acesso à justiça", "", "pluralismo juridico e acesso a justica"),
-                        Tema.de("Controle social e mudança", "", "controle social e mudanca")));
+                        Tema.de("Controle social e mudança", "", "controle social e mudanca")),
+                Disciplina.de("Economia", BASE, "", List.of("economia"),
+                        Tema.de("Fundamentos da economia", "", "fundamentos da economia"),
+                        Tema.de("Oferta, demanda e preço", "", "oferta, demanda e preco"),
+                        Tema.de("Estruturas de mercado", "", "estruturas de mercado"),
+                        Tema.de("Inflação, juros e PIB", "", "inflacao, juros e pib"),
+                        Tema.de("Estado e ordem econômica", "", "estado e ordem economica"),
+                        Tema.de("Concorrência e análise econômica do Direito", "", "concorrencia e analise economica do direito")),
+                Disciplina.de("História do Direito", BASE, "", List.of("historia do direito"),
+                        Tema.de("Direitos da Antiguidade", "", "direitos da antiguidade"),
+                        Tema.de("Direito romano", "", "direito romano"),
+                        Tema.de("Idade Média e common law", "", "idade media e common law"),
+                        Tema.de("Direito moderno e codificação", "", "direito moderno e codificacao"),
+                        Tema.de("Brasil: Colônia e Império", "", "brasil: colonia e imperio"),
+                        Tema.de("Brasil: República e constituições", "", "brasil: republica e constituicoes")),
+                Disciplina.de("Português Jurídico", BASE, "", List.of("portugues juridico"),
+                        Tema.de("Clareza e estilo", "", "clareza e estilo"),
+                        Tema.de("Concordância e regência", "", "concordancia e regencia"),
+                        Tema.de("Crase e pontuação", "", "crase e pontuacao"),
+                        Tema.de("Coesão e conectivos", "", "coesao e conectivos"),
+                        Tema.de("Argumentação jurídica", "", "argumentacao juridica"),
+                        Tema.de("Vocabulário e expressões latinas", "", "vocabulario e expressoes latinas")));
     }
 
     private static List<Disciplina> grupo(String titulo, String... disciplinas) {

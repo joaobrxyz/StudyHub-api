@@ -250,5 +250,257 @@
     "tema": "controle-social-e-mudanca",
     "frente": "O que diz a teoria do etiquetamento?",
     "verso": "Que o desvio depende da reação social que define e rotula a conduta."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "fundamentos-da-economia",
+    "frente": "O que é custo de oportunidade?",
+    "verso": "O valor da melhor alternativa deixada de lado."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "fundamentos-da-economia",
+    "frente": "Micro ou macroeconomia: qual estuda a inflação?",
+    "verso": "A macroeconomia."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "oferta-demanda-e-preco",
+    "frente": "O que diz a lei da demanda?",
+    "verso": "Se o preço sobe, a quantidade procurada tende a cair."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "oferta-demanda-e-preco",
+    "frente": "O que é demanda inelástica?",
+    "verso": "A que muda pouco quando o preço muda, como a de um remédio essencial."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "estruturas-de-mercado",
+    "frente": "Monopólio ou oligopólio: qual tem poucas empresas?",
+    "verso": "Oligopólio. O monopólio tem uma só."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "estruturas-de-mercado",
+    "frente": "O que é um cartel?",
+    "verso": "Um acordo entre concorrentes para combinar preços ou dividir o mercado."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "inflacao-juros-e-pib",
+    "frente": "O que é inflação?",
+    "verso": "O aumento geral e contínuo dos preços."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "inflacao-juros-e-pib",
+    "frente": "Para conter a inflação, o Banco Central sobe ou desce a Selic?",
+    "verso": "Em geral, sobe."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "estado-e-ordem-economica",
+    "frente": "Em que se funda a ordem econômica?",
+    "verso": "Na valorização do trabalho humano e na livre iniciativa."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "estado-e-ordem-economica",
+    "frente": "O que é uma externalidade negativa?",
+    "verso": "Um prejuízo causado a quem não participa do negócio, como a poluição."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "concorrencia-e-analise-economica-do-direito",
+    "frente": "O que o Cade faz?",
+    "verso": "Julga infrações à concorrência e analisa grandes fusões."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "economia",
+    "tema": "concorrencia-e-analise-economica-do-direito",
+    "frente": "O que são custos de transação?",
+    "verso": "Os gastos para negociar e fazer cumprir um acordo."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "direitos-da-antiguidade",
+    "frente": "O que é a lei de talião?",
+    "verso": "\"Olho por olho, dente por dente\": a punição igual ao dano."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "direitos-da-antiguidade",
+    "frente": "Quem participava da assembleia em Atenas?",
+    "verso": "Homens adultos, livres e filhos de atenienses."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "direito-romano",
+    "frente": "O que foi o *Corpus Juris Civilis*?",
+    "verso": "A compilação do direito romano feita por ordem de Justiniano, no século VI."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "direito-romano",
+    "frente": "*Jus civile* ou *jus gentium*: qual alcançava os estrangeiros?",
+    "verso": "*Jus gentium*."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "idade-media-e-common-law",
+    "frente": "O que a Magna Carta limitou?",
+    "verso": "O poder do rei inglês, em 1215."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "idade-media-e-common-law",
+    "frente": "De onde nasceu o *common law*?",
+    "verso": "Das decisões dos tribunais do rei, na Inglaterra."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "direito-moderno-e-codificacao",
+    "frente": "O que defendia a Escola da Exegese?",
+    "verso": "Que o juiz aplicasse a lei ao pé da letra."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "direito-moderno-e-codificacao",
+    "frente": "O que Beccaria criticou?",
+    "verso": "A tortura e as penas cruéis."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "brasil-colonia-e-imperio",
+    "frente": "O que era o Poder Moderador?",
+    "verso": "Um quarto poder, exercido pelo imperador, na Constituição de 1824."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "brasil-colonia-e-imperio",
+    "frente": "O que se comemora em 11 de agosto?",
+    "verso": "A criação dos primeiros cursos de Direito do Brasil, em 1827."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "brasil-republica-e-constituicoes",
+    "frente": "Constituição promulgada ou outorgada: qual é imposta?",
+    "verso": "A outorgada, como as de 1824 e 1937."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "historia-do-direito",
+    "tema": "brasil-republica-e-constituicoes",
+    "frente": "De que ano é a CLT?",
+    "verso": "1943, no governo de Getúlio Vargas."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "clareza-e-estilo",
+    "frente": "O que é ambiguidade?",
+    "verso": "Quando a frase permite mais de um sentido."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "clareza-e-estilo",
+    "frente": "O que é pleonasmo vicioso?",
+    "verso": "A repetição desnecessária de uma ideia, como \"elo de ligação\"."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "concordancia-e-regencia",
+    "frente": "\"Houve\" ou \"houveram\" muitos processos?",
+    "verso": "\"Houve\". No sentido de existir, \"haver\" fica no singular."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "concordancia-e-regencia",
+    "frente": "\"Implica multa\" ou \"implica em multa\"?",
+    "verso": "\"Implica multa\", na norma-padrão."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "crase-e-pontuacao",
+    "frente": "Há crase antes de verbo?",
+    "verso": "Não."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "crase-e-pontuacao",
+    "frente": "Vírgula entre sujeito e verbo: pode?",
+    "verso": "Não se separa o sujeito do verbo com uma só vírgula."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "coesao-e-conectivos",
+    "frente": "\"Contudo\" indica oposição ou conclusão?",
+    "verso": "Oposição."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "coesao-e-conectivos",
+    "frente": "Quando usar \"onde\"?",
+    "verso": "Só para se referir a lugar. Nos outros casos, use \"em que\"."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "argumentacao-juridica",
+    "frente": "O que é o argumento *a fortiori*?",
+    "verso": "Se vale para o caso menor, vale com mais razão para o maior."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "argumentacao-juridica",
+    "frente": "No silogismo jurídico, o que é a premissa maior?",
+    "verso": "A norma. A menor é o fato, e a conclusão é a decisão."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "vocabulario-e-expressoes-latinas",
+    "frente": "Mandado ou mandato: qual é a ordem judicial?",
+    "verso": "Mandado."
+  },
+  {
+    "trilha": "direito",
+    "disciplina": "portugues-juridico",
+    "tema": "vocabulario-e-expressoes-latinas",
+    "frente": "*Ex tunc* ou *ex nunc*: qual volta ao passado?",
+    "verso": "*Ex tunc*."
   }
 ]
