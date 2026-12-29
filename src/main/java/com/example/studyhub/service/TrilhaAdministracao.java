@@ -13,7 +13,7 @@ final class TrilhaAdministracao {
 
     private TrilhaAdministracao() {}
 
-    static final Trilha TRILHA = new Trilha("administracao", "Administração", List.of("Autoral StudyHub"), false,
+    static final Trilha TRILHA = new Trilha("administracao", "Administração", List.of("Autoral StudyHub", "ENADE"), false,
             List.of(
                     Disciplina.de("Teorias da Administração", BASE, "", List.of("teorias da administracao"),
                             Tema.de("Administração científica e clássica", "", "administracao cientifica e classica"),
