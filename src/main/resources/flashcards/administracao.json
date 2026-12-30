@@ -1989,5 +1989,157 @@
     "tema": "administracao-publica",
     "frente": "Patrimonialista, burocrático ou gerencial: qual foca em resultados?",
     "verso": "Gerencial."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "ciclo-das-politicas-publicas",
+    "frente": "Eficácia ou efetividade: qual mostra que a realidade mudou?",
+    "verso": "Efetividade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "ciclo-das-politicas-publicas",
+    "frente": "O que é avaliação ex ante?",
+    "verso": "A que compara as opções antes de executar a política."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "atores-e-modelos-de-decisao",
+    "frente": "Quem é o burocrata de nível de rua?",
+    "verso": "O servidor que atende o público, como professor e enfermeiro."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "atores-e-modelos-de-decisao",
+    "frente": "Quais são os três fluxos de Kingdon?",
+    "verso": "Problemas, soluções e momento político."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "planejamento-e-orcamento",
+    "frente": "PPA, LDO ou LOA: qual dura quatro anos?",
+    "verso": "PPA.",
+    "fonte": "CF, art. 165"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "planejamento-e-orcamento",
+    "frente": "O que faz a LDO?",
+    "verso": "Define as metas e prioridades do ano e orienta a LOA.",
+    "fonte": "CF, art. 165, § 2º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "execucao-da-despesa",
+    "frente": "Quais são os estágios da despesa pública?",
+    "verso": "Empenho, liquidação e pagamento.",
+    "fonte": "Lei nº 4.320/1964"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "execucao-da-despesa",
+    "frente": "Crédito suplementar ou especial: qual reforça uma dotação que já existe?",
+    "verso": "Suplementar.",
+    "fonte": "Lei nº 4.320/1964, art. 41"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "licitacoes",
+    "frente": "Qual modalidade é usada para comprar bens e serviços comuns?",
+    "verso": "Pregão.",
+    "fonte": "Lei nº 14.133/2021, art. 29"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "licitacoes",
+    "frente": "Quando a licitação é inexigível?",
+    "verso": "Quando a competição é inviável.",
+    "fonte": "Lei nº 14.133/2021, art. 74"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "contratos-administrativos",
+    "frente": "Qual é o limite geral para a Administração aumentar um contrato sozinha?",
+    "verso": "25% do valor inicial atualizado.",
+    "fonte": "Lei nº 14.133/2021, art. 125"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "contratos-administrativos",
+    "frente": "Reajuste ou reequilíbrio: qual responde a um fato imprevisível?",
+    "verso": "Reequilíbrio econômico-financeiro."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "governanca-etica-e-controle",
+    "frente": "O que é segregação de funções?",
+    "verso": "Dividir entre pessoas diferentes as etapas de um mesmo processo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "governanca-etica-e-controle",
+    "frente": "Quem exerce o controle externo federal?",
+    "verso": "O Congresso Nacional, com o auxílio do TCU.",
+    "fonte": "CF, art. 71"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "agentes-publicos",
+    "frente": "Quantos anos de exercício são exigidos para a estabilidade?",
+    "verso": "Três.",
+    "fonte": "CF, art. 41"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "agentes-publicos",
+    "frente": "Cargo em comissão ou função de confiança: qual é só para servidor efetivo?",
+    "verso": "Função de confiança.",
+    "fonte": "CF, art. 37, V"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "transparencia-e-acesso-a-informacao",
+    "frente": "Qual é o prazo de sigilo da informação ultrassecreta?",
+    "verso": "25 anos.",
+    "fonte": "Lei nº 12.527/2011, art. 24"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "transparencia-e-acesso-a-informacao",
+    "frente": "Transparência ativa ou passiva: qual depende de pedido?",
+    "verso": "Passiva."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "governo-digital-e-parcerias",
+    "frente": "Termo de fomento ou de colaboração: em qual a proposta é da organização?",
+    "verso": "Termo de fomento.",
+    "fonte": "Lei nº 13.019/2014"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "governo-digital-e-parcerias",
+    "frente": "O que são dados abertos?",
+    "verso": "Dados que qualquer pessoa pode acessar, usar e compartilhar."
   }
 ]
