@@ -1532,5 +1532,462 @@
     "tema": "etica-e-tecnologia-na-pesquisa",
     "frente": "O que fazer com uma fonte sugerida por IA?",
     "verso": "Verificar se existe e ler antes de citar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "fluxo-de-caixa",
+    "frente": "O que o fluxo de caixa mostra?",
+    "verso": "As entradas e saídas de dinheiro em um período."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "fluxo-de-caixa",
+    "frente": "A depreciação sai do caixa?",
+    "verso": "Não. Ela reduz o lucro, mas o bem já foi pago."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "amortizacao",
+    "frente": "SAC ou Price: em qual a prestação é sempre igual?",
+    "verso": "Price. No SAC, a amortização é igual e a prestação cai."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "amortizacao",
+    "frente": "SAC ou Price: em qual se paga menos juros no total?",
+    "verso": "SAC, com o mesmo valor, prazo e taxa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "alavancagem",
+    "frente": "Quando a dívida aumenta o retorno dos sócios?",
+    "verso": "Quando o negócio rende mais do que a dívida custa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "alavancagem",
+    "frente": "O que gera alta alavancagem operacional?",
+    "verso": "Muito custo fixo em relação ao variável."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "valor-da-empresa",
+    "frente": "Como se calcula o valor de uma perpetuidade sem crescimento?",
+    "verso": "Caixa por período ÷ taxa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "administracao-financeira",
+    "tema": "valor-da-empresa",
+    "frente": "Valor da empresa ou valor dos sócios: qual desconta a dívida líquida?",
+    "verso": "O valor dos sócios."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "demonstracao-dos-fluxos-de-caixa",
+    "frente": "Quais são os três grupos da DFC?",
+    "verso": "Operacional, investimento e financiamento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "demonstracao-dos-fluxos-de-caixa",
+    "frente": "Método direto ou indireto: qual parte do lucro?",
+    "verso": "Indireto."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "analise-das-demonstracoes",
+    "frente": "Análise vertical ou horizontal: qual compara um ano com outro?",
+    "verso": "Horizontal."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "analise-das-demonstracoes",
+    "frente": "Como se calcula a liquidez seca?",
+    "verso": "(Ativo circulante − estoques) ÷ passivo circulante."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "contabilidade-de-custos",
+    "frente": "O que é margem de contribuição?",
+    "verso": "Preço menos custos e despesas variáveis."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "contabilidade-de-custos",
+    "frente": "Custeio por absorção ou variável: qual põe os custos fixos no produto?",
+    "verso": "Por absorção."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "tributos-e-regimes",
+    "frente": "Lucro real ou presumido: qual usa um percentual da receita?",
+    "verso": "Presumido."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "tributos-e-regimes",
+    "frente": "O que é um tributo não cumulativo?",
+    "verso": "O que permite descontar o que foi pago na etapa anterior."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "marketing-digital",
+    "frente": "Como se calcula o CAC?",
+    "verso": "Gasto para conquistar clientes ÷ novos clientes."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "marketing-digital",
+    "frente": "Como se calcula o ROAS?",
+    "verso": "Receita dos anúncios ÷ gasto com eles."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "vendas-e-negociacao",
+    "frente": "O que é venda consultiva?",
+    "verso": "Entender o problema do cliente antes de propor a solução."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "vendas-e-negociacao",
+    "frente": "O que é cross-sell?",
+    "verso": "Oferecer itens que completam a compra."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "gestao-de-marcas",
+    "frente": "Extensão de linha ou de marca: qual leva o nome a outra categoria?",
+    "verso": "Extensão de marca."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "gestao-de-marcas",
+    "frente": "O que é top of mind?",
+    "verso": "A marca lembrada primeiro, sem ajuda."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "varejo-e-ponto-de-venda",
+    "frente": "Como se calcula o ticket médio?",
+    "verso": "Vendas ÷ número de compras."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "varejo-e-ponto-de-venda",
+    "frente": "O que é trade marketing?",
+    "verso": "O trabalho da indústria junto ao varejo, no ponto de venda."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "cargos-e-carreira",
+    "frente": "Alargamento ou enriquecimento de cargo: qual aumenta a autonomia?",
+    "verso": "Enriquecimento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "cargos-e-carreira",
+    "frente": "O que é carreira em Y?",
+    "verso": "A que permite crescer como gestor ou como especialista."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "gestao-por-competencias",
+    "frente": "O que significa CHA?",
+    "verso": "Conhecimento, habilidade e atitude."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "gestao-por-competencias",
+    "frente": "O que é lacuna de competência?",
+    "verso": "A diferença entre o que o cargo exige e o que a pessoa tem."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "diversidade-e-inclusao",
+    "frente": "Qual é a diferença entre diversidade e inclusão?",
+    "verso": "Diversidade é ter pessoas diferentes. Inclusão é fazer com que todas participem."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "diversidade-e-inclusao",
+    "frente": "Quando a empresa precisa reservar vagas para pessoas com deficiência?",
+    "verso": "A partir de 100 empregados, de 2% a 5% das vagas."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "indicadores-de-rh",
+    "frente": "Como se calcula o absenteísmo?",
+    "verso": "Horas perdidas ÷ horas previstas."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-pessoas",
+    "tema": "indicadores-de-rh",
+    "frente": "Como se calcula a retenção de um grupo?",
+    "verso": "Quem ficou ÷ quem entrou."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "localizacao-e-layout",
+    "frente": "Layout por produto ou por processo: qual agrupa máquinas do mesmo tipo?",
+    "verso": "Por processo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "localizacao-e-layout",
+    "frente": "Quando a fábrica deve ficar perto da matéria-prima?",
+    "verso": "Quando ela perde muito peso na produção."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "transportes-e-distribuicao",
+    "frente": "Multimodal ou intermodal: qual tem um só contrato?",
+    "verso": "Multimodal."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "transportes-e-distribuicao",
+    "frente": "O que é cross-docking?",
+    "verso": "Receber a carga e reenviá-la quase sem estocar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "compras-e-fornecedores",
+    "frente": "O que é um item estratégico na matriz de Kraljic?",
+    "verso": "O de alto risco de falta e alto impacto no lucro."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "compras-e-fornecedores",
+    "frente": "Na decisão de fazer ou comprar, quais custos importam?",
+    "verso": "Os que mudam com a decisão."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "manutencao-e-capacidade",
+    "frente": "Manutenção preventiva ou preditiva: qual acompanha o estado da máquina?",
+    "verso": "Preditiva."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "manutencao-e-capacidade",
+    "frente": "Como se calcula a disponibilidade de uma máquina?",
+    "verso": "MTBF ÷ (MTBF + MTTR)."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "admissao-e-registro",
+    "frente": "Qual é o prazo para anotar a Carteira de Trabalho?",
+    "verso": "5 dias úteis.",
+    "fonte": "CLT, art. 29"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "admissao-e-registro",
+    "frente": "Quanto tempo de experiência a empresa pode exigir, no máximo?",
+    "verso": "6 meses no mesmo tipo de atividade.",
+    "fonte": "CLT, art. 442-A"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "afastamentos-e-licencas",
+    "frente": "Quanto dura a licença-paternidade em 2027?",
+    "verso": "10 dias, na regra geral.",
+    "fonte": "Lei 15.371/2026"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "afastamentos-e-licencas",
+    "frente": "Até quando vai a estabilidade da gestante?",
+    "verso": "Até 5 meses após o parto.",
+    "fonte": "ADCT, art. 10, II, b"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "sindicatos-e-negociacao-coletiva",
+    "frente": "Acordo ou convenção coletiva: qual prevalece?",
+    "verso": "O acordo.",
+    "fonte": "CLT, art. 620"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "sindicatos-e-negociacao-coletiva",
+    "frente": "Qual é o prazo do aviso de greve em atividade essencial?",
+    "verso": "72 horas. Nas outras, são 48.",
+    "fonte": "Lei 7.783/1989"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "terceirizacao-e-trabalho-temporario",
+    "frente": "Quem é o empregador do terceirizado?",
+    "verso": "A empresa que presta o serviço.",
+    "fonte": "Lei 6.019/1974"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "terceirizacao-e-trabalho-temporario",
+    "frente": "Quanto tempo um demitido espera para voltar como terceirizado?",
+    "verso": "18 meses.",
+    "fonte": "Lei 6.019/1974, art. 5º-D"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "numeros-indice",
+    "frente": "Um índice foi de 120 a 126. Qual foi a variação?",
+    "verso": "5%, porque 126 ÷ 120 = 1,05."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "numeros-indice",
+    "frente": "Como se acumulam variações de vários períodos?",
+    "verso": "Multiplicando os fatores, como 1,10 × 0,95."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "testes-de-hipotese",
+    "frente": "O que é erro tipo I?",
+    "verso": "Rejeitar a hipótese nula quando ela é verdadeira."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "testes-de-hipotese",
+    "frente": "Quando se rejeita a hipótese nula pelo valor-p?",
+    "verso": "Quando ele é menor que o nível de significância."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "filas-e-simulacao",
+    "frente": "O que diz a lei de Little?",
+    "verso": "Pessoas no sistema = taxa de chegada × tempo médio no sistema."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "filas-e-simulacao",
+    "frente": "O que faz a simulação de Monte Carlo?",
+    "verso": "Repete o cálculo com muitos valores sorteados e mostra a faixa de resultados."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "teoria-dos-jogos",
+    "frente": "O que é equilíbrio de Nash?",
+    "verso": "A situação em que ninguém melhora mudando sozinho de estratégia."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "teoria-dos-jogos",
+    "frente": "O que é uma estratégia dominante?",
+    "verso": "A que é a melhor, não importa o que o outro faça."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "qualidade-e-modelo-japones",
+    "frente": "O que o just in time busca?",
+    "verso": "Produzir só o necessário, na hora certa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "qualidade-e-modelo-japones",
+    "frente": "O que é jidoka?",
+    "verso": "Parar a produção quando surge um defeito, para tratar a causa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "cultura-organizacional",
+    "frente": "Quais são os três níveis da cultura para Schein?",
+    "verso": "Artefatos, valores declarados e pressupostos básicos."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "cultura-organizacional",
+    "frente": "O que é distância do poder para Hofstede?",
+    "verso": "O quanto as pessoas aceitam a hierarquia forte."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "gestao-de-projetos",
+    "frente": "Projeto ou operação: qual tem começo e fim?",
+    "verso": "Projeto."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "gestao-de-projetos",
+    "frente": "O que é a tripla restrição?",
+    "verso": "A ligação entre escopo, prazo e custo, que afeta a qualidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "administracao-publica",
+    "frente": "O que significa LIMPE?",
+    "verso": "Legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "fonte": "CF, art. 37"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "administracao-publica",
+    "frente": "Patrimonialista, burocrático ou gerencial: qual foca em resultados?",
+    "verso": "Gerencial."
   }
 ]
