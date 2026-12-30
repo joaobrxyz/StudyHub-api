@@ -91,7 +91,7 @@ public final class TrilhaCatalogo {
     }
 
     public static Optional<Disciplina> identificarDisciplina(Trilha trilha, String nomeNoBanco, List<String> topicos) {
-        if (trilha == TrilhaDireito.TRILHA && soDaAdministracao(nomeNoBanco)) return Optional.empty();
+        if (trilha.curso() && deOutroCurso(trilha, nomeNoBanco)) return Optional.empty();
         if (!trilha.porTopico()) return disciplinaPeloNome(trilha.disciplinas(), nomeNoBanco);
 
         String area = normalizar(nomeNoBanco);
@@ -112,8 +112,8 @@ public final class TrilhaCatalogo {
     }
 
     /** "Estratégia Empresarial" é de Administração e não pode cair em "Direito Empresarial". */
-    private static boolean soDaAdministracao(String nome) {
-        return temTitulo(TrilhaAdministracao.TRILHA, nome) && !temTitulo(TrilhaDireito.TRILHA, nome);
+    private static boolean deOutroCurso(Trilha trilha, String nome) {
+        return !temTitulo(trilha, nome) && TRILHAS.stream().anyMatch(t -> t.curso() && temTitulo(t, nome));
     }
 
     private static boolean temTitulo(Trilha trilha, String nome) {

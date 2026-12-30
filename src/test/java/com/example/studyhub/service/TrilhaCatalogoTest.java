@@ -45,12 +45,17 @@ class TrilhaCatalogoTest {
     }
 
     @Test
-    void materiaDeAdministracaoNaoEntraNoCursoDeDireito() {
-        TrilhaAdministracao.TRILHA.disciplinas().stream().filter(d -> !d.slug().equals("economia")).forEach(d ->
-                assertEquals("nenhuma", TrilhaCatalogo.identificarDisciplina(TrilhaDireito.TRILHA, d.titulo(), List.of())
-                        .map(TrilhaCatalogo.Disciplina::slug).orElse("nenhuma")));
-        assertEquals("direito-empresarial", TrilhaCatalogo.identificarDisciplina(
-                TrilhaDireito.TRILHA, "Direito Empresarial", List.of()).orElseThrow().slug());
+    void materiaDeUmCursoNaoEntraEmOutro() {
+        List<TrilhaCatalogo.Trilha> cursos = TrilhaCatalogo.todas().stream().filter(TrilhaCatalogo.Trilha::curso).toList();
+        for (TrilhaCatalogo.Trilha dona : cursos) {
+            for (TrilhaCatalogo.Disciplina materia : dona.disciplinas()) {
+                for (TrilhaCatalogo.Trilha curso : cursos) {
+                    if (curso.disciplinas().stream().anyMatch(d -> d.titulo().equals(materia.titulo()))) continue;
+                    assertEquals("nenhuma", TrilhaCatalogo.identificarDisciplina(curso, materia.titulo(), List.of())
+                            .map(d -> materia.titulo() + " em " + curso.titulo()).orElse("nenhuma"));
+                }
+            }
+        }
     }
 
     @Test
