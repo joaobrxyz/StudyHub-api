@@ -2763,5 +2763,117 @@
     "tema": "programacao-dinamica-e-guloso",
     "frente": "O algoritmo guloso sempre acha a melhor resposta?",
     "verso": "Não. Ele faz a melhor escolha do momento, sem voltar atrás."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "ipv6",
+    "frente": "IPv4 ou IPv6: qual tem 128 bits?",
+    "verso": "IPv6."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "ipv6",
+    "frente": "O que é ff02::1?",
+    "verso": "O endereço IPv6 que fala com todos os nós da rede local."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "vlans-e-cabeamento",
+    "frente": "Porta de acesso ou trunk: qual leva várias VLANs?",
+    "verso": "Trunk."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "vlans-e-cabeamento",
+    "frente": "Canal ou enlace permanente: qual tem limite de 90 metros?",
+    "verso": "Enlace permanente. O canal chega a 100 metros."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "linux-comandos-e-scripts",
+    "frente": "No Linux, o que significa a permissão 6?",
+    "verso": "Ler e escrever (4 + 2)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "linux-comandos-e-scripts",
+    "frente": "O que é um inode?",
+    "verso": "O registro que guarda os dados de um arquivo. Sem inode livre, não dá para criar arquivos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "virtualizacao-e-servicos-de-diretorio",
+    "frente": "Hipervisor tipo 1 ou tipo 2: qual roda direto no hardware?",
+    "verso": "Tipo 1."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "sistemas-operacionais",
+    "tema": "virtualizacao-e-servicos-de-diretorio",
+    "frente": "O que é uma GPO?",
+    "verso": "Um conjunto de regras aplicado a usuários e computadores do domínio Windows."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "entrada-e-saida-e-barramentos",
+    "frente": "O que o DMA faz?",
+    "verso": "Copia dados entre dispositivo e memória sem ocupar o processador o tempo todo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "entrada-e-saida-e-barramentos",
+    "frente": "Interrupção ou polling: em qual o dispositivo avisa o processador?",
+    "verso": "Interrupção."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "pipeline-e-paralelismo",
+    "frente": "O que é pipeline?",
+    "verso": "A execução de instruções em etapas sobrepostas, como em uma linha de montagem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "arquitetura-de-computadores",
+    "tema": "pipeline-e-paralelismo",
+    "frente": "O que diz a lei de Amdahl?",
+    "verso": "O ganho com mais núcleos é limitado pela parte do programa que não pode ser paralela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "ameacas-e-ferramentas-de-defesa",
+    "frente": "IDS ou IPS: qual bloqueia o ataque?",
+    "verso": "IPS."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "ameacas-e-ferramentas-de-defesa",
+    "frente": "O que é ransomware?",
+    "verso": "Um programa malicioso que bloqueia os arquivos e cobra resgate."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "resposta-a-incidentes-e-continuidade",
+    "frente": "RPO ou RTO: qual mede quanto de dado se aceita perder?",
+    "verso": "RPO."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "seguranca-auditoria-e-blockchain",
+    "tema": "resposta-a-incidentes-e-continuidade",
+    "frente": "O que é RTO?",
+    "verso": "O tempo máximo que um serviço pode ficar parado."
   }
 ]
