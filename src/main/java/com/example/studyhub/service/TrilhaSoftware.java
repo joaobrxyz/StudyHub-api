@@ -18,7 +18,7 @@ final class TrilhaSoftware {
     private TrilhaSoftware() {}
 
     static final Trilha TRILHA = new Trilha("engenharia-de-software", "Tecnologia da Informação (TI)",
-            Arrays.asList(null, "", "ENIAC", "Autoral StudyHub", "DATAPREV", "TCE-RR"), false, List.of(
+            Arrays.asList(null, "", "ENIAC", "Autoral StudyHub", "DATAPREV", "TCE-RR", "AMAZUL"), false, List.of(
             Disciplina.de("Algoritmos e Estrutura de Dados", "Base do curso", "",
                     List.of(
                             "algoritmos e estrutura de dados"),
@@ -177,7 +177,11 @@ final class TrilhaSoftware {
                     Tema.de("Roteamento", "",
                             "roteamento"),
                     Tema.de("Diagnóstico de rede", "",
-                            "diagnostico de rede")),
+                            "diagnostico de rede"),
+                    Tema.de("IPv6", "",
+                            "ipv6"),
+                    Tema.de("VLANs e cabeamento", "",
+                            "vlans e cabeamento")),
 
             Disciplina.de("Sistemas Operacionais", "Base do curso", "",
                     List.of(
@@ -193,7 +197,11 @@ final class TrilhaSoftware {
                     Tema.de("Gerência de memória", "",
                             "gerencia de memoria"),
                     Tema.de("Sistemas de arquivos e Linux", "",
-                            "sistemas de arquivos e linux")),
+                            "sistemas de arquivos e linux"),
+                    Tema.de("Linux: comandos e scripts", "",
+                            "linux: comandos e scripts"),
+                    Tema.de("Virtualização e serviços de diretório", "",
+                            "virtualizacao e servicos de diretorio")),
 
             Disciplina.de("Lógica e Matemática para Computação", "Base do curso", "",
                     List.of(
@@ -225,7 +233,11 @@ final class TrilhaSoftware {
                     Tema.de("Dados e representação", "",
                             "dados e representacao"),
                     Tema.de("Arquiteturas atuais", "",
-                            "arquiteturas atuais")),
+                            "arquiteturas atuais"),
+                    Tema.de("Entrada e saída e barramentos", "",
+                            "entrada e saida e barramentos"),
+                    Tema.de("Pipeline e paralelismo", "",
+                            "pipeline e paralelismo")),
 
             Disciplina.de("Cálculo e Estatística", "Base do curso", "",
                     List.of(
@@ -324,7 +336,11 @@ final class TrilhaSoftware {
                     Tema.de("Funções hash aplicadas a blockchain", "",
                             "funcoes hash aplicadas a blockchain"),
                     Tema.de("Aplicações de blockchain", "",
-                            "aplicacoes de blockchain")),
+                            "aplicacoes de blockchain"),
+                    Tema.de("Ameaças e ferramentas de defesa", "",
+                            "ameacas e ferramentas de defesa"),
+                    Tema.de("Resposta a incidentes e continuidade", "",
+                            "resposta a incidentes e continuidade")),
 
             Disciplina.de("Empreendedorismo e Gestão de TI", "Gestão", "",
                     List.of(
