@@ -142,6 +142,6 @@ class TrilhaCatalogoTest {
     @Test
     void cursosAceitamAsProvasDeConcurso() {
         assertTrue(TrilhaSoftware.TRILHA.instituicoes().containsAll(List.of("Autoral StudyHub", "DATAPREV", "TCE-RR", "AMAZUL")));
-        assertTrue(TrilhaAdministracao.TRILHA.instituicoes().containsAll(List.of("Autoral StudyHub", "ENADE", "CNU")));
+        assertTrue(TrilhaAdministracao.TRILHA.instituicoes().containsAll(List.of("Autoral StudyHub", "ENADE", "CNU", "AMAZUL", "ALE-AM")));
     }
 }
