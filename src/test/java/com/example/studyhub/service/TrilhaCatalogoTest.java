@@ -138,4 +138,10 @@ class TrilhaCatalogoTest {
                     termo -> assertEquals(TrilhaCatalogo.normalizar(termo), termo)));
         }
     }
+
+    @Test
+    void cursosAceitamAsProvasDeConcurso() {
+        assertTrue(TrilhaSoftware.TRILHA.instituicoes().containsAll(List.of("Autoral StudyHub", "DATAPREV", "TCE-RR")));
+        assertTrue(TrilhaAdministracao.TRILHA.instituicoes().containsAll(List.of("Autoral StudyHub", "ENADE", "CNU")));
+    }
 }
