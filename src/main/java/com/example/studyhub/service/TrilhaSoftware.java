@@ -33,7 +33,11 @@ final class TrilhaSoftware {
                     Tema.de("Árvores", "",
                             "arvores"),
                     Tema.de("Tabelas hash e grafos", "",
-                            "tabelas hash e grafos")),
+                            "tabelas hash e grafos"),
+                    Tema.de("Recursão", "",
+                            "recursao"),
+                    Tema.de("Programação dinâmica e guloso", "",
+                            "programacao dinamica e guloso")),
 
             Disciplina.de("Banco de Dados com SQL", "Base do curso", "",
                     List.of(
@@ -49,7 +53,13 @@ final class TrilhaSoftware {
                     Tema.de("Alteração de dados e restrições", "",
                             "alteracao de dados e restricoes"),
                     Tema.de("Transações e índices", "",
-                            "transacoes e indices")),
+                            "transacoes e indices"),
+                    Tema.de("Subconsultas e CTE", "",
+                            "subconsultas e cte"),
+                    Tema.de("Funções de janela", "",
+                            "funcoes de janela"),
+                    Tema.de("Views, procedures e gatilhos", "",
+                            "views, procedures e gatilhos")),
 
             Disciplina.de("Programação Orientada a Objetos com Java", "Base do curso", "",
                     List.of(
@@ -65,7 +75,13 @@ final class TrilhaSoftware {
                     Tema.de("Interfaces e classes abstratas", "",
                             "interfaces e classes abstratas"),
                     Tema.de("Exceções e coleções", "",
-                            "excecoes e colecoes")),
+                            "excecoes e colecoes"),
+                    Tema.de("Strings e tipos", "",
+                            "strings e tipos"),
+                    Tema.de("Lambdas e streams", "",
+                            "lambdas e streams"),
+                    Tema.de("Spring Boot e APIs", "",
+                            "spring boot e apis")),
 
             Disciplina.de("Linguagem Python", "Base do curso", "",
                     List.of(
@@ -81,7 +97,13 @@ final class TrilhaSoftware {
                     Tema.de("Funções e escopo", "",
                             "funcoes e escopo"),
                     Tema.de("Exceções, arquivos e módulos", "",
-                            "excecoes, arquivos e modulos")),
+                            "excecoes, arquivos e modulos"),
+                    Tema.de("Strings e formatação", "",
+                            "strings e formatacao"),
+                    Tema.de("Classes e objetos", "",
+                            "classes e objetos"),
+                    Tema.de("Compreensões e geradores", "",
+                            "compreensoes e geradores")),
 
             Disciplina.de("Tecnologias Web", "Base do curso", "",
                     List.of(
@@ -97,7 +119,13 @@ final class TrilhaSoftware {
                     Tema.de("DOM e eventos", "",
                             "dom e eventos"),
                     Tema.de("Requisições e código assíncrono", "",
-                            "requisicoes e codigo assincrono")),
+                            "requisicoes e codigo assincrono"),
+                    Tema.de("HTTP e APIs REST", "",
+                            "http e apis rest"),
+                    Tema.de("Segurança na web", "",
+                            "seguranca na web"),
+                    Tema.de("Desempenho e armazenamento", "",
+                            "desempenho e armazenamento")),
 
             Disciplina.de("Modelagem com UML", "Base do curso", "",
                     List.of(
@@ -145,7 +173,11 @@ final class TrilhaSoftware {
                     Tema.de("Protocolos de aplicação", "",
                             "protocolos de aplicacao"),
                     Tema.de("Redes sem fio e segurança", "",
-                            "redes sem fio e seguranca")),
+                            "redes sem fio e seguranca"),
+                    Tema.de("Roteamento", "",
+                            "roteamento"),
+                    Tema.de("Diagnóstico de rede", "",
+                            "diagnostico de rede")),
 
             Disciplina.de("Sistemas Operacionais", "Base do curso", "",
                     List.of(
@@ -393,7 +425,15 @@ final class TrilhaSoftware {
                             "estruturas de dados", "pilha", "fila", "filas", "lista", "listas", "arvore",
                             "vetores"),
                     Tema.de("Algoritmos e complexidade", "",
-                            "analise de algoritmos", "algoritmo", "ordenacao", "busca", "complexidade")),
+                            "analise de algoritmos", "algoritmo", "ordenacao", "busca", "complexidade"),
+                    Tema.de("Tipos e operadores", "",
+                            "tipos e operadores"),
+                    Tema.de("Condicionais e repetição", "",
+                            "condicionais e repeticao"),
+                    Tema.de("Vetores e matrizes", "",
+                            "vetores e matrizes"),
+                    Tema.de("Memória dinâmica", "",
+                            "memoria dinamica")),
 
             Disciplina.de("Layout para Web", "Desenvolvimento", "",
                     List.of(
@@ -405,7 +445,17 @@ final class TrilhaSoftware {
                     Tema.de("Cores, tipografia e composição", "",
                             "cores, tipografia e composicao"),
                     Tema.de("HTML, CSS e Bootstrap", "",
-                            "front-end", "css", "html", "bootstrap", "responsivo", "javascript")),
+                            "front-end", "css", "html", "bootstrap", "responsivo", "javascript"),
+                    Tema.de("Flexbox", "",
+                            "flexbox"),
+                    Tema.de("CSS Grid", "",
+                            "css grid"),
+                    Tema.de("Design responsivo", "",
+                            "design responsivo"),
+                    Tema.de("Acessibilidade na web", "",
+                            "acessibilidade na web"),
+                    Tema.de("Formulários e componentes", "",
+                            "formularios e componentes")),
 
             Disciplina.de("Computação em Nuvem e DevOps", "Dados e nuvem", "",
                     List.of(
