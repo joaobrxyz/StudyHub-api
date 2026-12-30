@@ -2413,5 +2413,355 @@
     "tema": "cores-tipografia-e-composicao",
     "frente": "O que é hierarquia visual?",
     "verso": "Usar tamanho, peso e cor para mostrar o que é mais importante."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "tipos-e-operadores",
+    "frente": "Em C, quanto vale 7 / 2?",
+    "verso": "3. A divisão entre inteiros descarta a parte decimal."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "tipos-e-operadores",
+    "frente": "x++ ou ++x: qual soma antes de usar o valor?",
+    "verso": "++x."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "condicionais-e-repeticao",
+    "frente": "O que acontece em um case sem break?",
+    "verso": "A execução continua no case seguinte."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "condicionais-e-repeticao",
+    "frente": "while ou do while: qual executa ao menos uma vez?",
+    "verso": "do while."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "vetores-e-matrizes",
+    "frente": "Quais são os índices de int v[5]?",
+    "verso": "De 0 a 4."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "vetores-e-matrizes",
+    "frente": "Como um vetor é passado para uma função em C?",
+    "verso": "Como ponteiro para o primeiro item, por isso a função altera o original."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "memoria-dinamica",
+    "frente": "malloc ou calloc: qual zera a memória?",
+    "verso": "calloc."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-c",
+    "tema": "memoria-dinamica",
+    "frente": "O que malloc devolve quando falta memória?",
+    "verso": "NULL."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "flexbox",
+    "frente": "justify-content ou align-items: qual atua no eixo principal?",
+    "verso": "justify-content."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "flexbox",
+    "frente": "O que faz flex-wrap: wrap?",
+    "verso": "Deixa os itens passarem para a linha de baixo quando não cabem."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "css-grid",
+    "frente": "Flexbox ou Grid: qual organiza linhas e colunas juntas?",
+    "verso": "Grid."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "css-grid",
+    "frente": "O que é a unidade fr?",
+    "verso": "Uma parte do espaço livre do grid."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "design-responsivo",
+    "frente": "O que é CSS mobile-first?",
+    "verso": "Começar pela tela pequena e ampliar com min-width."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "design-responsivo",
+    "frente": "vw ou rem: qual depende da largura da janela?",
+    "verso": "vw."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "acessibilidade-na-web",
+    "frente": "Para que serve o aria-label?",
+    "verso": "Para dar um nome ao elemento para o leitor de tela."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "acessibilidade-na-web",
+    "frente": "Qual é o contraste mínimo de um texto comum na WCAG AA?",
+    "verso": "4,5 : 1."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "formularios-e-componentes",
+    "frente": "Radio ou checkbox: qual aceita só uma opção?",
+    "verso": "Radio."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "layout-para-web",
+    "tema": "formularios-e-componentes",
+    "frente": "Onde mostrar o erro de um campo?",
+    "verso": "Perto dele, dizendo como corrigir."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "strings-e-tipos",
+    "frente": "O que significa dizer que a String é imutável?",
+    "verso": "Que os métodos criam outro texto, sem mudar o original."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "strings-e-tipos",
+    "frente": "Que tipo usar para dinheiro em Java?",
+    "verso": "BigDecimal."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "lambdas-e-streams",
+    "frente": "filter ou map: qual transforma cada item?",
+    "verso": "map. O filter escolhe quais passam."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "lambdas-e-streams",
+    "frente": "Quando um stream é executado?",
+    "verso": "Só quando há uma operação final, como collect ou count."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "spring-boot-e-apis",
+    "frente": "@PathVariable ou @RequestParam: qual lê o valor do caminho da URL?",
+    "verso": "@PathVariable."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "programacao-orientada-a-objetos-com-java",
+    "tema": "spring-boot-e-apis",
+    "frente": "Para que serve um DTO na resposta da API?",
+    "verso": "Para enviar só os campos necessários, sem expor a entidade."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "subconsultas-e-cte",
+    "frente": "Para que serve o WITH?",
+    "verso": "Para dar nome a um resultado temporário da consulta (CTE)."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "subconsultas-e-cte",
+    "frente": "Por que NOT IN é perigoso com NULL?",
+    "verso": "Um NULL na lista faz a consulta não devolver nenhuma linha."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "funcoes-de-janela",
+    "frente": "GROUP BY ou OVER: qual mantém todas as linhas?",
+    "verso": "OVER."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "funcoes-de-janela",
+    "frente": "RANK ou DENSE_RANK: qual pula números no empate?",
+    "verso": "RANK."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "views-procedures-e-gatilhos",
+    "frente": "View comum ou materializada: qual guarda o resultado?",
+    "verso": "Materializada."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "banco-de-dados-com-sql",
+    "tema": "views-procedures-e-gatilhos",
+    "frente": "Como evitar SQL injection?",
+    "verso": "Com consultas com parâmetros, sem juntar o texto digitado ao comando."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "strings-e-formatacao",
+    "frente": "O que f\"{x:.2f}\" faz?",
+    "verso": "Mostra x com duas casas decimais."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "strings-e-formatacao",
+    "frente": "split ou join: qual junta uma lista em um texto?",
+    "verso": "join."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "classes-e-objetos",
+    "frente": "O que é o self?",
+    "verso": "O próprio objeto que chamou o método."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "classes-e-objetos",
+    "frente": "Por que não criar uma lista mutável como atributo da classe?",
+    "verso": "Porque ela é a mesma para todos os objetos."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "compreensoes-e-geradores",
+    "frente": "O que muda ao trocar [ ] por ( ) em uma compreensão?",
+    "verso": "Ela vira um gerador, que produz um valor por vez."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "linguagem-python",
+    "tema": "compreensoes-e-geradores",
+    "frente": "Quantas vezes um gerador pode ser percorrido?",
+    "verso": "Uma."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "http-e-apis-rest",
+    "frente": "PUT ou PATCH: qual altera só uma parte?",
+    "verso": "PATCH."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "http-e-apis-rest",
+    "frente": "401 ou 403: qual indica falta de login?",
+    "verso": "401. O 403 é falta de permissão."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "seguranca-na-web",
+    "frente": "O que é XSS?",
+    "verso": "A execução de um script malicioso inserido na página."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "seguranca-na-web",
+    "frente": "O que o HttpOnly impede?",
+    "verso": "Que o JavaScript leia o cookie."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "desempenho-e-armazenamento",
+    "frente": "localStorage ou sessionStorage: qual continua depois de fechar a aba?",
+    "verso": "localStorage."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "tecnologias-web",
+    "tema": "desempenho-e-armazenamento",
+    "frente": "O que é debounce?",
+    "verso": "Esperar uma pausa antes de executar, como na busca enquanto se digita."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "roteamento",
+    "frente": "Quando várias rotas combinam, qual o roteador escolhe?",
+    "verso": "A mais específica, com o prefixo mais longo."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "roteamento",
+    "frente": "Para que serve o TTL?",
+    "verso": "Para impedir que um pacote circule para sempre."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "diagnostico-de-rede",
+    "frente": "ping ou traceroute: qual mostra o caminho?",
+    "verso": "traceroute."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "redes-de-computadores",
+    "tema": "diagnostico-de-rede",
+    "frente": "O que indica um endereço 169.254.x.x?",
+    "verso": "Que o computador não recebeu resposta do DHCP."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "recursao",
+    "frente": "O que é o caso base de uma recursão?",
+    "verso": "A condição em que a função responde sem chamar a si mesma."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "recursao",
+    "frente": "O que causa um estouro de pilha na recursão?",
+    "verso": "Chamadas demais sem terminar."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "programacao-dinamica-e-guloso",
+    "frente": "Qual é a ideia da programação dinâmica?",
+    "verso": "Resolver cada subproblema uma vez e guardar a resposta."
+  },
+  {
+    "trilha": "engenharia-de-software",
+    "disciplina": "algoritmos-e-estrutura-de-dados",
+    "tema": "programacao-dinamica-e-guloso",
+    "frente": "O algoritmo guloso sempre acha a melhor resposta?",
+    "verso": "Não. Ele faz a melhor escolha do momento, sem voltar atrás."
   }
 ]
