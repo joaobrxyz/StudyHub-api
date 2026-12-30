@@ -45,6 +45,15 @@ class TrilhaCatalogoTest {
     }
 
     @Test
+    void materiaDeAdministracaoNaoEntraNoCursoDeDireito() {
+        TrilhaAdministracao.TRILHA.disciplinas().stream().filter(d -> !d.slug().equals("economia")).forEach(d ->
+                assertEquals("nenhuma", TrilhaCatalogo.identificarDisciplina(TrilhaDireito.TRILHA, d.titulo(), List.of())
+                        .map(TrilhaCatalogo.Disciplina::slug).orElse("nenhuma")));
+        assertEquals("direito-empresarial", TrilhaCatalogo.identificarDisciplina(
+                TrilhaDireito.TRILHA, "Direito Empresarial", List.of()).orElseThrow().slug());
+    }
+
+    @Test
     void cadaDisciplinaEReconhecidaPeloProprioTitulo() {
         trilha.disciplinas().forEach(d -> assertEquals(d.slug(), disciplina(d.titulo())));
     }

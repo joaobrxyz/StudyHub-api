@@ -1028,5 +1028,509 @@
     "frente": "Quanto dura a patente de invenção?",
     "verso": "20 anos, contados do depósito.",
     "fonte": "Lei 9.279/1996, art. 40"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "perfil-e-oportunidade",
+    "frente": "Ideia ou oportunidade: qual tem clientes dispostos a pagar?",
+    "verso": "Oportunidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "perfil-e-oportunidade",
+    "frente": "O que é um intraempreendedor?",
+    "verso": "Quem inova dentro da empresa em que trabalha."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "modelo-de-negocio",
+    "frente": "O que é a proposta de valor no Canvas?",
+    "verso": "O problema que a empresa resolve ou o benefício que entrega ao cliente."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "modelo-de-negocio",
+    "frente": "O que é o modelo freemium?",
+    "verso": "Uma versão gratuita, com cobrança por funções extras."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "validacao-e-mvp",
+    "frente": "O que é um MVP?",
+    "verso": "A versão mais simples do produto que permite aprender com clientes."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "validacao-e-mvp",
+    "frente": "O que é pivotar?",
+    "verso": "Mudar a estratégia com base no que se aprendeu, mantendo parte do que já existe."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "plano-de-negocio",
+    "frente": "Como se calcula o ponto de equilíbrio em unidades?",
+    "verso": "Custo fixo ÷ (preço − custo variável por unidade)."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "plano-de-negocio",
+    "frente": "Como se calcula o payback simples?",
+    "verso": "Investimento ÷ ganho de caixa por período."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "recursos-e-investimento",
+    "frente": "O que é bootstrapping?",
+    "verso": "Abrir e crescer com recursos próprios e das vendas, sem investidor de fora."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "recursos-e-investimento",
+    "frente": "Incubadora ou aceleradora: qual tem programa curto e foco em crescer rápido?",
+    "verso": "Aceleradora."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "inovacao-e-startups",
+    "frente": "O que caracteriza uma startup?",
+    "verso": "Buscar, em meio à incerteza, um modelo repetível e que possa crescer muito."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "inovacao-e-startups",
+    "frente": "O que é inovação aberta?",
+    "verso": "Usar ideias de fora da empresa, como de universidades e startups."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "mapeamento-de-processos",
+    "frente": "O que o losango indica no fluxograma?",
+    "verso": "Uma decisão."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "mapeamento-de-processos",
+    "frente": "As-is ou to-be: qual mostra o processo desejado?",
+    "verso": "To-be."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "melhoria-de-processos",
+    "frente": "Quais são as etapas do PDCA?",
+    "verso": "Planejar, executar, verificar e agir."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "melhoria-de-processos",
+    "frente": "Kaizen ou reengenharia: qual melhora aos poucos?",
+    "verso": "Kaizen. A reengenharia redesenha do zero."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "ferramentas-da-qualidade",
+    "frente": "Para que serve o diagrama de Ishikawa?",
+    "verso": "Para organizar as possíveis causas de um problema."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "ferramentas-da-qualidade",
+    "frente": "Para que serve a carta de controle?",
+    "verso": "Para separar a variação normal da anormal de um processo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "gestao-da-qualidade",
+    "frente": "O que a ISO 9001 atesta?",
+    "verso": "Que a empresa tem um sistema de gestão da qualidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "gestao-da-qualidade",
+    "frente": "Quais são os quatro custos da qualidade?",
+    "verso": "Prevenção, avaliação, falha interna e falha externa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "producao-enxuta",
+    "frente": "Quais são os cinco sensos do 5S?",
+    "verso": "Utilização, organização, limpeza, padronização e disciplina."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "producao-enxuta",
+    "frente": "Como se calcula o takt time?",
+    "verso": "Tempo disponível ÷ demanda do cliente."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "indicadores-e-automacao",
+    "frente": "O que é um KPI?",
+    "verso": "Um indicador-chave de desempenho."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "processos-e-qualidade",
+    "tema": "indicadores-e-automacao",
+    "frente": "Que tarefa combina com RPA?",
+    "verso": "A repetitiva, digital e com regras claras."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "caracteristicas-dos-servicos",
+    "frente": "Quais são as quatro características dos serviços?",
+    "verso": "Intangibilidade, inseparabilidade, variabilidade e perecibilidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "caracteristicas-dos-servicos",
+    "frente": "O que é evidência física nos 7 Ps?",
+    "verso": "Os sinais visíveis do serviço, como instalações, uniforme e site."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "qualidade-em-servicos",
+    "frente": "Quais são as cinco dimensões do SERVQUAL?",
+    "verso": "Confiabilidade, responsividade, segurança, empatia e tangibilidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "qualidade-em-servicos",
+    "frente": "Como se calcula o NPS?",
+    "verso": "% de notas 9 e 10 menos % de notas de 0 a 6."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "atendimento-e-relacionamento",
+    "frente": "O que é churn?",
+    "verso": "A taxa de clientes que cancelam em um período."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "atendimento-e-relacionamento",
+    "frente": "O que é a jornada do cliente?",
+    "verso": "O caminho dele em cada contato com a empresa, antes, durante e depois da compra."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "marca-e-imagem-institucional",
+    "frente": "Identidade ou imagem da marca: qual é a percepção do público?",
+    "verso": "Imagem."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "marca-e-imagem-institucional",
+    "frente": "O que é greenwashing?",
+    "verso": "Propaganda ambiental sem ação que a sustente."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "planejamento-de-eventos",
+    "frente": "Qual é a primeira decisão ao planejar um evento?",
+    "verso": "O objetivo e o público."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "planejamento-de-eventos",
+    "frente": "Palestra ou workshop: em qual os participantes praticam?",
+    "verso": "Workshop."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "execucao-e-avaliacao-de-eventos",
+    "frente": "O que é precedência no cerimonial?",
+    "verso": "A ordem de importância das autoridades."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-de-servicos-e-eventos",
+    "tema": "execucao-e-avaliacao-de-eventos",
+    "frente": "Como se calcula o ROI?",
+    "verso": "(Ganho − investimento) ÷ investimento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "sistema-financeiro-nacional",
+    "frente": "Quem define a meta da taxa Selic?",
+    "verso": "O Copom, do Banco Central."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "sistema-financeiro-nacional",
+    "frente": "Quem fiscaliza a oferta de ações ao público?",
+    "verso": "A CVM."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "juros-inflacao-e-politica-monetaria",
+    "frente": "Qual é o índice oficial de inflação do Brasil?",
+    "verso": "O IPCA, calculado pelo IBGE."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "juros-inflacao-e-politica-monetaria",
+    "frente": "Como se calcula o ganho real?",
+    "verso": "(1 + ganho nominal) ÷ (1 + inflação) − 1."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "renda-fixa",
+    "frente": "CDB ou debênture: qual tem garantia do FGC?",
+    "verso": "O CDB, até o limite. A debênture não tem."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "renda-fixa",
+    "frente": "Se os juros sobem, o que ocorre com o preço de um título prefixado já emitido?",
+    "verso": "Cai."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "renda-variavel",
+    "frente": "Ação ordinária ou preferencial: qual dá direito a voto?",
+    "verso": "Ordinária."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "renda-variavel",
+    "frente": "O que o índice P/L compara?",
+    "verso": "O preço da ação com o lucro por ação."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "derivativos-e-cambio",
+    "frente": "O que é hedge?",
+    "verso": "Uma operação para reduzir um risco, como o da variação do dólar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "derivativos-e-cambio",
+    "frente": "Quem importa em dólar teme que ele suba ou caia?",
+    "verso": "Que suba."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "perfil-e-planejamento-do-investidor",
+    "frente": "O que o suitability avalia?",
+    "verso": "Se o investimento combina com o perfil do cliente."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "mercado-financeiro",
+    "tema": "perfil-e-planejamento-do-investidor",
+    "frente": "Qual é a base de uma pirâmide financeira?",
+    "verso": "Pagar os antigos com o dinheiro dos novos participantes."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "porcentagem-e-proporcao",
+    "frente": "Por quanto se multiplica um preço para dar 15% de desconto?",
+    "verso": "0,85."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "porcentagem-e-proporcao",
+    "frente": "Um preço subiu 25%. Que desconto volta ao valor antigo?",
+    "verso": "20%."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "funcao-afim",
+    "frente": "Na função C = 200 + 3x, o que é o 200?",
+    "verso": "O custo fixo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "funcao-afim",
+    "frente": "O que é a inclinação da reta em uma função de custo?",
+    "verso": "O custo de cada unidade a mais."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "funcao-quadratica",
+    "frente": "Qual é o x do vértice da parábola?",
+    "verso": "−b ÷ (2a)."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "funcao-quadratica",
+    "frente": "Quando a parábola tem ponto máximo?",
+    "verso": "Quando o número que multiplica x² é negativo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "exponencial-e-logaritmo",
+    "frente": "Um valor cresce 10% duas vezes. Qual é o aumento total?",
+    "verso": "21%."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "exponencial-e-logaritmo",
+    "frente": "Para que serve o logaritmo em juros compostos?",
+    "verso": "Para achar o tempo, que fica no expoente."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "sistemas-e-matrizes",
+    "frente": "Quando duas retas paralelas e diferentes formam um sistema, quantas soluções há?",
+    "verso": "Nenhuma."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "sistemas-e-matrizes",
+    "frente": "Quando se pode multiplicar duas matrizes?",
+    "verso": "Quando o número de colunas da primeira é igual ao de linhas da segunda."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "taxa-de-variacao-e-otimizacao",
+    "frente": "O que o custo marginal mostra?",
+    "verso": "Quanto custa, aproximadamente, produzir uma unidade a mais."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "matematica-para-gestao",
+    "tema": "taxa-de-variacao-e-otimizacao",
+    "frente": "Quando o lucro é máximo?",
+    "verso": "Em geral, quando a receita marginal é igual ao custo marginal."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "conhecimento-cientifico",
+    "frente": "Indução ou dedução: qual parte de casos particulares?",
+    "verso": "Indução."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "conhecimento-cientifico",
+    "frente": "O que é uma teoria falseável, para Popper?",
+    "verso": "A que pode ser testada e, em tese, provada errada."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "tipos-de-pesquisa",
+    "frente": "Qualitativa ou quantitativa: qual busca significados e experiências?",
+    "verso": "Qualitativa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "tipos-de-pesquisa",
+    "frente": "Quando a pesquisa é exploratória?",
+    "verso": "Quando se sabe pouco sobre o tema e se quer conhecê-lo melhor."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "projeto-de-pesquisa",
+    "frente": "Em que forma do verbo se escreve um objetivo?",
+    "verso": "No infinitivo, como analisar ou comparar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "projeto-de-pesquisa",
+    "frente": "O que vai na justificativa?",
+    "verso": "Por que a pesquisa é importante."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "coleta-e-analise-de-dados",
+    "frente": "Para que serve o pré-teste?",
+    "verso": "Para achar perguntas confusas antes da coleta."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "coleta-e-analise-de-dados",
+    "frente": "Confiabilidade ou validade: qual indica que o instrumento mede o que deveria?",
+    "verso": "Validade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "citacoes-e-normas",
+    "frente": "O que é citação indireta?",
+    "verso": "A ideia do autor escrita com as suas palavras, com a indicação da fonte."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "citacoes-e-normas",
+    "frente": "O que significa apud?",
+    "verso": "\"Citado por\". É usado quando não se leu o texto original."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "etica-e-tecnologia-na-pesquisa",
+    "frente": "O que é o consentimento livre e esclarecido?",
+    "verso": "A autorização de quem participa, depois de saber o objetivo, os riscos e que pode desistir."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodologia-de-pesquisa",
+    "tema": "etica-e-tecnologia-na-pesquisa",
+    "frente": "O que fazer com uma fonte sugerida por IA?",
+    "verso": "Verificar se existe e ler antes de citar."
   }
 ]

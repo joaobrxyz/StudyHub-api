@@ -91,6 +91,7 @@ public final class TrilhaCatalogo {
     }
 
     public static Optional<Disciplina> identificarDisciplina(Trilha trilha, String nomeNoBanco, List<String> topicos) {
+        if (trilha == TrilhaDireito.TRILHA && soDaAdministracao(nomeNoBanco)) return Optional.empty();
         if (!trilha.porTopico()) return disciplinaPeloNome(trilha.disciplinas(), nomeNoBanco);
 
         String area = normalizar(nomeNoBanco);
@@ -108,6 +109,15 @@ public final class TrilhaCatalogo {
             }
         }
         return disciplinaPeloNome(daArea, nomeNoBanco);
+    }
+
+    /** "Estratégia Empresarial" é de Administração e não pode cair em "Direito Empresarial". */
+    private static boolean soDaAdministracao(String nome) {
+        return temTitulo(TrilhaAdministracao.TRILHA, nome) && !temTitulo(TrilhaDireito.TRILHA, nome);
+    }
+
+    private static boolean temTitulo(Trilha trilha, String nome) {
+        return trilha.disciplinas().stream().anyMatch(d -> d.titulo().equals(nome));
     }
 
     /** Vence o nome mais longo: "Direito Processual Penal" não pode cair em "Direito Penal". */
