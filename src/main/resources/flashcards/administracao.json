@@ -2141,5 +2141,103 @@
     "tema": "governo-digital-e-parcerias",
     "frente": "O que são dados abertos?",
     "verso": "Dados que qualquer pessoa pode acessar, usar e compartilhar."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "escopo-prazo-e-riscos-de-projetos",
+    "frente": "O que é o caminho crítico?",
+    "verso": "A sequência de atividades mais longa, que define a duração do projeto."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "teorias-da-administracao",
+    "tema": "escopo-prazo-e-riscos-de-projetos",
+    "frente": "Risco interno ou externo: qual é uma lei nova?",
+    "verso": "Externo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "marketing-b2b-e-relacionamento",
+    "frente": "B2B ou B2C: qual é a venda de empresa para empresa?",
+    "verso": "B2B."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "marketing",
+    "tema": "marketing-b2b-e-relacionamento",
+    "frente": "O que é CAC?",
+    "verso": "O custo de conquistar cada cliente novo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "armazenagem-e-movimentacao",
+    "frente": "O que é picking?",
+    "verso": "Separar os produtos de um pedido."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "producao-e-logistica",
+    "tema": "armazenagem-e-movimentacao",
+    "frente": "O que é cross-docking?",
+    "verso": "A mercadoria chega e sai quase sem ficar guardada."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "aliancas-e-parcerias",
+    "frente": "Fusão ou aquisição: em qual nasce uma nova empresa?",
+    "verso": "Fusão."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "aliancas-e-parcerias",
+    "frente": "O que é uma joint venture?",
+    "verso": "Uma empresa nova criada por sócios que dividem riscos e ganhos."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "governanca-corporativa-e-asg",
+    "frente": "O que significa ASG?",
+    "verso": "Ambiental, social e governança."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "estrategia-empresarial",
+    "tema": "governanca-corporativa-e-asg",
+    "frente": "O que é greenwashing?",
+    "verso": "Propaganda ambiental sem ação real."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "intraempreendedorismo",
+    "frente": "Quem é o intraempreendedor?",
+    "verso": "Quem inova dentro da empresa em que trabalha."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "empreendedorismo",
+    "tema": "intraempreendedorismo",
+    "frente": "Empreendedor ou intraempreendedor: quem assume o maior risco financeiro?",
+    "verso": "O empreendedor."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "receita-publica-e-balancos",
+    "frente": "Quais são as etapas da receita pública?",
+    "verso": "Previsão, lançamento, arrecadação e recolhimento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "gestao-publica",
+    "tema": "receita-publica-e-balancos",
+    "frente": "Imposto ou taxa: qual paga um serviço específico?",
+    "verso": "Taxa."
   }
 ]
