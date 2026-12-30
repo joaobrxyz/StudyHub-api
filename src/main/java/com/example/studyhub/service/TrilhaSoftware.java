@@ -18,7 +18,7 @@ final class TrilhaSoftware {
     private TrilhaSoftware() {}
 
     static final Trilha TRILHA = new Trilha("engenharia-de-software", "Tecnologia da Informação (TI)",
-            Arrays.asList(null, "", "ENIAC", "Autoral StudyHub"), false, List.of(
+            Arrays.asList(null, "", "ENIAC", "Autoral StudyHub", "DATAPREV", "TCE-RR"), false, List.of(
             Disciplina.de("Algoritmos e Estrutura de Dados", "Base do curso", "",
                     List.of(
                             "algoritmos e estrutura de dados"),
