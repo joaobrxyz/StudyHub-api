@@ -502,5 +502,531 @@
     "tema": "etica-governanca-e-sustentabilidade",
     "frente": "O que é *greenwashing*?",
     "verso": "Propaganda ambiental enganosa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "patrimonio-e-principios",
+    "frente": "Qual é a equação do patrimônio?",
+    "verso": "Ativo = passivo + patrimônio líquido."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "patrimonio-e-principios",
+    "frente": "Regime de caixa ou de competência: qual registra a venda a prazo no mês em que ela ocorreu?",
+    "verso": "Competência."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "debito-e-credito",
+    "frente": "O débito aumenta quais contas?",
+    "verso": "Ativos e despesas."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "debito-e-credito",
+    "frente": "O crédito aumenta quais contas?",
+    "verso": "Passivos, patrimônio líquido e receitas."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "balanco-patrimonial",
+    "frente": "O que vai para o ativo circulante?",
+    "verso": "O que deve virar dinheiro ou ser usado em até um ano, como caixa, estoque e contas a receber."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "balanco-patrimonial",
+    "frente": "O que é passivo a descoberto?",
+    "verso": "É ter mais dívidas do que bens e direitos. O patrimônio líquido fica negativo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "demonstracao-do-resultado",
+    "frente": "Como se calcula o lucro bruto?",
+    "verso": "Receita líquida menos o custo do que foi vendido."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "demonstracao-do-resultado",
+    "frente": "Custo ou despesa: o que é a comissão do vendedor?",
+    "verso": "Despesa. Custo é o gasto ligado à produção."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "estoques-e-depreciacao",
+    "frente": "O que significa PEPS?",
+    "verso": "Primeiro a entrar, primeiro a sair."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "estoques-e-depreciacao",
+    "frente": "Como se calcula a depreciação linear por ano?",
+    "verso": "(Custo − valor residual) ÷ anos de vida útil."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "orcamento-e-controladoria",
+    "frente": "O que é orçamento base zero?",
+    "verso": "Aquele em que cada área justifica todos os gastos desde o início, sem repetir o ano anterior."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "contabilidade",
+    "tema": "orcamento-e-controladoria",
+    "frente": "O que é orçamento flexível?",
+    "verso": "O que ajusta os custos previstos ao volume que foi vendido ou produzido de fato."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "dado-informacao-e-conhecimento",
+    "frente": "Qual é a diferença entre dado e informação?",
+    "verso": "O dado é bruto. A informação é o dado com contexto e significado."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "dado-informacao-e-conhecimento",
+    "frente": "O que é conhecimento tácito?",
+    "verso": "O que a pessoa sabe pela prática e tem dificuldade de escrever."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "tipos-de-sistemas",
+    "frente": "Qual sistema registra as operações do dia a dia, como uma venda?",
+    "verso": "O sistema de processamento de transações."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "tipos-de-sistemas",
+    "frente": "Para que serve um sistema de apoio à decisão?",
+    "verso": "Para simular cenários e comparar opções."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "erp-crm-e-processos",
+    "frente": "ERP ou CRM: qual integra todas as áreas da empresa?",
+    "verso": "ERP. O CRM cuida do relacionamento com o cliente."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "erp-crm-e-processos",
+    "frente": "O que fazer antes de automatizar um processo?",
+    "verso": "Simplificar, tirando as etapas que não têm valor."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "dados-e-bi",
+    "frente": "O que é chave primária?",
+    "verso": "O campo que identifica cada registro de uma tabela, sem repetir."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "dados-e-bi",
+    "frente": "Análise diagnóstica ou preditiva: qual explica por que algo aconteceu?",
+    "verso": "Diagnóstica. A preditiva estima o que deve acontecer."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "seguranca-e-lgpd",
+    "frente": "Quais são os três pilares da segurança da informação?",
+    "verso": "Confidencialidade, integridade e disponibilidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "seguranca-e-lgpd",
+    "frente": "Cite três dados pessoais sensíveis pela LGPD.",
+    "verso": "Saúde, biometria e religião, por exemplo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "transformacao-digital-e-ia",
+    "frente": "SaaS, PaaS ou IaaS: qual entrega o programa pronto para usar?",
+    "verso": "SaaS."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "sistemas-de-informacao",
+    "tema": "transformacao-digital-e-ia",
+    "frente": "Por que um modelo de IA pode discriminar?",
+    "verso": "Porque aprende com dados do passado, que podem trazer decisões injustas."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "personalidade-valores-e-percepcao",
+    "frente": "O que é efeito halo?",
+    "verso": "Deixar uma característica da pessoa influenciar a avaliação de todas as outras."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "personalidade-valores-e-percepcao",
+    "frente": "Quais são os cinco grandes fatores da personalidade?",
+    "verso": "Abertura, conscienciosidade, extroversão, amabilidade e neuroticismo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "grupos-e-equipes",
+    "frente": "Quais são as fases de um grupo para Tuckman?",
+    "verso": "Formação, tormenta, normatização, desempenho e dissolução."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "grupos-e-equipes",
+    "frente": "O que é folga social?",
+    "verso": "A pessoa se esforçar menos quando trabalha em grupo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "comunicacao",
+    "frente": "O que é ruído semântico?",
+    "verso": "A falha causada por palavras que o outro não entende ou entende de outro jeito."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "comunicacao",
+    "frente": "Comunicação ascendente ou descendente: qual vai do funcionário para a chefia?",
+    "verso": "Ascendente."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "conflito-e-negociacao",
+    "frente": "O que é a MAANA (BATNA)?",
+    "verso": "A melhor alternativa que você tem se não houver acordo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "conflito-e-negociacao",
+    "frente": "O que é a zona de possível acordo?",
+    "verso": "A faixa entre o mínimo que um aceita e o máximo que o outro paga."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "poder-e-politica",
+    "frente": "De onde vem o poder legítimo?",
+    "verso": "Do cargo que a pessoa ocupa."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "poder-e-politica",
+    "frente": "Poder de referência ou de especialista: qual vem da admiração?",
+    "verso": "De referência. O de especialista vem do conhecimento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "clima-mudanca-e-bem-estar",
+    "frente": "Quais são as três fases da mudança para Lewin?",
+    "verso": "Descongelamento, mudança e recongelamento."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "comportamento-organizacional",
+    "tema": "clima-mudanca-e-bem-estar",
+    "frente": "O que uma pesquisa de clima mede?",
+    "verso": "Como os funcionários percebem o ambiente de trabalho."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "estatistica-descritiva",
+    "frente": "Média ou mediana: qual sofre menos com um valor extremo?",
+    "verso": "A mediana."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "estatistica-descritiva",
+    "frente": "Como se calcula o coeficiente de variação?",
+    "verso": "Desvio padrão ÷ média."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "probabilidade",
+    "frente": "Como se calcula a chance de dois eventos independentes ocorrerem juntos?",
+    "verso": "Multiplicando as probabilidades."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "probabilidade",
+    "frente": "O que é valor esperado?",
+    "verso": "A soma de cada resultado multiplicado pela sua probabilidade."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "amostragem-e-pesquisa",
+    "frente": "Como funciona a amostragem estratificada?",
+    "verso": "A população é dividida em grupos, e há sorteio dentro de cada um."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "amostragem-e-pesquisa",
+    "frente": "Para cortar a margem de erro pela metade, quanto a amostra cresce?",
+    "verso": "Quatro vezes."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "correlacao-e-previsao",
+    "frente": "Entre quais valores fica o coeficiente de correlação?",
+    "verso": "Entre −1 e 1."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "correlacao-e-previsao",
+    "frente": "Correlação prova causa?",
+    "verso": "Não. Os dois fatos podem ter uma causa em comum."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "programacao-linear",
+    "frente": "O que é a função objetivo?",
+    "verso": "O que se quer maximizar ou minimizar, como lucro ou custo."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "programacao-linear",
+    "frente": "Quando a solução ótima de um problema linear existe, onde se pode procurá-la?",
+    "verso": "Nos vértices da região que respeita as restrições."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "decisao-e-projetos",
+    "frente": "O que é caminho crítico?",
+    "verso": "O caminho mais longo do projeto, que define a duração total."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "metodos-quantitativos",
+    "tema": "decisao-e-projetos",
+    "frente": "Qual é a fórmula do tempo esperado no PERT?",
+    "verso": "(Otimista + 4 × mais provável + pessimista) ÷ 6."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "contrato-de-trabalho",
+    "frente": "Quais elementos formam o vínculo de emprego?",
+    "verso": "Pessoa física, pessoalidade, não eventualidade, salário e subordinação.",
+    "fonte": "CLT, arts. 2º e 3º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "contrato-de-trabalho",
+    "frente": "Qual é a duração máxima do contrato de experiência?",
+    "verso": "90 dias, com uma prorrogação dentro desse prazo.",
+    "fonte": "CLT, arts. 445 e 451"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "jornada-e-descanso",
+    "frente": "Qual é o limite semanal de trabalho desde 16/12/2026?",
+    "verso": "42 horas, com dois dias de repouso. Cai para 40 horas em 16/12/2027.",
+    "fonte": "EC 141/2026"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "jornada-e-descanso",
+    "frente": "Quanto dura a hora noturna do trabalhador urbano?",
+    "verso": "52 minutos e 30 segundos.",
+    "fonte": "CLT, art. 73, § 1º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "salario-e-folha",
+    "frente": "Até quanto a empresa pode descontar pelo vale-transporte?",
+    "verso": "6% do salário-base.",
+    "fonte": "Lei 7.418/1985"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "salario-e-folha",
+    "frente": "Até quando o salário mensal deve ser pago?",
+    "verso": "Até o 5º dia útil do mês seguinte.",
+    "fonte": "CLT, art. 459, § 1º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "ferias-e-decimo-terceiro",
+    "frente": "Em quantos períodos as férias podem ser divididas?",
+    "verso": "Até três: um com pelo menos 14 dias e os outros com pelo menos 5.",
+    "fonte": "CLT, art. 134, § 1º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "ferias-e-decimo-terceiro",
+    "frente": "Quantos dias de trabalho no mês contam como mês inteiro para o 13º?",
+    "verso": "15 ou mais.",
+    "fonte": "Lei 4.090/1962"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "rescisao-e-fgts",
+    "frente": "Como se calcula o aviso prévio na dispensa?",
+    "verso": "30 dias mais 3 por ano completo na empresa, até 90 dias.",
+    "fonte": "Lei 12.506/2011"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "rescisao-e-fgts",
+    "frente": "Na saída por acordo, qual é a multa do FGTS?",
+    "verso": "20%.",
+    "fonte": "CLT, art. 484-A"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "saude-e-seguranca",
+    "frente": "Qual é o adicional de periculosidade?",
+    "verso": "30% sobre o salário-base.",
+    "fonte": "CLT, art. 193, § 1º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "departamento-pessoal",
+    "tema": "saude-e-seguranca",
+    "frente": "Qual medida de proteção vem por último na ordem de prioridade?",
+    "verso": "O EPI."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "consumidor-e-fornecedor",
+    "frente": "Quem é consumidor?",
+    "verso": "Quem compra ou usa um produto ou serviço como destinatário final.",
+    "fonte": "CDC, art. 2º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "consumidor-e-fornecedor",
+    "frente": "O fabricante responde pelo acidente de consumo mesmo sem culpa?",
+    "verso": "Sim, a responsabilidade é objetiva.",
+    "fonte": "CDC, art. 12"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "prazos-vicios-e-garantia",
+    "frente": "Qual é o prazo para se arrepender de uma compra pela internet?",
+    "verso": "7 dias.",
+    "fonte": "CDC, art. 49"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "prazos-vicios-e-garantia",
+    "frente": "No vício oculto, quando começa o prazo para reclamar?",
+    "verso": "Quando o defeito fica evidente.",
+    "fonte": "CDC, art. 26, § 3º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "publicidade-e-praticas-abusivas",
+    "frente": "O que é venda casada?",
+    "verso": "Condicionar a venda de um produto à compra de outro.",
+    "fonte": "CDC, art. 39, I"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "publicidade-e-praticas-abusivas",
+    "frente": "Publicidade enganosa ou abusiva: qual induz a erro?",
+    "verso": "Enganosa. A abusiva fere valores, como a que discrimina.",
+    "fonte": "CDC, art. 37"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "empresario-e-sociedades",
+    "frente": "Uma sociedade limitada pode ter um só sócio?",
+    "verso": "Sim.",
+    "fonte": "Código Civil, art. 1.052, § 1º"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "empresario-e-sociedades",
+    "frente": "Recuperação judicial ou falência: qual mantém a empresa funcionando?",
+    "verso": "A recuperação judicial.",
+    "fonte": "Lei 11.101/2005"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "contratos",
+    "frente": "O que é contrato de adesão?",
+    "verso": "Aquele em que uma das partes define as cláusulas e a outra só aceita."
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "contratos",
+    "frente": "O juiz pode reduzir a multa de um contrato?",
+    "verso": "Sim, se ela for excessiva ou se parte da obrigação foi cumprida.",
+    "fonte": "Código Civil, art. 413"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "marcas-e-patentes",
+    "frente": "Quanto dura o registro de marca?",
+    "verso": "10 anos, com renovações.",
+    "fonte": "Lei 9.279/1996, art. 133"
+  },
+  {
+    "trilha": "administracao",
+    "disciplina": "legislacao-para-negocios",
+    "tema": "marcas-e-patentes",
+    "frente": "Quanto dura a patente de invenção?",
+    "verso": "20 anos, contados do depósito.",
+    "fonte": "Lei 9.279/1996, art. 40"
   }
 ]
