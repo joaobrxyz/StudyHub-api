@@ -61,6 +61,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
+import java.util.Optional;
 import java.util.Random;
 import java.util.Set;
 import java.util.SortedMap;
@@ -934,6 +935,17 @@ public class TrilhaService {
         Disciplina disciplina = buscarDisciplina(trilha, disciplinaSlug);
         return disciplina.tema(temaSlug).map(t -> new Chave(disciplina, t))
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Tema não encontrado."));
+    }
+
+    /** Onde a questão fica na trilha, com os endereços da disciplina e do tema. */
+    record TemaDaQuestao(String disciplina, String tituloDisciplina, String tema, String titulo) {}
+
+    Optional<TemaDaQuestao> temaDaQuestao(String slug, Questao questao) {
+        Trilha trilha = buscarTrilha(slug);
+        return TrilhaCatalogo.identificarDisciplina(trilha, questao.getDisciplina(), questao.getTopicos()).map(disciplina -> {
+            Tema tema = TrilhaCatalogo.classificar(disciplina, questao.getTopicos(), questao.getEnunciado());
+            return new TemaDaQuestao(disciplina.slug(), disciplina.titulo(), tema.slug(), tema.titulo());
+        });
     }
 
     /** Prepara as trilhas quando a API inicia e a cada hora, para nenhum aluno esperar a leitura do acervo. */
