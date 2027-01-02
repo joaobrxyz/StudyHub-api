@@ -68,12 +68,22 @@ class NotaTriTest {
 
     @Test
     void temQuatroAreasEmTodosOsAnos() {
-        assertEquals(16, parametros.cores().keySet().size());
+        assertEquals(15, parametros.cores().keySet().size());
         for (int ano : parametros.cores().keySet()) {
             Map<NotaTri.Area, Integer> porArea = new EnumMap<>(NotaTri.Area.class);
             parametros.doAno(ano).values().forEach(q -> porArea.merge(q.area(), 1, Integer::sum));
             assertEquals(4, porArea.size(), "áreas de " + ano);
             porArea.forEach((area, questoes) -> assertTrue(questoes >= 38, ano + " " + area + " " + questoes));
+        }
+    }
+
+    /** O arquivo de 2009 tinha 141.931 no lugar de 1.41931, e a nota sairia errada sem nenhum aviso. */
+    @Test
+    void naoTemCasaDecimalTrocada() {
+        for (int ano : parametros.cores().keySet()) {
+            parametros.doAno(ano).forEach((numero, q) -> assertTrue(
+                    q.item().a() > 0 && q.item().a() < 10 && Math.abs(q.item().b()) < 100 && q.item().c() >= 0 && q.item().c() <= 0.5,
+                    ano + ", questão " + numero));
         }
     }
 }
