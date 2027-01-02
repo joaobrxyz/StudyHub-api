@@ -34,7 +34,14 @@ final class NotaTri {
 
     private NotaTri() {}
 
+    /** "margem" é um desvio-padrão: o nível real fica a até essa distância da nota em cerca de 2 a cada 3 vezes. */
+    record Estimativa(double nota, double margem) {}
+
     static double calcular(Area area, List<Item> itens, List<Boolean> acertos) {
+        return estimar(area, itens, acertos).nota();
+    }
+
+    static Estimativa estimar(Area area, List<Item> itens, List<Boolean> acertos) {
         double[] logs = new double[PONTOS];
         double maior = Double.NEGATIVE_INFINITY;
         for (int p = 0; p < PONTOS; p++) {
@@ -49,13 +56,17 @@ final class NotaTri {
             maior = Math.max(maior, soma);
         }
         double numerador = 0;
+        double quadrados = 0;
         double denominador = 0;
         for (int p = 0; p < PONTOS; p++) {
             double peso = Math.exp(logs[p] - maior); // Sem tirar o maior, os números ficam pequenos demais
             numerador += theta(p) * peso;
+            quadrados += theta(p) * theta(p) * peso;
             denominador += peso;
         }
-        return area.media + area.desvio * numerador / denominador;
+        double media = numerador / denominador;
+        double variancia = Math.max(0, quadrados / denominador - media * media);
+        return new Estimativa(area.media + area.desvio * media, area.desvio * Math.sqrt(variancia));
     }
 
     private static double theta(int ponto) {

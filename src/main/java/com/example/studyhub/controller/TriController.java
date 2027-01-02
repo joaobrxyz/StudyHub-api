@@ -1,6 +1,8 @@
 package com.example.studyhub.controller;
 
 import com.example.studyhub.dto.CalcularTriDTO;
+import com.example.studyhub.dto.EstimarTriDTO;
+import com.example.studyhub.dto.EstimativaTriDTO;
 import com.example.studyhub.dto.HistoricoTriDTO;
 import com.example.studyhub.dto.NotaTriDTO;
 import com.example.studyhub.dto.ProvaTriDTO;
@@ -35,6 +37,12 @@ public class TriController {
     @PostMapping
     public ResponseEntity<NotaTriDTO> calcular(@RequestBody CalcularTriDTO dto) {
         return ResponseEntity.ok(triService.calcular(dto, usuarioService.verificarAutenticacao()));
+    }
+
+    @PostMapping("/estimativa")
+    public ResponseEntity<EstimativaTriDTO> estimar(@RequestBody EstimarTriDTO dto) {
+        usuarioService.verificarAcessoPremium();
+        return ResponseEntity.ok(triService.estimar(dto));
     }
 
     @GetMapping("/historico")

@@ -1,6 +1,8 @@
 package com.example.studyhub.service;
 
 import com.example.studyhub.dto.CalcularTriDTO;
+import com.example.studyhub.dto.EstimarTriDTO;
+import com.example.studyhub.dto.EstimativaTriDTO;
 import com.example.studyhub.dto.HistoricoTriDTO;
 import com.example.studyhub.dto.NotaTriDTO;
 import com.example.studyhub.dto.ProvaTriDTO;
@@ -18,6 +20,7 @@ import java.time.LocalDate;
 import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.EnumMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -34,6 +37,9 @@ import java.util.regex.Pattern;
 public class TriService {
 
     private static final int QUESTOES_POR_DIA = 90;
+    /** Com menos que isto em uma área, a nota varia demais. */
+    private static final int MINIMO_NA_ESTIMATIVA = 20;
+    private static final int MAXIMO_NA_ESTIMATIVA = 200;
     private static final Pattern RESPOSTAS = Pattern.compile("[A-E-]{" + QUESTOES_POR_DIA + "}");
 
     @Autowired
@@ -117,6 +123,33 @@ public class TriService {
                 .map(HistoricoTriDTO::new).toList();
     }
 
+    /** Simulado com questões de vários anos. Só no Premium, e só nas áreas com questões bastantes. */
+    public EstimativaTriDTO estimar(EstimarTriDTO pedido) {
+        Map<String, String> respostas = pedido.respostas();
+        if (respostas == null || respostas.isEmpty() || respostas.size() > MAXIMO_NA_ESTIMATIVA) {
+            throw invalido("Envie de 1 a " + MAXIMO_NA_ESTIMATIVA + " respostas.");
+        }
+        Map<NotaTri.Area, List<NotaTri.Item>> itens = new EnumMap<>(NotaTri.Area.class);
+        Map<NotaTri.Area, List<Boolean>> acertos = new EnumMap<>(NotaTri.Area.class);
+        int naConta = 0;
+        for (Questao questao : questaoRepository.findAllById(respostas.keySet())) {
+            ParametrosTri.Questao tri = questao.isAnulada() ? null : parametros.daQuestao(questao).orElse(null);
+            if (tri == null) continue;
+            itens.computeIfAbsent(tri.area(), a -> new ArrayList<>()).add(tri.item());
+            acertos.computeIfAbsent(tri.area(), a -> new ArrayList<>())
+                    .add(questao.getResposta().equals(respostas.get(questao.getId())));
+            naConta++;
+        }
+        List<EstimativaTriDTO.Area> areas = new ArrayList<>();
+        itens.forEach((area, doArea) -> {
+            if (doArea.size() < MINIMO_NA_ESTIMATIVA) return;
+            NotaTri.Estimativa e = NotaTri.estimar(area, doArea, acertos.get(area));
+            areas.add(new EstimativaTriDTO.Area(area.name(), area.titulo, arredondar(e.nota()),
+                    arredondar(e.nota() - e.margem()), arredondar(e.nota() + e.margem()), doArea.size()));
+        });
+        return new EstimativaTriDTO(areas, respostas.size() - naConta);
+    }
+
     private void conferirLimite(CalcularTriDTO pedido, List<CalculoTri> calculos) {
         boolean outraProva = calculos.stream()
                 .anyMatch(c -> c.getDia() == pedido.dia() && c.getAno() != pedido.ano());
@@ -127,8 +160,7 @@ public class TriService {
     }
 
     private List<Marcada> montar(ProvaReal prova, String respostas) {
-        Map<String, ParametrosTri.Questao> doAno = parametros.doAno(prova.edicao());
-        if (doAno.isEmpty()) return List.of();
+        if (!parametros.cores().containsKey(prova.edicao())) return List.of();
         List<Questao> acervo = questaoRepository.findBySlugStartingWith(prova.endereco());
         Map<String, Questao> porId = new LinkedHashMap<>();
         acervo.forEach(q -> porId.put(q.getId(), q));
@@ -137,19 +169,13 @@ public class TriService {
         for (String id : prova.questoes(acervo)) {
             Questao questao = porId.get(id);
             int numero = questao.getNumeros().get(prova.cor());
-            ParametrosTri.Questao tri = doAno.get(chave(questao));
+            ParametrosTri.Questao tri = parametros.daQuestao(questao).orElse(null);
             if (tri == null) continue; // O Inep não usou a questão no cálculo
             char letra = respostas.charAt(numero - 1 - (prova.dia() - 1) * QUESTOES_POR_DIA);
             marcadas.add(new Marcada(numero, tri.area(), tri.item(), letra,
                     (char) ('A' + Integer.parseInt(questao.getResposta())), questao));
         }
         return marcadas;
-    }
-
-    /** Número na prova azul, como no arquivo de parâmetros. */
-    private static String chave(Questao questao) {
-        String lingua = questao.getSlug().contains("-ingles-") ? "i" : questao.getSlug().contains("-espanhol-") ? "e" : "";
-        return questao.getNumeros().get("azul") + lingua;
     }
 
     private void avaliarErros(NotaTri.Area area, List<Marcada> questoes, double nota,

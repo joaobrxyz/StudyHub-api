@@ -78,6 +78,8 @@ import java.util.stream.Stream;
 @Service
 public class TrilhaService {
 
+    private static final String ENEM = "enem";
+
     static final int QUESTOES_POR_TEMA = 10;
     private static final int TEMAS_NO_PLANO_DO_DIA = 6;
     private static final int MINIMO_NO_SIMULADO_DO_CURSO = 5;
@@ -92,6 +94,9 @@ public class TrilhaService {
 
     @Autowired
     private MongoTemplate mongoTemplate;
+
+    @Autowired
+    private ParametrosTri parametrosTri;
 
     @Autowired
     private QuestaoRepository questaoRepository;
@@ -114,7 +119,7 @@ public class TrilhaService {
     // Guarda só os ids por tema: classificar o acervo a cada acesso seria caro na instância atual.
     // "acervo" tem todas as questões de cada disciplina; "ids", só as que entram nos temas.
     private record Baterias(Map<Chave, List<String>> ids, Map<Disciplina, List<String>> acervo,
-                            Set<String> comImagem, Set<String> comResolucao) {}
+                            Set<String> comImagem, Set<String> comResolucao, Set<String> semTri) {}
 
     private record Chave(Disciplina disciplina, Tema tema) {}
 
@@ -634,8 +639,10 @@ public class TrilhaService {
      * dos simulados que o aluno já gerou nesta trilha, mesmo sem entregar.
      */
     List<String> sortearProva(String slug, Prova prova, Usuario usuario, List<String> anteriores) {
-        Map<String, List<String>> acervo = carregarBaterias(buscarTrilha(slug)).acervo().entrySet().stream()
-                .collect(Collectors.toMap(e -> e.getKey().slug(), Map.Entry::getValue));
+        Baterias baterias = carregarBaterias(buscarTrilha(slug));
+        // No ENEM, só as questões com parâmetros do Inep, para o simulado poder ter nota TRI
+        Map<String, List<String>> acervo = baterias.acervo().entrySet().stream().collect(Collectors.toMap(
+                e -> e.getKey().slug(), e -> e.getValue().stream().filter(id -> !baterias.semTri().contains(id)).toList()));
 
         Map<String, Integer> usos = new HashMap<>();
         historico(usuario, acervo.values()).keySet().forEach(id -> usos.merge(id, 1, Integer::sum));
@@ -965,7 +972,7 @@ public class TrilhaService {
     /** Ids das questões de cada tema, na ordem do catálogo. Temas sem questão ficam de fora. */
     private Baterias lerAcervo(Trilha trilha) {
         Query query = new Query(Criteria.where("instituicao").in(trilha.instituicoes()).and("anulada").ne(true));
-        query.fields().include("disciplina", "topicos", "enunciado", "ano");
+        query.fields().include("disciplina", "topicos", "enunciado", "ano", "slug", "numeros");
 
         // Provas mais recentes primeiro; o id desempata para a bateria não mudar entre acessos.
         List<Questao> questoes = mongoTemplate.find(query, Questao.class).stream()
@@ -1001,7 +1008,9 @@ public class TrilhaService {
         resolvidas.fields().include("id");
         Set<String> comResolucao = mongoTemplate.find(resolvidas, Questao.class).stream()
                 .map(Questao::getId).collect(Collectors.toSet());
-        return new Baterias(ordenadas, acervo, comImagem, comResolucao);
+        Set<String> semTri = !ENEM.equals(trilha.slug()) ? Set.of() : questoes.stream()
+                .filter(q -> parametrosTri.daQuestao(q).isEmpty()).map(Questao::getId).collect(Collectors.toSet());
+        return new Baterias(ordenadas, acervo, comImagem, comResolucao, semTri);
     }
 
     private Map<Chave, List<String>> baterias(Trilha trilha) {

@@ -1,6 +1,8 @@
 package com.example.studyhub.service;
 
 import com.example.studyhub.dto.CalcularTriDTO;
+import com.example.studyhub.dto.EstimarTriDTO;
+import com.example.studyhub.dto.EstimativaTriDTO;
 import com.example.studyhub.dto.NotaTriDTO;
 import com.example.studyhub.model.CalculoTri;
 import com.example.studyhub.model.Questao;
@@ -77,6 +79,23 @@ class TriServiceTest {
         assertTrue(banco.isEmpty());
     }
 
+    @Test
+    void estimaUmSimuladoDeVariosAnos() {
+        Map<String, String> respostas = new LinkedHashMap<>();
+        for (int ano : List.of(2023, 2025)) {
+            for (int n = 136; n <= 160; n++) respostas.put("enem/" + ano + "/" + n, n % 2 == 0 ? "0" : "1");
+        }
+        for (int n = 91; n <= 100; n++) respostas.put("enem/2025/" + n, "0"); // Poucas de Natureza
+        for (int n = 136; n <= 140; n++) respostas.put("enem/2026/" + n, "0"); // Sem parâmetros
+        EstimativaTriDTO estimativa = service.estimar(new EstimarTriDTO(respostas));
+        assertEquals(1, estimativa.areas().size());
+        EstimativaTriDTO.Area area = estimativa.areas().get(0);
+        assertEquals("MT", area.codigo());
+        assertTrue(area.questoes() >= 45 && area.de() < area.nota() && area.nota() < area.ate());
+        assertTrue(estimativa.foraDaConta() >= 5);
+        assertTrue(banco.isEmpty());
+    }
+
     private static CalcularTriDTO pedido(int ano, int dia, String cor, String respostas) {
         return new CalcularTriDTO(ano, dia, cor, "ingles", respostas);
     }
@@ -110,13 +129,28 @@ class TriServiceTest {
         return questoes;
     }
 
+    /** Ids como "enem/2025/136". */
+    private static List<Questao> porIds(Iterable<?> ids) {
+        List<Questao> questoes = new ArrayList<>();
+        for (Object id : ids) {
+            int barra = id.toString().lastIndexOf('/') + 1;
+            acervo(id.toString().substring(0, barra)).stream().filter(q -> q.getId().equals(id.toString().substring(barra)))
+                    .forEach(q -> {
+                        q.setId(id.toString());
+                        questoes.add(q);
+                    });
+        }
+        return questoes;
+    }
+
     private TriService service() {
         try {
             TriService service = new TriService();
             campo(service, "parametros", new ParametrosTri());
             campo(service, "trilhaService", new TrilhaService());
             campo(service, "questaoRepository", Proxy.newProxyInstance(getClass().getClassLoader(),
-                    new Class<?>[]{QuestaoRepository.class}, (proxy, metodo, args) -> acervo((String) args[0])));
+                    new Class<?>[]{QuestaoRepository.class}, (proxy, metodo, args) -> metodo.getName().equals("findAllById")
+                            ? porIds((Iterable<?>) args[0]) : acervo((String) args[0])));
             campo(service, "calculoRepository", Proxy.newProxyInstance(getClass().getClassLoader(),
                     new Class<?>[]{CalculoTriRepository.class}, (proxy, metodo, args) -> {
                         if (metodo.getName().equals("save")) {
