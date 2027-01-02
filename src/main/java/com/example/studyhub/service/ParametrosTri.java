@@ -11,7 +11,10 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.TreeMap;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * Parâmetros das questões do ENEM, dos microdados do Inep, em resources/tri/enem.json. A chave é o número
@@ -21,6 +24,8 @@ import java.util.TreeMap;
 class ParametrosTri {
 
     record Questao(NotaTri.Area area, NotaTri.Item item) {}
+
+    private static final Pattern EDICAO = Pattern.compile("^enem/(\\d{4})/");
 
     private final Map<Integer, Map<String, Questao>> anos = new TreeMap<>();
     private final Map<Integer, List<List<String>>> cores = new TreeMap<>();
@@ -52,6 +57,14 @@ class ParametrosTri {
     /** As cores do 1º e do 2º dia de cada ano, do mais antigo para o mais recente. */
     Map<Integer, List<List<String>>> cores() {
         return cores;
+    }
+
+    /** Vazio nas questões que não são do ENEM, nas edições sem parâmetros e nas que o Inep tirou do cálculo. */
+    Optional<Questao> daQuestao(com.example.studyhub.model.Questao questao) {
+        Matcher endereco = questao.getSlug() == null ? null : EDICAO.matcher(questao.getSlug());
+        if (endereco == null || !endereco.find() || questao.getNumeros() == null) return Optional.empty();
+        String lingua = questao.getSlug().contains("-ingles-") ? "i" : questao.getSlug().contains("-espanhol-") ? "e" : "";
+        return Optional.ofNullable(doAno(Integer.parseInt(endereco.group(1))).get(questao.getNumeros().get("azul") + lingua));
     }
 
     Map<String, Questao> doAno(int ano) {
